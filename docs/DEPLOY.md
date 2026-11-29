@@ -8,8 +8,8 @@ visitor ──HTTPS──▶ Caddy :443 ──▶ app :3000 (API + web app, demo
                                    image: ghcr.io/dannyboyil/tally, built by CI
 ```
 
-**Cost:** about $11/month in us-east-1: t4g.micro ~$6, public IPv4 ~$3.65, 10 GB disk ~$0.80.
-Stopping the instance stops the compute charge (the IP and disk still cost ~$4.50).
+**Cost:** about $12–13/month in eu-north-1 (Stockholm): t4g.micro ~$8, public IPv4 ~$3.65, 10 GB
+disk ~$0.85. Stopping the instance stops the compute charge (the IP and disk still cost ~$4.50).
 
 ## Demo behaviour
 
@@ -24,6 +24,15 @@ Stopping the instance stops the compute charge (the IP and disk still cost ~$4.5
 
 ### 1. AWS
 
+The demo runs on a **Free plan** account: credits pay the bill, and the plan has an end date.
+**Upgrade to the Paid plan before it ends, or AWS closes the account and the demo with it.** Until
+the upgrade, such an account works within one project:
+- One region, chosen at sign-up (here eu-north-1, Stockholm); the console has no region menu.
+- Classic IAM pages (Security credentials, root MFA) need "advanced features"; EC2, Elastic IPs and
+  Budgets work without them.
+- You sign in through AWS Settings; "Manage profile" leads to AWS Builder ID, a separate login for
+  developer tools that the account does not need.
+
 1. **Billing alarm first:** Billing → Budgets → create a monthly cost budget of $15 with an email
    alert.
 2. **EC2 → Launch instance:**
@@ -31,6 +40,7 @@ Stopping the instance stops the compute charge (the IP and disk still cost ~$4.5
    - Key pair: create one (`tally-demo`, ED25519) and keep the downloaded `.pem` file safe.
    - Network: allow **SSH**, **HTTP** and **HTTPS** from anywhere (SSH is key-only, and CI needs it).
    - Storage: 10 GB gp3.
+   - Advanced details → Credit specification: **Standard** (no surprise charges for CPU bursts).
 3. **Elastic IP:** EC2 → Elastic IPs → Allocate → Associate with `tally-demo`. The address stays
    the same across stops, so the hostname and certificate keep working.
 
@@ -54,11 +64,18 @@ nano tally/.env && chmod 600 tally/.env     # DOMAIN, POSTGRES_PASSWORD, optiona
 Without a domain of your own, `DOMAIN=<ip-with-dashes>.sslip.io` (for 3.120.45.67:
 `3-120-45-67.sslip.io`) resolves to the server, and Caddy gets a certificate for it.
 
+Start it (from a new SSH session, so the docker group applies):
+
+```bash
+ssh -i ~/Downloads/tally-demo.pem ubuntu@<elastic-ip> 'cd tally && docker compose up -d'
+```
+
 ### 3. The image
 
-The first push to `main` publishes `ghcr.io/dannyboyil/tally`. GitHub creates the package as
-private: on GitHub → your profile → Packages → `tally` → Package settings → change visibility to
-**public**, so the server can pull it without credentials.
+Every push to `main` publishes `ghcr.io/dannyboyil/tally` (tags `latest` and the commit SHA). The
+package takes the repository's visibility, so it is public and the server pulls it without
+credentials; nothing to set. To check: `docker pull ghcr.io/dannyboyil/tally:latest` works without
+`docker login`.
 
 ### 4. Automatic deploys
 

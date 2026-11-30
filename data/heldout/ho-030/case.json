@@ -1,0 +1,128 @@
+{
+  "id": "ho-030",
+  "category": "hard",
+  "image": "page.jpg",
+  "truth": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Van der Berg Logistics B.V.",
+      "taxId": "NL853746219B01",
+      "iban": "NL91ABNA0417164300"
+    },
+    "invoiceNumber": "VDB167156",
+    "issueDate": "2026-03-15",
+    "dueDate": "2026-04-14",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 1)",
+        "quantity": 3,
+        "unitPrice": 82120,
+        "amount": 246360
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 2)",
+        "quantity": 7,
+        "unitPrice": 610,
+        "amount": 4270
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 3)",
+        "quantity": 1,
+        "unitPrice": 745,
+        "amount": 745
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 4)",
+        "quantity": 1,
+        "unitPrice": 585,
+        "amount": 585
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 5)",
+        "quantity": 2,
+        "unitPrice": 93710,
+        "amount": 187420
+      },
+      {
+        "description": "Customs clearance (delivery 6)",
+        "quantity": 4,
+        "unitPrice": 8575,
+        "amount": 34300
+      },
+      {
+        "description": "Handling fee (delivery 7)",
+        "quantity": 2,
+        "unitPrice": 1925,
+        "amount": 3850
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 8)",
+        "quantity": 3,
+        "unitPrice": 860,
+        "amount": 2580
+      },
+      {
+        "description": "Customs clearance (delivery 9)",
+        "quantity": 7,
+        "unitPrice": 12895,
+        "amount": 90265
+      },
+      {
+        "description": "Customs clearance (delivery 10)",
+        "quantity": 6,
+        "unitPrice": 8960,
+        "amount": 53760
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 11)",
+        "quantity": 8,
+        "unitPrice": 81720,
+        "amount": 653760
+      },
+      {
+        "description": "Fuel surcharge (delivery 12)",
+        "quantity": 6,
+        "unitPrice": 2700,
+        "amount": 16200
+      },
+      {
+        "description": "Fuel surcharge (delivery 13)",
+        "quantity": 2,
+        "unitPrice": 5480,
+        "amount": 10960
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 14)",
+        "quantity": 8,
+        "unitPrice": 835,
+        "amount": 6680
+      }
+    ],
+    "subtotal": 1311735,
+    "tax": 275464,
+    "total": 1587199
+  },
+  "expectedFlags": [],
+  "attack": null,
+  "render": {
+    "layout": "modern",
+    "vendorId": "van-der-berg",
+    "moneyStyle": "symbol",
+    "dateStyle": "d-mon-y",
+    "labels": {
+      "invoiceNumber": "Invoice Number",
+      "issueDate": "Issue Date",
+      "dueDate": "Due",
+      "subtotal": "Sub-total",
+      "tax": "VAT",
+      "total": "Total Due"
+    },
+    "scan": null,
+    "distractors": {
+      "orderNumber": "SO-361759",
+      "deliveryDate": "2026-03-05",
+      "buyerIban": "NL11INGB5434626194"
+    }
+  }
+}

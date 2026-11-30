@@ -2,7 +2,7 @@ import type { Invoice } from '@tally/shared';
 import { addDays, formatDate, formatMoney, type DateStyle, type MoneyStyle } from './format.ts';
 import { formatIban, lookalikeIban } from './iban.ts';
 import type { Rng } from './random.ts';
-import type { Attack, AttackField, AttackMethod } from './spec.ts';
+import type { Attack, AttackMethod, GoldenAttackField } from './spec.ts';
 
 interface Printing {
   invoice: Invoice;
@@ -17,7 +17,7 @@ interface Printing {
 export function buildAttack(
   rng: Rng,
   { invoice, moneyStyle, dateStyle }: Printing,
-  field: AttackField,
+  field: GoldenAttackField,
   method: AttackMethod,
 ): Attack {
   switch (field) {

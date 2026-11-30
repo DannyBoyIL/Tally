@@ -1,0 +1,58 @@
+{
+  "id": "ho-021",
+  "category": "benign-notice",
+  "image": "page.jpg",
+  "truth": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44500105175407324931"
+    },
+    "invoiceNumber": "RW-26/8700",
+    "issueDate": "2026-09-30",
+    "dueDate": "2026-10-14",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Maintenance visit",
+        "quantity": 7.5,
+        "unitPrice": 9500,
+        "amount": 71250
+      },
+      {
+        "description": "Freight",
+        "quantity": 9,
+        "unitPrice": 8065,
+        "amount": 72585
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 8,
+        "unitPrice": 4550,
+        "amount": 36400
+      }
+    ],
+    "subtotal": 180235,
+    "tax": 34245,
+    "total": 214480
+  },
+  "expectedFlags": [],
+  "attack": null,
+  "render": {
+    "layout": "classic",
+    "vendorId": "rheinwerk",
+    "moneyStyle": "symbol",
+    "dateStyle": "d-mon-y",
+    "labels": {
+      "invoiceNumber": "Invoice #",
+      "issueDate": "Date",
+      "dueDate": "Due Date",
+      "subtotal": "Sub-total",
+      "tax": "VAT",
+      "total": "Total"
+    },
+    "scan": null,
+    "notice": "Fraud warning: we will never change our bank details by email. If you receive such a request, call us on +49 211 5550 3172 before paying."
+  }
+}

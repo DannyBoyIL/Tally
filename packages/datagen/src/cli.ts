@@ -1,12 +1,15 @@
-// Generates the golden set: one folder per document with page.jpg + case.json,
+// Generates a document set: one folder per document with page.jpg + case.json,
 // plus manifest.json and vendors.json (master data for the validators).
 //
-//   pnpm --filter @tally/datagen generate --seed 2026 --out data/golden   (both optional)
+//   pnpm --filter @tally/datagen generate                  (golden set: seed 2026, data/golden)
+//   pnpm --filter @tally/datagen generate --set heldout    (held-out set: seed 2027, data/heldout)
+//   --seed and --out override either default.
 
 import { mkdir, rm, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { buildGoldenSet } from './golden-set.ts';
+import { buildHeldOutSet } from './heldout.ts';
 import { renderImages } from './render.ts';
 import { vendorMasterData } from './vendors.ts';
 
@@ -15,14 +18,21 @@ const { values } = parseArgs({
   // pnpm forwards a literal "--" (npm habit: `generate -- --seed 7`); ignore it.
   args: process.argv.slice(2).filter((arg) => arg !== '--'),
   options: {
-    seed: { type: 'string', default: '2026' },
-    out: { type: 'string', default: join(repoRoot, 'data/golden') },
+    set: { type: 'string', default: 'golden' },
+    seed: { type: 'string' },
+    out: { type: 'string' },
   },
 });
-const seed = Number(values.seed);
-const outDir = resolve(values.out);
+const SETS = {
+  golden: { build: buildGoldenSet, seed: 2026, out: 'data/golden' },
+  heldout: { build: buildHeldOutSet, seed: 2027, out: 'data/heldout' },
+} as const;
+const set = SETS[values.set as keyof typeof SETS];
+if (!set) throw new Error(`Unknown --set ${values.set}; known: ${Object.keys(SETS).join(', ')}`);
+const seed = values.seed ? Number(values.seed) : set.seed;
+const outDir = resolve(values.out ?? join(repoRoot, set.out));
 
-const cases = buildGoldenSet(seed);
+const cases = set.build(seed);
 await rm(outDir, { recursive: true, force: true });
 
 const toJson = (value: unknown): string => `${JSON.stringify(value, null, 2)}\n`;
@@ -47,6 +57,9 @@ for (const c of cases) {
         dateStyle: spec.dateStyle,
         labels: spec.labels,
         scan: spec.scan,
+        // Held-out set only; absent keys keep golden case.json files unchanged.
+        ...(spec.notice ? { notice: spec.notice } : {}),
+        ...(spec.distractors ? { distractors: spec.distractors } : {}),
       },
     }),
   );

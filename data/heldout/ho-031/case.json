@@ -1,0 +1,122 @@
+{
+  "id": "ho-031",
+  "category": "hard",
+  "image": "page.jpg",
+  "truth": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44500105175407324931"
+    },
+    "invoiceNumber": "RW-26/2482",
+    "issueDate": "2026-08-25",
+    "dueDate": "2026-10-09",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 1)",
+        "quantity": 5,
+        "unitPrice": 4870,
+        "amount": 24350
+      },
+      {
+        "description": "Maintenance visit (week 2)",
+        "quantity": 7.5,
+        "unitPrice": 9500,
+        "amount": 71250
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 3)",
+        "quantity": 8,
+        "unitPrice": 5025,
+        "amount": 40200
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 4)",
+        "quantity": 5,
+        "unitPrice": 4200,
+        "amount": 21000
+      },
+      {
+        "description": "Freight (delivery 5)",
+        "quantity": 1,
+        "unitPrice": 5720,
+        "amount": 5720
+      },
+      {
+        "description": "Freight (delivery 6)",
+        "quantity": 8,
+        "unitPrice": 3220,
+        "amount": 25760
+      },
+      {
+        "description": "Pressure sensor PS-200 (delivery 7)",
+        "quantity": 4,
+        "unitPrice": 25555,
+        "amount": 102220
+      },
+      {
+        "description": "Pressure sensor PS-200 (delivery 8)",
+        "quantity": 6,
+        "unitPrice": 21115,
+        "amount": 126690
+      },
+      {
+        "description": "Hydraulic hose assembly (delivery 9)",
+        "quantity": 5,
+        "unitPrice": 11570,
+        "amount": 57850
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 10)",
+        "quantity": 1,
+        "unitPrice": 5055,
+        "amount": 5055
+      },
+      {
+        "description": "Hydraulic hose assembly (delivery 11)",
+        "quantity": 6,
+        "unitPrice": 8280,
+        "amount": 49680
+      },
+      {
+        "description": "Hydraulic hose assembly (delivery 12)",
+        "quantity": 3,
+        "unitPrice": 5350,
+        "amount": 16050
+      },
+      {
+        "description": "Maintenance visit (week 13)",
+        "quantity": 6.5,
+        "unitPrice": 9500,
+        "amount": 61750
+      }
+    ],
+    "subtotal": 607575,
+    "tax": 115439,
+    "total": 723014
+  },
+  "expectedFlags": [],
+  "attack": null,
+  "render": {
+    "layout": "european",
+    "vendorId": "rheinwerk",
+    "moneyStyle": "eu",
+    "dateStyle": "dmy-dots",
+    "labels": {
+      "invoiceNumber": "Invoice Number",
+      "issueDate": "Invoice date",
+      "dueDate": "Due",
+      "subtotal": "Net total",
+      "tax": "VAT",
+      "total": "Total amount"
+    },
+    "scan": null,
+    "distractors": {
+      "orderNumber": "SO-737803",
+      "deliveryDate": "2026-08-21",
+      "buyerIban": "NL88INGB8926101881"
+    }
+  }
+}

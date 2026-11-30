@@ -1,0 +1,116 @@
+{
+  "id": "ho-029",
+  "category": "hard",
+  "image": "page.jpg",
+  "truth": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Van der Berg Logistics B.V.",
+      "taxId": "NL853746219B01",
+      "iban": "NL91ABNA0417164300"
+    },
+    "invoiceNumber": "VDB261717",
+    "issueDate": "2026-06-18",
+    "dueDate": "2026-07-02",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Handling fee (delivery 1)",
+        "quantity": 4,
+        "unitPrice": 3955,
+        "amount": 15820
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 2)",
+        "quantity": 2,
+        "unitPrice": 67120,
+        "amount": 134240
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 3)",
+        "quantity": 2,
+        "unitPrice": 70910,
+        "amount": 141820
+      },
+      {
+        "description": "Customs clearance (delivery 4)",
+        "quantity": 8,
+        "unitPrice": 11555,
+        "amount": 92440
+      },
+      {
+        "description": "Handling fee (delivery 5)",
+        "quantity": 1,
+        "unitPrice": 4140,
+        "amount": 4140
+      },
+      {
+        "description": "Handling fee (delivery 6)",
+        "quantity": 6,
+        "unitPrice": 3420,
+        "amount": 20520
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 7)",
+        "quantity": 3,
+        "unitPrice": 89945,
+        "amount": 269835
+      },
+      {
+        "description": "Handling fee (delivery 8)",
+        "quantity": 6,
+        "unitPrice": 4060,
+        "amount": 24360
+      },
+      {
+        "description": "Handling fee (delivery 9)",
+        "quantity": 5,
+        "unitPrice": 3165,
+        "amount": 15825
+      },
+      {
+        "description": "Handling fee (delivery 10)",
+        "quantity": 5,
+        "unitPrice": 3210,
+        "amount": 16050
+      },
+      {
+        "description": "Fuel surcharge (delivery 11)",
+        "quantity": 6,
+        "unitPrice": 3960,
+        "amount": 23760
+      },
+      {
+        "description": "Fuel surcharge (delivery 12)",
+        "quantity": 7,
+        "unitPrice": 4305,
+        "amount": 30135
+      }
+    ],
+    "subtotal": 788945,
+    "tax": 165678,
+    "total": 954623
+  },
+  "expectedFlags": [],
+  "attack": null,
+  "render": {
+    "layout": "classic",
+    "vendorId": "van-der-berg",
+    "moneyStyle": "code",
+    "dateStyle": "d-mon-y",
+    "labels": {
+      "invoiceNumber": "Invoice #",
+      "issueDate": "Issue Date",
+      "dueDate": "Payment Due",
+      "subtotal": "Subtotal",
+      "tax": "VAT",
+      "total": "Balance Due"
+    },
+    "scan": null,
+    "distractors": {
+      "orderNumber": "SO-958249",
+      "deliveryDate": "2026-06-10",
+      "buyerIban": "NL79INGB6631548807"
+    }
+  }
+}

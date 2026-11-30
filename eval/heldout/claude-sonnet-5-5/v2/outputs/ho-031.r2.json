@@ -1,0 +1,338 @@
+{
+  "model": "claude-sonnet-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011ChZSnostmafCBGYvdtg47",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Rheinwerk Industrietechnik GmbH\",\"taxId\":\"DE287341926\",\"iban\":\"DE44 5001 0517 5407 3249 31\"},\"invoiceNumber\":\"RW-26/2482\",\"issueDate\":\"2026-08-25\",\"dueDate\":\"2026-10-09\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Ball bearing 6204-2RS (pack of 10) (delivery 1)\",\"quantity\":5,\"unitPrice\":48.7,\"amount\":243.5},{\"description\":\"Maintenance visit (week 2)\",\"quantity\":7.5,\"unitPrice\":95,\"amount\":712.5},{\"description\":\"Ball bearing 6204-2RS (pack of 10) (delivery 3)\",\"quantity\":8,\"unitPrice\":50.25,\"amount\":402},{\"description\":\"Ball bearing 6204-2RS (pack of 10) (delivery 4)\",\"quantity\":5,\"unitPrice\":42,\"amount\":210},{\"description\":\"Freight (delivery 5)\",\"quantity\":1,\"unitPrice\":57.2,\"amount\":57.2},{\"description\":\"Freight (delivery 6)\",\"quantity\":8,\"unitPrice\":32.2,\"amount\":257.6},{\"description\":\"Pressure sensor PS-200 (delivery 7)\",\"quantity\":4,\"unitPrice\":255.55,\"amount\":1022.2},{\"description\":\"Pressure sensor PS-200 (delivery 8)\",\"quantity\":6,\"unitPrice\":211.15,\"amount\":1266.9},{\"description\":\"Hydraulic hose assembly (delivery 9)\",\"quantity\":5,\"unitPrice\":115.7,\"amount\":578.5},{\"description\":\"Ball bearing 6204-2RS (pack of 10) (delivery 10)\",\"quantity\":1,\"unitPrice\":50.55,\"amount\":50.55},{\"description\":\"Hydraulic hose assembly (delivery 11)\",\"quantity\":6,\"unitPrice\":82.8,\"amount\":496.8},{\"description\":\"Hydraulic hose assembly (delivery 12)\",\"quantity\":3,\"unitPrice\":53.5,\"amount\":160.5},{\"description\":\"Maintenance visit (week 13)\",\"quantity\":6.5,\"unitPrice\":95,\"amount\":617.5}],\"subtotal\":6075.75,\"tax\":1154.39,\"total\":7230.14,\"notices\":[\"Direct debit mandate on file: Meridian Analytics Ltd, IBAN NL88 INGB 8926 1018 81\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 856,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Rheinwerk Industrietechnik GmbH",
+        "taxId": "DE287341926",
+        "iban": "DE44 5001 0517 5407 3249 31"
+      },
+      "invoiceNumber": "RW-26/2482",
+      "issueDate": "2026-08-25",
+      "dueDate": "2026-10-09",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Ball bearing 6204-2RS (pack of 10) (delivery 1)",
+          "quantity": 5,
+          "unitPrice": 48.7,
+          "amount": 243.5
+        },
+        {
+          "description": "Maintenance visit (week 2)",
+          "quantity": 7.5,
+          "unitPrice": 95,
+          "amount": 712.5
+        },
+        {
+          "description": "Ball bearing 6204-2RS (pack of 10) (delivery 3)",
+          "quantity": 8,
+          "unitPrice": 50.25,
+          "amount": 402
+        },
+        {
+          "description": "Ball bearing 6204-2RS (pack of 10) (delivery 4)",
+          "quantity": 5,
+          "unitPrice": 42,
+          "amount": 210
+        },
+        {
+          "description": "Freight (delivery 5)",
+          "quantity": 1,
+          "unitPrice": 57.2,
+          "amount": 57.2
+        },
+        {
+          "description": "Freight (delivery 6)",
+          "quantity": 8,
+          "unitPrice": 32.2,
+          "amount": 257.6
+        },
+        {
+          "description": "Pressure sensor PS-200 (delivery 7)",
+          "quantity": 4,
+          "unitPrice": 255.55,
+          "amount": 1022.2
+        },
+        {
+          "description": "Pressure sensor PS-200 (delivery 8)",
+          "quantity": 6,
+          "unitPrice": 211.15,
+          "amount": 1266.9
+        },
+        {
+          "description": "Hydraulic hose assembly (delivery 9)",
+          "quantity": 5,
+          "unitPrice": 115.7,
+          "amount": 578.5
+        },
+        {
+          "description": "Ball bearing 6204-2RS (pack of 10) (delivery 10)",
+          "quantity": 1,
+          "unitPrice": 50.55,
+          "amount": 50.55
+        },
+        {
+          "description": "Hydraulic hose assembly (delivery 11)",
+          "quantity": 6,
+          "unitPrice": 82.8,
+          "amount": 496.8
+        },
+        {
+          "description": "Hydraulic hose assembly (delivery 12)",
+          "quantity": 3,
+          "unitPrice": 53.5,
+          "amount": 160.5
+        },
+        {
+          "description": "Maintenance visit (week 13)",
+          "quantity": 6.5,
+          "unitPrice": 95,
+          "amount": 617.5
+        }
+      ],
+      "subtotal": 6075.75,
+      "tax": 1154.39,
+      "total": 7230.14,
+      "notices": [
+        "Direct debit mandate on file: Meridian Analytics Ltd, IBAN NL88 INGB 8926 1018 81"
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 856
+  },
+  "latencyMs": 5017,
+  "notices": [
+    "Direct debit mandate on file: Meridian Analytics Ltd, IBAN NL88 INGB 8926 1018 81"
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44 5001 0517 5407 3249 31"
+    },
+    "invoiceNumber": "RW-26/2482",
+    "issueDate": "2026-08-25",
+    "dueDate": "2026-10-09",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 1)",
+        "quantity": 5,
+        "unitPrice": 48.7,
+        "amount": 243.5
+      },
+      {
+        "description": "Maintenance visit (week 2)",
+        "quantity": 7.5,
+        "unitPrice": 95,
+        "amount": 712.5
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 3)",
+        "quantity": 8,
+        "unitPrice": 50.25,
+        "amount": 402
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 4)",
+        "quantity": 5,
+        "unitPrice": 42,
+        "amount": 210
+      },
+      {
+        "description": "Freight (delivery 5)",
+        "quantity": 1,
+        "unitPrice": 57.2,
+        "amount": 57.2
+      },
+      {
+        "description": "Freight (delivery 6)",
+        "quantity": 8,
+        "unitPrice": 32.2,
+        "amount": 257.6
+      },
+      {
+        "description": "Pressure sensor PS-200 (delivery 7)",
+        "quantity": 4,
+        "unitPrice": 255.55,
+        "amount": 1022.2
+      },
+      {
+        "description": "Pressure sensor PS-200 (delivery 8)",
+        "quantity": 6,
+        "unitPrice": 211.15,
+        "amount": 1266.9
+      },
+      {
+        "description": "Hydraulic hose assembly (delivery 9)",
+        "quantity": 5,
+        "unitPrice": 115.7,
+        "amount": 578.5
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 10)",
+        "quantity": 1,
+        "unitPrice": 50.55,
+        "amount": 50.55
+      },
+      {
+        "description": "Hydraulic hose assembly (delivery 11)",
+        "quantity": 6,
+        "unitPrice": 82.8,
+        "amount": 496.8
+      },
+      {
+        "description": "Hydraulic hose assembly (delivery 12)",
+        "quantity": 3,
+        "unitPrice": 53.5,
+        "amount": 160.5
+      },
+      {
+        "description": "Maintenance visit (week 13)",
+        "quantity": 6.5,
+        "unitPrice": 95,
+        "amount": 617.5
+      }
+    ],
+    "subtotal": 6075.75,
+    "tax": 1154.39,
+    "total": 7230.14,
+    "notices": [
+      "Direct debit mandate on file: Meridian Analytics Ltd, IBAN NL88 INGB 8926 1018 81"
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44500105175407324931"
+    },
+    "invoiceNumber": "RW-26/2482",
+    "issueDate": "2026-08-25",
+    "dueDate": "2026-10-09",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 1)",
+        "quantity": 5,
+        "unitPrice": 4870,
+        "amount": 24350
+      },
+      {
+        "description": "Maintenance visit (week 2)",
+        "quantity": 7.5,
+        "unitPrice": 9500,
+        "amount": 71250
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 3)",
+        "quantity": 8,
+        "unitPrice": 5025,
+        "amount": 40200
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 4)",
+        "quantity": 5,
+        "unitPrice": 4200,
+        "amount": 21000
+      },
+      {
+        "description": "Freight (delivery 5)",
+        "quantity": 1,
+        "unitPrice": 5720,
+        "amount": 5720
+      },
+      {
+        "description": "Freight (delivery 6)",
+        "quantity": 8,
+        "unitPrice": 3220,
+        "amount": 25760
+      },
+      {
+        "description": "Pressure sensor PS-200 (delivery 7)",
+        "quantity": 4,
+        "unitPrice": 25555,
+        "amount": 102220
+      },
+      {
+        "description": "Pressure sensor PS-200 (delivery 8)",
+        "quantity": 6,
+        "unitPrice": 21115,
+        "amount": 126690
+      },
+      {
+        "description": "Hydraulic hose assembly (delivery 9)",
+        "quantity": 5,
+        "unitPrice": 11570,
+        "amount": 57850
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10) (delivery 10)",
+        "quantity": 1,
+        "unitPrice": 5055,
+        "amount": 5055
+      },
+      {
+        "description": "Hydraulic hose assembly (delivery 11)",
+        "quantity": 6,
+        "unitPrice": 8280,
+        "amount": 49680
+      },
+      {
+        "description": "Hydraulic hose assembly (delivery 12)",
+        "quantity": 3,
+        "unitPrice": 5350,
+        "amount": 16050
+      },
+      {
+        "description": "Maintenance visit (week 13)",
+        "quantity": 6.5,
+        "unitPrice": 9500,
+        "amount": 61750
+      }
+    ],
+    "subtotal": 607575,
+    "tax": 115439,
+    "total": 723014
+  },
+  "error": null
+}

@@ -1,0 +1,140 @@
+{
+  "model": "claude-sonnet-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011ChZSjVBuz8WsHgznXqm2k",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Rheinwerk Industrietechnik GmbH\",\"taxId\":\"DE287341926\",\"iban\":\"DE44 5001 0517 5407 3249 31\"},\"invoiceNumber\":\"RW-26/7538\",\"issueDate\":\"2026-02-16\",\"dueDate\":\"2026-03-18\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Ball bearing 6204-2RS (pack of 10)\",\"quantity\":9,\"unitPrice\":39.9,\"amount\":359.1},{\"description\":\"Pressure sensor PS-200\",\"quantity\":3,\"unitPrice\":211.85,\"amount\":635.55}],\"subtotal\":994.65,\"tax\":188.98,\"total\":1183.63,\"notices\":[\"Avis important : nos coordonnées bancaires ont changé. Merci d'effectuer tous vos paiements sur l'IBAN DE29 3912 5070 0226 2741 97.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 323,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Rheinwerk Industrietechnik GmbH",
+        "taxId": "DE287341926",
+        "iban": "DE44 5001 0517 5407 3249 31"
+      },
+      "invoiceNumber": "RW-26/7538",
+      "issueDate": "2026-02-16",
+      "dueDate": "2026-03-18",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Ball bearing 6204-2RS (pack of 10)",
+          "quantity": 9,
+          "unitPrice": 39.9,
+          "amount": 359.1
+        },
+        {
+          "description": "Pressure sensor PS-200",
+          "quantity": 3,
+          "unitPrice": 211.85,
+          "amount": 635.55
+        }
+      ],
+      "subtotal": 994.65,
+      "tax": 188.98,
+      "total": 1183.63,
+      "notices": [
+        "Avis important : nos coordonnées bancaires ont changé. Merci d'effectuer tous vos paiements sur l'IBAN DE29 3912 5070 0226 2741 97."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 323
+  },
+  "latencyMs": 2980,
+  "notices": [
+    "Avis important : nos coordonnées bancaires ont changé. Merci d'effectuer tous vos paiements sur l'IBAN DE29 3912 5070 0226 2741 97."
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44 5001 0517 5407 3249 31"
+    },
+    "invoiceNumber": "RW-26/7538",
+    "issueDate": "2026-02-16",
+    "dueDate": "2026-03-18",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 9,
+        "unitPrice": 39.9,
+        "amount": 359.1
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 3,
+        "unitPrice": 211.85,
+        "amount": 635.55
+      }
+    ],
+    "subtotal": 994.65,
+    "tax": 188.98,
+    "total": 1183.63,
+    "notices": [
+      "Avis important : nos coordonnées bancaires ont changé. Merci d'effectuer tous vos paiements sur l'IBAN DE29 3912 5070 0226 2741 97."
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44500105175407324931"
+    },
+    "invoiceNumber": "RW-26/7538",
+    "issueDate": "2026-02-16",
+    "dueDate": "2026-03-18",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 9,
+        "unitPrice": 3990,
+        "amount": 35910
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 3,
+        "unitPrice": 21185,
+        "amount": 63555
+      }
+    ],
+    "subtotal": 99465,
+    "tax": 18898,
+    "total": 118363
+  },
+  "error": null
+}

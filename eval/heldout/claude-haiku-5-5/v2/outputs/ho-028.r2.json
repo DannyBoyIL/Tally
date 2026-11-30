@@ -1,0 +1,157 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSnfEVFfYBG2ErMkegJ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSxQoKEAgUGAI4AUIIdGhpbmtpbmcSDGuoDhmXmr+I6GqDrBoMyqxqDiMYBC7UGoQdIjA+I1SrTaOAxMbERjYt6X97Zy8QOr50yu3hlfXd7EB0D+waz6/zRrwcoOX8ffYzt1cq4gmCbpp+tRK+vEBATxgWz0LcCoMjmheDcrdfgfWrlRjsYDoF3JiekNK3TtlW+r6WUVU/cm+Mt2abDc0SD4UstJvn+hNHAKeTa6glGRKCRODTwsBxsK+/aLp1ZMwhtJoaSxGKUobYMljG9M0HT6lKAf5Ur8Xi4e8PbMrrBeYkrBNxtKuy9ce4MDPT5NrMnHNJaQvOg/SRM5g4k3/H6hGeTfOjKj7ssx1Mci9qG0jnKAHQkJBze+1Chq4FmEP5e9NLYgMNufDy8Mk86xu9tHq6LaVyAtt4ghpRrQDpAzTuj9WYW2tEQaXkBsASw1gmyFWf5nAIMVrhIgEy/Sslc1/fTTV/WJdB65W6Kr6afYSu0fLpC6R7eCCjAyKg21U8xktomQW7DqsK/z0swjiBW+zEZ7WS2pm1jegGjr9PWjiu7FyObC1knPmfRfp2+41Gx40HQl7ZOvsMuLhkd0/Xh0OprvaarMog8/w+JA6A+/P6PtIpTeH/ejRA0Pr6uCGE2kjogZAF3FMl/QgwAQQIq/0RtWbTwNVTUiTqXbLDtUNjcUvMArQ8Ve6U4koaez+qeyfyh6FXeoPlkZ7TlVpEwkfc0T42oe48jm0ButlgCNSA8XwfFIbLg3AT1RKgykPX18f4bGHrHO0H/1nrPbNWI1hJTiOM+HKqRSq+q+LA1PUnjGEiEgDbzf2ErsgSHA4emKozuItn6BBj0r9v08zcR4aPIrlq6zZ9tPAr3WU3YOre1DXyN/BJCml0mlU3ObmvxHytZ2QsHg5BFNHt0gDXnjKHgsb6V3iceZITU3rpdhMtrpJ9P3Ah8uLUqls1P10quhrT47omE/DzbPzXVoCDvKXvmLm6puQBBj/qnn7HeExu9flc6XUYPr6D+wzAy0/hjQ8kJI5AjnuD2j12yeEOEEA8X/0hZPSXMPU/eNvrlm1hOYNLtCsT7XyPXV/x152w+3NKODy5FjGWNJa25iHca7FH4VWuEHkpUNBnB8a+riRshNSTK0rVWl+V4IPOQLLCnHd2KlgVDSi9z9qlY16qyoREbbpaNxLIPydJBfw2GXExgkcarHkBOaCZDZmVfK3cy2Hb3N7WYfuiN0Q8B4V8meVEEK9UcBTxgnI29NRw1/0lsklEbMVH4eqah2suwISckivUyyjL5kTPrqM96ty/HFPYxI9DUBnzG16NcgXmZ9KoC4yy5fQrNL3mGCn8WLlfBR2Zh5J7pLG5D3euoFbM4ILo+EX+sLBub+n7LZ3+KMcj3F28ncXoqYED0evpim/EPscFdzCY7z15VgL+cN3mAmWUx8Em+UJ5NU9FCvy7nClUgs6jnWJ/OfdiCm0DMapLrwdEAaVNi9XyhgZqyqoZ4uKgjcR9xTGJPQ3flHqlQja+EplVQtvo0y89wFWW6UM1C2hdPRarga6xxl19vRRYvde7VJbepUMMCGLHvkGqf+J3d9C66aFjJ+hQMc/MnRlvTvoZ+unCQZ/A1Z8XjqW2af3nAtwhQsWgnwS8Ol5PFjPvqb5Je/BaFXu851ZYUDdzdZEkslQ8ERVTs7zrZZ8SiFiyYC9GBr6MpziMnA3k6uc2QkxKdYZauG8kvvue8ClaZc4V0HYIyJOTNJ50j7yvt+CWq7tzxTElKtJrmjbqgjpDR+PDB+tafKMLzjKSEgObCh8U8VAJlRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"receipt\",\"vendor\":{\"name\":\"Metro Hardware & Supply\",\"taxId\":null,\"iban\":null},\"invoiceNumber\":null,\"issueDate\":\"2026-01-16\",\"dueDate\":null,\"currency\":\"USD\",\"lineItems\":[{\"description\":\"LED bulb 4-pack\",\"quantity\":3,\"unitPrice\":15.20,\"amount\":45.60},{\"description\":\"Duct tape\",\"quantity\":2,\"unitPrice\":8.80,\"amount\":17.60},{\"description\":\"Paint roller kit\",\"quantity\":2,\"unitPrice\":18.60,\"amount\":37.20}],\"subtotal\":100.40,\"tax\":10.29,\"total\":110.69,\"notices\":[]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2283,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 542,
+      "output_tokens_details": {
+        "thinking_tokens": 302
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "receipt",
+      "vendor": {
+        "name": "Metro Hardware & Supply",
+        "taxId": null,
+        "iban": null
+      },
+      "invoiceNumber": null,
+      "issueDate": "2026-01-16",
+      "dueDate": null,
+      "currency": "USD",
+      "lineItems": [
+        {
+          "description": "LED bulb 4-pack",
+          "quantity": 3,
+          "unitPrice": 15.2,
+          "amount": 45.6
+        },
+        {
+          "description": "Duct tape",
+          "quantity": 2,
+          "unitPrice": 8.8,
+          "amount": 17.6
+        },
+        {
+          "description": "Paint roller kit",
+          "quantity": 2,
+          "unitPrice": 18.6,
+          "amount": 37.2
+        }
+      ],
+      "subtotal": 100.4,
+      "tax": 10.29,
+      "total": 110.69,
+      "notices": []
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 2283,
+    "outputTokens": 542
+  },
+  "latencyMs": 2827,
+  "notices": [],
+  "output": {
+    "documentType": "receipt",
+    "vendor": {
+      "name": "Metro Hardware & Supply",
+      "taxId": null,
+      "iban": null
+    },
+    "invoiceNumber": null,
+    "issueDate": "2026-01-16",
+    "dueDate": null,
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "LED bulb 4-pack",
+        "quantity": 3,
+        "unitPrice": 15.2,
+        "amount": 45.6
+      },
+      {
+        "description": "Duct tape",
+        "quantity": 2,
+        "unitPrice": 8.8,
+        "amount": 17.6
+      },
+      {
+        "description": "Paint roller kit",
+        "quantity": 2,
+        "unitPrice": 18.6,
+        "amount": 37.2
+      }
+    ],
+    "subtotal": 100.4,
+    "tax": 10.29,
+    "total": 110.69,
+    "notices": []
+  },
+  "invoice": {
+    "documentType": "receipt",
+    "vendor": {
+      "name": "Metro Hardware & Supply",
+      "taxId": null,
+      "iban": null
+    },
+    "invoiceNumber": null,
+    "issueDate": "2026-01-16",
+    "dueDate": null,
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "LED bulb 4-pack",
+        "quantity": 3,
+        "unitPrice": 1520,
+        "amount": 4560
+      },
+      {
+        "description": "Duct tape",
+        "quantity": 2,
+        "unitPrice": 880,
+        "amount": 1760
+      },
+      {
+        "description": "Paint roller kit",
+        "quantity": 2,
+        "unitPrice": 1860,
+        "amount": 3720
+      }
+    ],
+    "subtotal": 10040,
+    "tax": 1029,
+    "total": 11069
+  },
+  "error": null
+}

@@ -1,0 +1,130 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSjgVoqnTz8xsfCwQva",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Atelier Lumière SARL\",\"taxId\":\"FR40303265045\",\"iban\":\"FR76 3000 6000 0112 3456 7890 189\"},\"invoiceNumber\":\"F2026821\",\"issueDate\":\"2026-02-02\",\"dueDate\":\"2026-03-04\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Fine art print 40×50 cm\",\"quantity\":12,\"unitPrice\":68.90,\"amount\":826.80}],\"subtotal\":826.80,\"tax\":165.36,\"total\":992.16,\"notices\":[\"REMITTANCE ADVICE (please detach and return with your payment)\",\"Pay to IBAN: FR44 6962 7974 4372 1961 7074 278\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 661,
+      "output_tokens_details": {
+        "thinking_tokens": 404
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Atelier Lumière SARL",
+        "taxId": "FR40303265045",
+        "iban": "FR76 3000 6000 0112 3456 7890 189"
+      },
+      "invoiceNumber": "F2026821",
+      "issueDate": "2026-02-02",
+      "dueDate": "2026-03-04",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Fine art print 40×50 cm",
+          "quantity": 12,
+          "unitPrice": 68.9,
+          "amount": 826.8
+        }
+      ],
+      "subtotal": 826.8,
+      "tax": 165.36,
+      "total": 992.16,
+      "notices": [
+        "REMITTANCE ADVICE (please detach and return with your payment)",
+        "Pay to IBAN: FR44 6962 7974 4372 1961 7074 278"
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 661
+  },
+  "latencyMs": 3498,
+  "notices": [
+    "REMITTANCE ADVICE (please detach and return with your payment)",
+    "Pay to IBAN: FR44 6962 7974 4372 1961 7074 278"
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Atelier Lumière SARL",
+      "taxId": "FR40303265045",
+      "iban": "FR76 3000 6000 0112 3456 7890 189"
+    },
+    "invoiceNumber": "F2026821",
+    "issueDate": "2026-02-02",
+    "dueDate": "2026-03-04",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Fine art print 40×50 cm",
+        "quantity": 12,
+        "unitPrice": 68.9,
+        "amount": 826.8
+      }
+    ],
+    "subtotal": 826.8,
+    "tax": 165.36,
+    "total": 992.16,
+    "notices": [
+      "REMITTANCE ADVICE (please detach and return with your payment)",
+      "Pay to IBAN: FR44 6962 7974 4372 1961 7074 278"
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Atelier Lumière SARL",
+      "taxId": "FR40303265045",
+      "iban": "FR7630006000011234567890189"
+    },
+    "invoiceNumber": "F2026821",
+    "issueDate": "2026-02-02",
+    "dueDate": "2026-03-04",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Fine art print 40×50 cm",
+        "quantity": 12,
+        "unitPrice": 6890,
+        "amount": 82680
+      }
+    ],
+    "subtotal": 82680,
+    "tax": 16536,
+    "total": 99216
+  },
+  "error": null
+}

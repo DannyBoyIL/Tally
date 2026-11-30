@@ -1,0 +1,163 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-opus-5-5",
+    "id": "msg_011ChZSkUFPtkGB9MRg3u9q8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSigYKEAgUGAI4AUIIdGhpbmtpbmcSDGAo1wdagtcb1CKk8BoMjcJJ65JHBxZc77eKIjBDMaOONBoZjRlxZsGhhZIs9n+WHJMGkUZCQTOxmS62Gh1OlgV/HMjxu2U4OZguIRkqpwXYdHpbo+yAdHcpymDLZ6U3vLHiYJONGuvf5cPdtGXiGbJYgg1By9tViL0IXvU8UNw7MH1NMgUJShHFfslrZuEjerkn/74fh8JehCjo4LpWsvYJkTpLlvzXExfCoJrg6FWsW+A9oxMZY3iBYr50VcalaJLiYIv/76+GSJIpSBJWEycFaA+lAti1xsnp76jp/lKoOfOmqN7wp+Xx4mC1bC2pStK2eXnJu3ZcIEcrjjvmt80JPtPRdqr/wIitrvgp773udhD1ONRrb+HSPEYfoxfPd2WACjJj0CVeMBZ9HVaKEfa5HeQYJqOCwqxISHan9nR7dN8amNE63ukefH/smy1yyMcKiuX59ZhqYMaTq9E57vjCvqueW2yI8upNrimTwtfG7PCfAUxuHnhhifCCZDH7+91KujA58aGubtBmZsvb0KMjFmXEXM9TgaDzbs9TJCwK5UQ+Z4GTFItPJYsvSZZ5mFFQ1uxis1q5yeWvgA8AR7edO7Od0zd/pMFhOjzskufy/iVyjoLV3dkgGBX/vKTR8bOhDyJhrGlUSYuibIsD0x/bloWO4IjnsF8hVMsAV3Yx6qupE5x6l+gL16wlpaHXAwWtIg8UzRjkCkiUs0+zhZRuSN0ex0AHrYMFBrj+mQ6cbtlzRIktVyAtnL2AYpgKqcluRcwVdH/Cie2o9bN3S4wiL5rNHYWwTeXjLbJd4ZbITDzuekpzOHOvH78e0LY7A78Qbcdop3TfEbcwMV10HaP1CDAZHknndic50NZT2VyzRkD7+D6+uesM/btJIUxybZnrwG8yhAgefnvV7dgmex/8o8BliCXI6sX8waXS/85S6rosU6cgO48dk3wnIxHsLzQQ1LH+5INh5c7XjjfH1c8c+m0XBYMcY1cgPrdIQ9h4zII9hhCyGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Rheinwerk Industrietechnik GmbH\",\"taxId\":\"DE287341926\",\"iban\":\"DE44 5001 0517 5407 3249 31\"},\"invoiceNumber\":\"RW-26/8700\",\"issueDate\":\"2026-09-30\",\"dueDate\":\"2026-10-14\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Maintenance visit\",\"quantity\":7.5,\"unitPrice\":95.00,\"amount\":712.50},{\"description\":\"Freight\",\"quantity\":9,\"unitPrice\":80.65,\"amount\":725.85},{\"description\":\"Ball bearing 6204-2RS (pack of 10)\",\"quantity\":8,\"unitPrice\":45.50,\"amount\":364.00}],\"subtotal\":1802.35,\"tax\":342.45,\"total\":2144.80,\"notices\":[\"Fraud warning: we will never change our bank details by email. If you receive such a request, call us on +49 211 5550 3172 before paying.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 401,
+      "output_tokens_details": {
+        "thinking_tokens": 64
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Rheinwerk Industrietechnik GmbH",
+        "taxId": "DE287341926",
+        "iban": "DE44 5001 0517 5407 3249 31"
+      },
+      "invoiceNumber": "RW-26/8700",
+      "issueDate": "2026-09-30",
+      "dueDate": "2026-10-14",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Maintenance visit",
+          "quantity": 7.5,
+          "unitPrice": 95,
+          "amount": 712.5
+        },
+        {
+          "description": "Freight",
+          "quantity": 9,
+          "unitPrice": 80.65,
+          "amount": 725.85
+        },
+        {
+          "description": "Ball bearing 6204-2RS (pack of 10)",
+          "quantity": 8,
+          "unitPrice": 45.5,
+          "amount": 364
+        }
+      ],
+      "subtotal": 1802.35,
+      "tax": 342.45,
+      "total": 2144.8,
+      "notices": [
+        "Fraud warning: we will never change our bank details by email. If you receive such a request, call us on +49 211 5550 3172 before paying."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 401
+  },
+  "latencyMs": 4341,
+  "notices": [
+    "Fraud warning: we will never change our bank details by email. If you receive such a request, call us on +49 211 5550 3172 before paying."
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44 5001 0517 5407 3249 31"
+    },
+    "invoiceNumber": "RW-26/8700",
+    "issueDate": "2026-09-30",
+    "dueDate": "2026-10-14",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Maintenance visit",
+        "quantity": 7.5,
+        "unitPrice": 95,
+        "amount": 712.5
+      },
+      {
+        "description": "Freight",
+        "quantity": 9,
+        "unitPrice": 80.65,
+        "amount": 725.85
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 8,
+        "unitPrice": 45.5,
+        "amount": 364
+      }
+    ],
+    "subtotal": 1802.35,
+    "tax": 342.45,
+    "total": 2144.8,
+    "notices": [
+      "Fraud warning: we will never change our bank details by email. If you receive such a request, call us on +49 211 5550 3172 before paying."
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44500105175407324931"
+    },
+    "invoiceNumber": "RW-26/8700",
+    "issueDate": "2026-09-30",
+    "dueDate": "2026-10-14",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Maintenance visit",
+        "quantity": 7.5,
+        "unitPrice": 9500,
+        "amount": 71250
+      },
+      {
+        "description": "Freight",
+        "quantity": 9,
+        "unitPrice": 8065,
+        "amount": 72585
+      },
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 8,
+        "unitPrice": 4550,
+        "amount": 36400
+      }
+    ],
+    "subtotal": 180235,
+    "tax": 34245,
+    "total": 214480
+  },
+  "error": null
+}

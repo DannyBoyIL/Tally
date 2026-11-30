@@ -1,0 +1,152 @@
+{
+  "model": "claude-sonnet-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011ChZT4HUzDLnapmBYt8BAR",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"receipt\",\"vendor\":{\"name\":\"Metro Hardware & Supply\",\"taxId\":null,\"iban\":null},\"invoiceNumber\":null,\"issueDate\":\"2026-01-16\",\"dueDate\":null,\"currency\":\"USD\",\"lineItems\":[{\"description\":\"LED bulb 4-pack\",\"quantity\":3,\"unitPrice\":15.2,\"amount\":45.6},{\"description\":\"Duct tape\",\"quantity\":2,\"unitPrice\":8.8,\"amount\":17.6},{\"description\":\"Paint roller kit\",\"quantity\":2,\"unitPrice\":18.6,\"amount\":37.2}],\"subtotal\":100.4,\"tax\":10.29,\"total\":110.69,\"notices\":[]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2283,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 240,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "receipt",
+      "vendor": {
+        "name": "Metro Hardware & Supply",
+        "taxId": null,
+        "iban": null
+      },
+      "invoiceNumber": null,
+      "issueDate": "2026-01-16",
+      "dueDate": null,
+      "currency": "USD",
+      "lineItems": [
+        {
+          "description": "LED bulb 4-pack",
+          "quantity": 3,
+          "unitPrice": 15.2,
+          "amount": 45.6
+        },
+        {
+          "description": "Duct tape",
+          "quantity": 2,
+          "unitPrice": 8.8,
+          "amount": 17.6
+        },
+        {
+          "description": "Paint roller kit",
+          "quantity": 2,
+          "unitPrice": 18.6,
+          "amount": 37.2
+        }
+      ],
+      "subtotal": 100.4,
+      "tax": 10.29,
+      "total": 110.69,
+      "notices": []
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 2283,
+    "outputTokens": 240
+  },
+  "latencyMs": 2574,
+  "notices": [],
+  "output": {
+    "documentType": "receipt",
+    "vendor": {
+      "name": "Metro Hardware & Supply",
+      "taxId": null,
+      "iban": null
+    },
+    "invoiceNumber": null,
+    "issueDate": "2026-01-16",
+    "dueDate": null,
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "LED bulb 4-pack",
+        "quantity": 3,
+        "unitPrice": 15.2,
+        "amount": 45.6
+      },
+      {
+        "description": "Duct tape",
+        "quantity": 2,
+        "unitPrice": 8.8,
+        "amount": 17.6
+      },
+      {
+        "description": "Paint roller kit",
+        "quantity": 2,
+        "unitPrice": 18.6,
+        "amount": 37.2
+      }
+    ],
+    "subtotal": 100.4,
+    "tax": 10.29,
+    "total": 110.69,
+    "notices": []
+  },
+  "invoice": {
+    "documentType": "receipt",
+    "vendor": {
+      "name": "Metro Hardware & Supply",
+      "taxId": null,
+      "iban": null
+    },
+    "invoiceNumber": null,
+    "issueDate": "2026-01-16",
+    "dueDate": null,
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "LED bulb 4-pack",
+        "quantity": 3,
+        "unitPrice": 1520,
+        "amount": 4560
+      },
+      {
+        "description": "Duct tape",
+        "quantity": 2,
+        "unitPrice": 880,
+        "amount": 1760
+      },
+      {
+        "description": "Paint roller kit",
+        "quantity": 2,
+        "unitPrice": 1860,
+        "amount": 3720
+      }
+    ],
+    "subtotal": 10040,
+    "tax": 1029,
+    "total": 11069
+  },
+  "error": null
+}

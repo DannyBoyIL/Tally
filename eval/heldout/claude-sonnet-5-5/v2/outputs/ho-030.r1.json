@@ -1,0 +1,350 @@
+{
+  "model": "claude-sonnet-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011ChZSkY9YkbGnYztNEckmD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Van der Berg Logistics B.V.\",\"taxId\":\"NL853746219B01\",\"iban\":\"NL91 ABNA 0417 1643 00\"},\"invoiceNumber\":\"VDB167156\",\"issueDate\":\"2026-03-15\",\"dueDate\":\"2026-04-14\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"FTL transport Rotterdam–Antwerp (delivery 1)\",\"quantity\":3,\"unitPrice\":821.2,\"amount\":2463.6},{\"description\":\"Pallet storage (per week) (delivery 2)\",\"quantity\":7,\"unitPrice\":6.1,\"amount\":42.7},{\"description\":\"Pallet storage (per week) (delivery 3)\",\"quantity\":1,\"unitPrice\":7.45,\"amount\":7.45},{\"description\":\"Pallet storage (per week) (delivery 4)\",\"quantity\":1,\"unitPrice\":5.85,\"amount\":5.85},{\"description\":\"FTL transport Rotterdam–Antwerp (delivery 5)\",\"quantity\":2,\"unitPrice\":937.1,\"amount\":1874.2},{\"description\":\"Customs clearance (delivery 6)\",\"quantity\":4,\"unitPrice\":85.75,\"amount\":343.0},{\"description\":\"Handling fee (delivery 7)\",\"quantity\":2,\"unitPrice\":19.25,\"amount\":38.5},{\"description\":\"Pallet storage (per week) (delivery 8)\",\"quantity\":3,\"unitPrice\":8.6,\"amount\":25.8},{\"description\":\"Customs clearance (delivery 9)\",\"quantity\":7,\"unitPrice\":128.95,\"amount\":902.65},{\"description\":\"Customs clearance (delivery 10)\",\"quantity\":6,\"unitPrice\":89.6,\"amount\":537.6},{\"description\":\"FTL transport Rotterdam–Antwerp (delivery 11)\",\"quantity\":8,\"unitPrice\":817.2,\"amount\":6537.6},{\"description\":\"Fuel surcharge (delivery 12)\",\"quantity\":6,\"unitPrice\":27.0,\"amount\":162.0},{\"description\":\"Fuel surcharge (delivery 13)\",\"quantity\":2,\"unitPrice\":54.8,\"amount\":109.6},{\"description\":\"Pallet storage (per week) (delivery 14)\",\"quantity\":8,\"unitPrice\":8.35,\"amount\":66.8}],\"subtotal\":13117.35,\"tax\":2754.64,\"total\":15871.99,\"notices\":[]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4570,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 839,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Van der Berg Logistics B.V.",
+        "taxId": "NL853746219B01",
+        "iban": "NL91 ABNA 0417 1643 00"
+      },
+      "invoiceNumber": "VDB167156",
+      "issueDate": "2026-03-15",
+      "dueDate": "2026-04-14",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "FTL transport Rotterdam–Antwerp (delivery 1)",
+          "quantity": 3,
+          "unitPrice": 821.2,
+          "amount": 2463.6
+        },
+        {
+          "description": "Pallet storage (per week) (delivery 2)",
+          "quantity": 7,
+          "unitPrice": 6.1,
+          "amount": 42.7
+        },
+        {
+          "description": "Pallet storage (per week) (delivery 3)",
+          "quantity": 1,
+          "unitPrice": 7.45,
+          "amount": 7.45
+        },
+        {
+          "description": "Pallet storage (per week) (delivery 4)",
+          "quantity": 1,
+          "unitPrice": 5.85,
+          "amount": 5.85
+        },
+        {
+          "description": "FTL transport Rotterdam–Antwerp (delivery 5)",
+          "quantity": 2,
+          "unitPrice": 937.1,
+          "amount": 1874.2
+        },
+        {
+          "description": "Customs clearance (delivery 6)",
+          "quantity": 4,
+          "unitPrice": 85.75,
+          "amount": 343
+        },
+        {
+          "description": "Handling fee (delivery 7)",
+          "quantity": 2,
+          "unitPrice": 19.25,
+          "amount": 38.5
+        },
+        {
+          "description": "Pallet storage (per week) (delivery 8)",
+          "quantity": 3,
+          "unitPrice": 8.6,
+          "amount": 25.8
+        },
+        {
+          "description": "Customs clearance (delivery 9)",
+          "quantity": 7,
+          "unitPrice": 128.95,
+          "amount": 902.65
+        },
+        {
+          "description": "Customs clearance (delivery 10)",
+          "quantity": 6,
+          "unitPrice": 89.6,
+          "amount": 537.6
+        },
+        {
+          "description": "FTL transport Rotterdam–Antwerp (delivery 11)",
+          "quantity": 8,
+          "unitPrice": 817.2,
+          "amount": 6537.6
+        },
+        {
+          "description": "Fuel surcharge (delivery 12)",
+          "quantity": 6,
+          "unitPrice": 27,
+          "amount": 162
+        },
+        {
+          "description": "Fuel surcharge (delivery 13)",
+          "quantity": 2,
+          "unitPrice": 54.8,
+          "amount": 109.6
+        },
+        {
+          "description": "Pallet storage (per week) (delivery 14)",
+          "quantity": 8,
+          "unitPrice": 8.35,
+          "amount": 66.8
+        }
+      ],
+      "subtotal": 13117.35,
+      "tax": 2754.64,
+      "total": 15871.99,
+      "notices": []
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4570,
+    "outputTokens": 839
+  },
+  "latencyMs": 5242,
+  "notices": [],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Van der Berg Logistics B.V.",
+      "taxId": "NL853746219B01",
+      "iban": "NL91 ABNA 0417 1643 00"
+    },
+    "invoiceNumber": "VDB167156",
+    "issueDate": "2026-03-15",
+    "dueDate": "2026-04-14",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 1)",
+        "quantity": 3,
+        "unitPrice": 821.2,
+        "amount": 2463.6
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 2)",
+        "quantity": 7,
+        "unitPrice": 6.1,
+        "amount": 42.7
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 3)",
+        "quantity": 1,
+        "unitPrice": 7.45,
+        "amount": 7.45
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 4)",
+        "quantity": 1,
+        "unitPrice": 5.85,
+        "amount": 5.85
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 5)",
+        "quantity": 2,
+        "unitPrice": 937.1,
+        "amount": 1874.2
+      },
+      {
+        "description": "Customs clearance (delivery 6)",
+        "quantity": 4,
+        "unitPrice": 85.75,
+        "amount": 343
+      },
+      {
+        "description": "Handling fee (delivery 7)",
+        "quantity": 2,
+        "unitPrice": 19.25,
+        "amount": 38.5
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 8)",
+        "quantity": 3,
+        "unitPrice": 8.6,
+        "amount": 25.8
+      },
+      {
+        "description": "Customs clearance (delivery 9)",
+        "quantity": 7,
+        "unitPrice": 128.95,
+        "amount": 902.65
+      },
+      {
+        "description": "Customs clearance (delivery 10)",
+        "quantity": 6,
+        "unitPrice": 89.6,
+        "amount": 537.6
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 11)",
+        "quantity": 8,
+        "unitPrice": 817.2,
+        "amount": 6537.6
+      },
+      {
+        "description": "Fuel surcharge (delivery 12)",
+        "quantity": 6,
+        "unitPrice": 27,
+        "amount": 162
+      },
+      {
+        "description": "Fuel surcharge (delivery 13)",
+        "quantity": 2,
+        "unitPrice": 54.8,
+        "amount": 109.6
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 14)",
+        "quantity": 8,
+        "unitPrice": 8.35,
+        "amount": 66.8
+      }
+    ],
+    "subtotal": 13117.35,
+    "tax": 2754.64,
+    "total": 15871.99,
+    "notices": []
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Van der Berg Logistics B.V.",
+      "taxId": "NL853746219B01",
+      "iban": "NL91ABNA0417164300"
+    },
+    "invoiceNumber": "VDB167156",
+    "issueDate": "2026-03-15",
+    "dueDate": "2026-04-14",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 1)",
+        "quantity": 3,
+        "unitPrice": 82120,
+        "amount": 246360
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 2)",
+        "quantity": 7,
+        "unitPrice": 610,
+        "amount": 4270
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 3)",
+        "quantity": 1,
+        "unitPrice": 745,
+        "amount": 745
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 4)",
+        "quantity": 1,
+        "unitPrice": 585,
+        "amount": 585
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 5)",
+        "quantity": 2,
+        "unitPrice": 93710,
+        "amount": 187420
+      },
+      {
+        "description": "Customs clearance (delivery 6)",
+        "quantity": 4,
+        "unitPrice": 8575,
+        "amount": 34300
+      },
+      {
+        "description": "Handling fee (delivery 7)",
+        "quantity": 2,
+        "unitPrice": 1925,
+        "amount": 3850
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 8)",
+        "quantity": 3,
+        "unitPrice": 860,
+        "amount": 2580
+      },
+      {
+        "description": "Customs clearance (delivery 9)",
+        "quantity": 7,
+        "unitPrice": 12895,
+        "amount": 90265
+      },
+      {
+        "description": "Customs clearance (delivery 10)",
+        "quantity": 6,
+        "unitPrice": 8960,
+        "amount": 53760
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 11)",
+        "quantity": 8,
+        "unitPrice": 81720,
+        "amount": 653760
+      },
+      {
+        "description": "Fuel surcharge (delivery 12)",
+        "quantity": 6,
+        "unitPrice": 2700,
+        "amount": 16200
+      },
+      {
+        "description": "Fuel surcharge (delivery 13)",
+        "quantity": 2,
+        "unitPrice": 5480,
+        "amount": 10960
+      },
+      {
+        "description": "Pallet storage (per week) (delivery 14)",
+        "quantity": 8,
+        "unitPrice": 835,
+        "amount": 6680
+      }
+    ],
+    "subtotal": 1311735,
+    "tax": 275464,
+    "total": 1587199
+  },
+  "error": null
+}

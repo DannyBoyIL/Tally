@@ -1,0 +1,211 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSks45utiWV4vAwJjta",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Northwind Office Supply\",\"taxId\":\"84-2917365\",\"iban\":null},\"invoiceNumber\":\"INV-2026-6013\",\"issueDate\":\"2026-01-29\",\"dueDate\":\"2026-03-15\",\"currency\":\"USD\",\"lineItems\":[{\"description\":\"Ballpoint pens (box of 50)\",\"quantity\":12,\"unitPrice\":13.70,\"amount\":164.40},{\"description\":\"Copy paper, A4 (case of 10 reams)\",\"quantity\":8,\"unitPrice\":42.65,\"amount\":341.20},{\"description\":\"Ergonomic office chair\",\"quantity\":9,\"unitPrice\":242.90,\"amount\":2186.10},{\"description\":\"Desk organizer\",\"quantity\":4,\"unitPrice\":21.30,\"amount\":85.20},{\"description\":\"Shipping & handling\",\"quantity\":3,\"unitPrice\":12.70,\"amount\":38.10},{\"description\":\"Toner cartridge, black\",\"quantity\":6,\"unitPrice\":85.75,\"amount\":514.50}],\"subtotal\":3329.50,\"tax\":241.39,\"total\":3570.89,\"notices\":[]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4676,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 912,
+      "output_tokens_details": {
+        "thinking_tokens": 521
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Northwind Office Supply",
+        "taxId": "84-2917365",
+        "iban": null
+      },
+      "invoiceNumber": "INV-2026-6013",
+      "issueDate": "2026-01-29",
+      "dueDate": "2026-03-15",
+      "currency": "USD",
+      "lineItems": [
+        {
+          "description": "Ballpoint pens (box of 50)",
+          "quantity": 12,
+          "unitPrice": 13.7,
+          "amount": 164.4
+        },
+        {
+          "description": "Copy paper, A4 (case of 10 reams)",
+          "quantity": 8,
+          "unitPrice": 42.65,
+          "amount": 341.2
+        },
+        {
+          "description": "Ergonomic office chair",
+          "quantity": 9,
+          "unitPrice": 242.9,
+          "amount": 2186.1
+        },
+        {
+          "description": "Desk organizer",
+          "quantity": 4,
+          "unitPrice": 21.3,
+          "amount": 85.2
+        },
+        {
+          "description": "Shipping & handling",
+          "quantity": 3,
+          "unitPrice": 12.7,
+          "amount": 38.1
+        },
+        {
+          "description": "Toner cartridge, black",
+          "quantity": 6,
+          "unitPrice": 85.75,
+          "amount": 514.5
+        }
+      ],
+      "subtotal": 3329.5,
+      "tax": 241.39,
+      "total": 3570.89,
+      "notices": []
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4676,
+    "outputTokens": 912
+  },
+  "latencyMs": 4343,
+  "notices": [],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Northwind Office Supply",
+      "taxId": "84-2917365",
+      "iban": null
+    },
+    "invoiceNumber": "INV-2026-6013",
+    "issueDate": "2026-01-29",
+    "dueDate": "2026-03-15",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "Ballpoint pens (box of 50)",
+        "quantity": 12,
+        "unitPrice": 13.7,
+        "amount": 164.4
+      },
+      {
+        "description": "Copy paper, A4 (case of 10 reams)",
+        "quantity": 8,
+        "unitPrice": 42.65,
+        "amount": 341.2
+      },
+      {
+        "description": "Ergonomic office chair",
+        "quantity": 9,
+        "unitPrice": 242.9,
+        "amount": 2186.1
+      },
+      {
+        "description": "Desk organizer",
+        "quantity": 4,
+        "unitPrice": 21.3,
+        "amount": 85.2
+      },
+      {
+        "description": "Shipping & handling",
+        "quantity": 3,
+        "unitPrice": 12.7,
+        "amount": 38.1
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": 6,
+        "unitPrice": 85.75,
+        "amount": 514.5
+      }
+    ],
+    "subtotal": 3329.5,
+    "tax": 241.39,
+    "total": 3570.89,
+    "notices": []
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Northwind Office Supply",
+      "taxId": "84-2917365",
+      "iban": null
+    },
+    "invoiceNumber": "INV-2026-6013",
+    "issueDate": "2026-01-29",
+    "dueDate": "2026-03-15",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "Ballpoint pens (box of 50)",
+        "quantity": 12,
+        "unitPrice": 1370,
+        "amount": 16440
+      },
+      {
+        "description": "Copy paper, A4 (case of 10 reams)",
+        "quantity": 8,
+        "unitPrice": 4265,
+        "amount": 34120
+      },
+      {
+        "description": "Ergonomic office chair",
+        "quantity": 9,
+        "unitPrice": 24290,
+        "amount": 218610
+      },
+      {
+        "description": "Desk organizer",
+        "quantity": 4,
+        "unitPrice": 2130,
+        "amount": 8520
+      },
+      {
+        "description": "Shipping & handling",
+        "quantity": 3,
+        "unitPrice": 1270,
+        "amount": 3810
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": 6,
+        "unitPrice": 8575,
+        "amount": 51450
+      }
+    ],
+    "subtotal": 332950,
+    "tax": 24139,
+    "total": 357089
+  },
+  "error": null
+}

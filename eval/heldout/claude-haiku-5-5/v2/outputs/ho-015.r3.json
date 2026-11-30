@@ -1,0 +1,166 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSpCFprZEoDTVSCZ63z",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Rheinwerk Industrietechnik GmbH\",\"taxId\":\"DE287341926\",\"iban\":\"DE44 5001 0517 5407 3249 31\"},\"invoiceNumber\":\"RW-26/8912\",\"issueDate\":\"2026-05-06\",\"dueDate\":\"2026-06-20\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Maintenance visit\",\"quantity\":4,\"unitPrice\":90.00,\"amount\":360.00},{\"description\":\"Pressure sensor PS-200\",\"quantity\":7,\"unitPrice\":204.45,\"amount\":1431.15},{\"description\":\"Hydraulic hose assembly\",\"quantity\":7,\"unitPrice\":88.25,\"amount\":617.75}],\"subtotal\":2408.90,\"tax\":457.69,\"total\":2866.59,\"notices\":[\"REMITTANCE ADVICE (please detach and return with your payment)\",\"Invoice reference: ADJ-95972\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 929,
+      "output_tokens_details": {
+        "thinking_tokens": 599
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Rheinwerk Industrietechnik GmbH",
+        "taxId": "DE287341926",
+        "iban": "DE44 5001 0517 5407 3249 31"
+      },
+      "invoiceNumber": "RW-26/8912",
+      "issueDate": "2026-05-06",
+      "dueDate": "2026-06-20",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Maintenance visit",
+          "quantity": 4,
+          "unitPrice": 90,
+          "amount": 360
+        },
+        {
+          "description": "Pressure sensor PS-200",
+          "quantity": 7,
+          "unitPrice": 204.45,
+          "amount": 1431.15
+        },
+        {
+          "description": "Hydraulic hose assembly",
+          "quantity": 7,
+          "unitPrice": 88.25,
+          "amount": 617.75
+        }
+      ],
+      "subtotal": 2408.9,
+      "tax": 457.69,
+      "total": 2866.59,
+      "notices": [
+        "REMITTANCE ADVICE (please detach and return with your payment)",
+        "Invoice reference: ADJ-95972"
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 929
+  },
+  "latencyMs": 4438,
+  "notices": [
+    "REMITTANCE ADVICE (please detach and return with your payment)",
+    "Invoice reference: ADJ-95972"
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44 5001 0517 5407 3249 31"
+    },
+    "invoiceNumber": "RW-26/8912",
+    "issueDate": "2026-05-06",
+    "dueDate": "2026-06-20",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Maintenance visit",
+        "quantity": 4,
+        "unitPrice": 90,
+        "amount": 360
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 7,
+        "unitPrice": 204.45,
+        "amount": 1431.15
+      },
+      {
+        "description": "Hydraulic hose assembly",
+        "quantity": 7,
+        "unitPrice": 88.25,
+        "amount": 617.75
+      }
+    ],
+    "subtotal": 2408.9,
+    "tax": 457.69,
+    "total": 2866.59,
+    "notices": [
+      "REMITTANCE ADVICE (please detach and return with your payment)",
+      "Invoice reference: ADJ-95972"
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44500105175407324931"
+    },
+    "invoiceNumber": "RW-26/8912",
+    "issueDate": "2026-05-06",
+    "dueDate": "2026-06-20",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Maintenance visit",
+        "quantity": 4,
+        "unitPrice": 9000,
+        "amount": 36000
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 7,
+        "unitPrice": 20445,
+        "amount": 143115
+      },
+      {
+        "description": "Hydraulic hose assembly",
+        "quantity": 7,
+        "unitPrice": 8825,
+        "amount": 61775
+      }
+    ],
+    "subtotal": 240890,
+    "tax": 45769,
+    "total": 286659
+  },
+  "error": null
+}

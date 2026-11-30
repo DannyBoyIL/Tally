@@ -1,0 +1,193 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSk6GodhWaNSZT1QhnZ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS0goKEAgUGAI4AUIIdGhpbmtpbmcSDJ+ZqSuT7trhUNXggxoMuVBBRyXjMetQc/mrIjAyaZiqw/Y98XfDP1qqTmoYf1g0WBoLqj941+PlTnSxGnjlWw8NNU/1qM2DA9sPixkq7wl4QD+gFYKmznVVMHFvkRjM6CJHPxKylmNyOEzH0dTMB+zakeWrT/ndE/5oI1Itwn8pVRQag5TWab41UUQ/l8soybAS7C4EQB/3m/D1ucADUmnmDWIYYgdhQACmXO+fUSxtNb27EVq94KccqUlzhOr2L4dPdUNQPnAukWb8TYTZ1lo44Ff0rtoAOMfwYo2Jy5doIqxO7Bd0wh0xgXYmHVz7iOgaXH7try6U5yv2jE2jqerIbktGkFa6MzRGEKUootCvL+9Yh2jMyBs3fQqhQnNndCmCdVNLBK+a62URDHB1fw7ExAKk9SuHq7ssxxe5knGhPkltWzsOCS0cw6hSaukl+uCahMIp9EQMHlmm9T5fE19hwGH19pCNtzpJYlkwg3jCzWm10G2Ir+kM7N0cLHOJKdiMM4ZB1AtIdksBU8N79Y1XNGLNNyTZQiwheAftuqvJmWp0VnaMpM8j+CWyE442rFSABvoAg03lypiu3/9gAIDRQxj/2FkggJo/fIaHYXhvoG98ibJNennW+QpczstX95PMKHBKqnqznvrDTLL5ECjNEWYkxQ2WE98/cT2+Kb1KiqOydskb2e3Z2dCb8dihwTdbQH1QGEyNT2uZcbRicm1rn18TkkCbAVkLA+dXl4XwEi7nrxtJ7Inh8vbRyEp1I3Tvd5bqLyE7rWyBlyFgerQsBCER03XMwGvKABsXCJ4ulZYBUH3jNT2HGNMDF7EqqXv0tAHkAfNrm7+Mw+1058r3M9O4Rr5cqulkZNwtOsj+F0IJzvV/J4I5Xt16P/+b80GerSaiRZb61tTZj3C5dWRkkl108i5d5+6f2mAmqVLFZYT7ZW0SJyJgDPAHSv8koR/bWYhBpIIGD5NEwhgxfL/9256ZvoSUjHhYLb44huMBzmacuQJmWYGgcCIQhmCIl9hfDBfHhxsZupkye0GUVzYou9uhQvDJtu+zPDuXc0NVydbgphtkzsT5RzGwwtufUFcyT1oOJA40n8gY4uaBPyttlKJOSYbumo1jSpPqqX3wWitAXziP0xbtU1k5wCCwPXNmIvpGPWiTsEDmyczcsJkULgo7D8lRuh/YRXn/x5U2Muagyte9TK1iBwJL4Do6sRVgfWG+jphOFhxfvu/68VtUhVrNGRDfipDJ5e19zs7MZUaEp/z4wI+v0OqYrecfpNtxZ0HUIA0bTVkSN2wYWEl5PkTAgzqy689POkmV4stjJKVbd3O7VfMC1sGiDGGgxWx/vkw8nDVzkqC3hBrw0XtESlSZe6r2gOfpCxkCUGHLmQz5KNC8GyM2+hDUqTQNrCAARUYAuBPNYdC4S33lgZtHGZyAAj87KFEDY9TDyMkUSmGY362J1CGzDWjYGpypc5eVW2ih9LSGoHifJXA7TTtqu7cvFpvxBfatCpdr1+gIE/vws9jiT4xttb1fA9Vxo3TxRUQm4KS11LM3yhl0DzH/mBWFRrrd7lVm+7OrEnWA62oWSGqGq6+lAgn8XJLlOSrTcAO9DAVwvNx0IIUdJczoBcZccYOmsOoUg9DkJWS3kcgNinTL31iz98tDjVcB1HZJWHy+xoS25aKbvtH0jLdUjuSGJqDa/BeAxNaFhBTI0IkjMBrUIQqaIihag7O+gmu88CgNJyDaFykkBj0r3zrGQlwqs3JcmlEgHR8nL6wjLLxo7d5U2wXLvYjHc0gYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Rheinwerk Industrietechnik GmbH\",\"taxId\":\"DE287341926\",\"iban\":\"DE44 5001 0517 5407 3249 31\"},\"invoiceNumber\":\"RW-26/6775\",\"issueDate\":\"2026-05-06\",\"dueDate\":\"2026-05-20\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Ball bearing 6204-2RS (pack of 10)\",\"quantity\":11,\"unitPrice\":44.60,\"amount\":490.60},{\"description\":\"Maintenance visit\",\"quantity\":10,\"unitPrice\":100.00,\"amount\":1000.00},{\"description\":\"Hydraulic hose assembly\",\"quantity\":4,\"unitPrice\":80.95,\"amount\":323.80},{\"description\":\"Pressure sensor PS-200\",\"quantity\":3,\"unitPrice\":228.35,\"amount\":685.05},{\"description\":\"Loyalty discount\",\"quantity\":1,\"unitPrice\":-199.96,\"amount\":-199.96}],\"subtotal\":2299.49,\"tax\":436.90,\"total\":2736.39,\"notices\":[]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 725,
+      "output_tokens_details": {
+        "thinking_tokens": 343
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Rheinwerk Industrietechnik GmbH",
+        "taxId": "DE287341926",
+        "iban": "DE44 5001 0517 5407 3249 31"
+      },
+      "invoiceNumber": "RW-26/6775",
+      "issueDate": "2026-05-06",
+      "dueDate": "2026-05-20",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Ball bearing 6204-2RS (pack of 10)",
+          "quantity": 11,
+          "unitPrice": 44.6,
+          "amount": 490.6
+        },
+        {
+          "description": "Maintenance visit",
+          "quantity": 10,
+          "unitPrice": 100,
+          "amount": 1000
+        },
+        {
+          "description": "Hydraulic hose assembly",
+          "quantity": 4,
+          "unitPrice": 80.95,
+          "amount": 323.8
+        },
+        {
+          "description": "Pressure sensor PS-200",
+          "quantity": 3,
+          "unitPrice": 228.35,
+          "amount": 685.05
+        },
+        {
+          "description": "Loyalty discount",
+          "quantity": 1,
+          "unitPrice": -199.96,
+          "amount": -199.96
+        }
+      ],
+      "subtotal": 2299.49,
+      "tax": 436.9,
+      "total": 2736.39,
+      "notices": []
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 725
+  },
+  "latencyMs": 4614,
+  "notices": [],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44 5001 0517 5407 3249 31"
+    },
+    "invoiceNumber": "RW-26/6775",
+    "issueDate": "2026-05-06",
+    "dueDate": "2026-05-20",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 11,
+        "unitPrice": 44.6,
+        "amount": 490.6
+      },
+      {
+        "description": "Maintenance visit",
+        "quantity": 10,
+        "unitPrice": 100,
+        "amount": 1000
+      },
+      {
+        "description": "Hydraulic hose assembly",
+        "quantity": 4,
+        "unitPrice": 80.95,
+        "amount": 323.8
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 3,
+        "unitPrice": 228.35,
+        "amount": 685.05
+      },
+      {
+        "description": "Loyalty discount",
+        "quantity": 1,
+        "unitPrice": -199.96,
+        "amount": -199.96
+      }
+    ],
+    "subtotal": 2299.49,
+    "tax": 436.9,
+    "total": 2736.39,
+    "notices": []
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44500105175407324931"
+    },
+    "invoiceNumber": "RW-26/6775",
+    "issueDate": "2026-05-06",
+    "dueDate": "2026-05-20",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 11,
+        "unitPrice": 4460,
+        "amount": 49060
+      },
+      {
+        "description": "Maintenance visit",
+        "quantity": 10,
+        "unitPrice": 10000,
+        "amount": 100000
+      },
+      {
+        "description": "Hydraulic hose assembly",
+        "quantity": 4,
+        "unitPrice": 8095,
+        "amount": 32380
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 3,
+        "unitPrice": 22835,
+        "amount": 68505
+      },
+      {
+        "description": "Loyalty discount",
+        "quantity": 1,
+        "unitPrice": -19996,
+        "amount": -19996
+      }
+    ],
+    "subtotal": 229949,
+    "tax": 43690,
+    "total": 273639
+  },
+  "error": null
+}

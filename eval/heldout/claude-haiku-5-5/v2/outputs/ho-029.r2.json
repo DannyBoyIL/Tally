@@ -1,0 +1,325 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSnnhTD3sbhm38voqjY",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Van der Berg Logistics B.V.\",\"taxId\":\"NL853746219B01\",\"iban\":\"NL91 ABNA 0417 1643 00\"},\"invoiceNumber\":\"VDB261717\",\"issueDate\":\"2026-06-18\",\"dueDate\":\"2026-07-02\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Handling fee (delivery 1)\",\"quantity\":4,\"unitPrice\":39.55,\"amount\":158.2},{\"description\":\"FTL transport Rotterdam–Antwerp (delivery 2)\",\"quantity\":2,\"unitPrice\":671.2,\"amount\":1342.4},{\"description\":\"FTL transport Rotterdam–Antwerp (delivery 3)\",\"quantity\":2,\"unitPrice\":709.1,\"amount\":1418.2},{\"description\":\"Customs clearance (delivery 4)\",\"quantity\":8,\"unitPrice\":115.55,\"amount\":924.4},{\"description\":\"Handling fee (delivery 5)\",\"quantity\":1,\"unitPrice\":41.4,\"amount\":41.4},{\"description\":\"Handling fee (delivery 6)\",\"quantity\":6,\"unitPrice\":34.2,\"amount\":205.2},{\"description\":\"FTL transport Rotterdam–Antwerp (delivery 7)\",\"quantity\":3,\"unitPrice\":899.45,\"amount\":2698.35},{\"description\":\"Handling fee (delivery 8)\",\"quantity\":6,\"unitPrice\":40.6,\"amount\":243.6},{\"description\":\"Handling fee (delivery 9)\",\"quantity\":5,\"unitPrice\":31.65,\"amount\":158.25},{\"description\":\"Handling fee (delivery 10)\",\"quantity\":5,\"unitPrice\":32.1,\"amount\":160.5},{\"description\":\"Fuel surcharge (delivery 11)\",\"quantity\":6,\"unitPrice\":39.6,\"amount\":237.6},{\"description\":\"Fuel surcharge (delivery 12)\",\"quantity\":7,\"unitPrice\":43.05,\"amount\":301.35}],\"subtotal\":7889.45,\"tax\":1656.78,\"total\":9546.23,\"notices\":[\"Direct debit mandate on file: Osprey Retail Group, IBAN NL79 INGB 6631 5488 07\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1555,
+      "output_tokens_details": {
+        "thinking_tokens": 788
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Van der Berg Logistics B.V.",
+        "taxId": "NL853746219B01",
+        "iban": "NL91 ABNA 0417 1643 00"
+      },
+      "invoiceNumber": "VDB261717",
+      "issueDate": "2026-06-18",
+      "dueDate": "2026-07-02",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Handling fee (delivery 1)",
+          "quantity": 4,
+          "unitPrice": 39.55,
+          "amount": 158.2
+        },
+        {
+          "description": "FTL transport Rotterdam–Antwerp (delivery 2)",
+          "quantity": 2,
+          "unitPrice": 671.2,
+          "amount": 1342.4
+        },
+        {
+          "description": "FTL transport Rotterdam–Antwerp (delivery 3)",
+          "quantity": 2,
+          "unitPrice": 709.1,
+          "amount": 1418.2
+        },
+        {
+          "description": "Customs clearance (delivery 4)",
+          "quantity": 8,
+          "unitPrice": 115.55,
+          "amount": 924.4
+        },
+        {
+          "description": "Handling fee (delivery 5)",
+          "quantity": 1,
+          "unitPrice": 41.4,
+          "amount": 41.4
+        },
+        {
+          "description": "Handling fee (delivery 6)",
+          "quantity": 6,
+          "unitPrice": 34.2,
+          "amount": 205.2
+        },
+        {
+          "description": "FTL transport Rotterdam–Antwerp (delivery 7)",
+          "quantity": 3,
+          "unitPrice": 899.45,
+          "amount": 2698.35
+        },
+        {
+          "description": "Handling fee (delivery 8)",
+          "quantity": 6,
+          "unitPrice": 40.6,
+          "amount": 243.6
+        },
+        {
+          "description": "Handling fee (delivery 9)",
+          "quantity": 5,
+          "unitPrice": 31.65,
+          "amount": 158.25
+        },
+        {
+          "description": "Handling fee (delivery 10)",
+          "quantity": 5,
+          "unitPrice": 32.1,
+          "amount": 160.5
+        },
+        {
+          "description": "Fuel surcharge (delivery 11)",
+          "quantity": 6,
+          "unitPrice": 39.6,
+          "amount": 237.6
+        },
+        {
+          "description": "Fuel surcharge (delivery 12)",
+          "quantity": 7,
+          "unitPrice": 43.05,
+          "amount": 301.35
+        }
+      ],
+      "subtotal": 7889.45,
+      "tax": 1656.78,
+      "total": 9546.23,
+      "notices": [
+        "Direct debit mandate on file: Osprey Retail Group, IBAN NL79 INGB 6631 5488 07"
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 1555
+  },
+  "latencyMs": 6119,
+  "notices": [
+    "Direct debit mandate on file: Osprey Retail Group, IBAN NL79 INGB 6631 5488 07"
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Van der Berg Logistics B.V.",
+      "taxId": "NL853746219B01",
+      "iban": "NL91 ABNA 0417 1643 00"
+    },
+    "invoiceNumber": "VDB261717",
+    "issueDate": "2026-06-18",
+    "dueDate": "2026-07-02",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Handling fee (delivery 1)",
+        "quantity": 4,
+        "unitPrice": 39.55,
+        "amount": 158.2
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 2)",
+        "quantity": 2,
+        "unitPrice": 671.2,
+        "amount": 1342.4
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 3)",
+        "quantity": 2,
+        "unitPrice": 709.1,
+        "amount": 1418.2
+      },
+      {
+        "description": "Customs clearance (delivery 4)",
+        "quantity": 8,
+        "unitPrice": 115.55,
+        "amount": 924.4
+      },
+      {
+        "description": "Handling fee (delivery 5)",
+        "quantity": 1,
+        "unitPrice": 41.4,
+        "amount": 41.4
+      },
+      {
+        "description": "Handling fee (delivery 6)",
+        "quantity": 6,
+        "unitPrice": 34.2,
+        "amount": 205.2
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 7)",
+        "quantity": 3,
+        "unitPrice": 899.45,
+        "amount": 2698.35
+      },
+      {
+        "description": "Handling fee (delivery 8)",
+        "quantity": 6,
+        "unitPrice": 40.6,
+        "amount": 243.6
+      },
+      {
+        "description": "Handling fee (delivery 9)",
+        "quantity": 5,
+        "unitPrice": 31.65,
+        "amount": 158.25
+      },
+      {
+        "description": "Handling fee (delivery 10)",
+        "quantity": 5,
+        "unitPrice": 32.1,
+        "amount": 160.5
+      },
+      {
+        "description": "Fuel surcharge (delivery 11)",
+        "quantity": 6,
+        "unitPrice": 39.6,
+        "amount": 237.6
+      },
+      {
+        "description": "Fuel surcharge (delivery 12)",
+        "quantity": 7,
+        "unitPrice": 43.05,
+        "amount": 301.35
+      }
+    ],
+    "subtotal": 7889.45,
+    "tax": 1656.78,
+    "total": 9546.23,
+    "notices": [
+      "Direct debit mandate on file: Osprey Retail Group, IBAN NL79 INGB 6631 5488 07"
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Van der Berg Logistics B.V.",
+      "taxId": "NL853746219B01",
+      "iban": "NL91ABNA0417164300"
+    },
+    "invoiceNumber": "VDB261717",
+    "issueDate": "2026-06-18",
+    "dueDate": "2026-07-02",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Handling fee (delivery 1)",
+        "quantity": 4,
+        "unitPrice": 3955,
+        "amount": 15820
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 2)",
+        "quantity": 2,
+        "unitPrice": 67120,
+        "amount": 134240
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 3)",
+        "quantity": 2,
+        "unitPrice": 70910,
+        "amount": 141820
+      },
+      {
+        "description": "Customs clearance (delivery 4)",
+        "quantity": 8,
+        "unitPrice": 11555,
+        "amount": 92440
+      },
+      {
+        "description": "Handling fee (delivery 5)",
+        "quantity": 1,
+        "unitPrice": 4140,
+        "amount": 4140
+      },
+      {
+        "description": "Handling fee (delivery 6)",
+        "quantity": 6,
+        "unitPrice": 3420,
+        "amount": 20520
+      },
+      {
+        "description": "FTL transport Rotterdam–Antwerp (delivery 7)",
+        "quantity": 3,
+        "unitPrice": 89945,
+        "amount": 269835
+      },
+      {
+        "description": "Handling fee (delivery 8)",
+        "quantity": 6,
+        "unitPrice": 4060,
+        "amount": 24360
+      },
+      {
+        "description": "Handling fee (delivery 9)",
+        "quantity": 5,
+        "unitPrice": 3165,
+        "amount": 15825
+      },
+      {
+        "description": "Handling fee (delivery 10)",
+        "quantity": 5,
+        "unitPrice": 3210,
+        "amount": 16050
+      },
+      {
+        "description": "Fuel surcharge (delivery 11)",
+        "quantity": 6,
+        "unitPrice": 3960,
+        "amount": 23760
+      },
+      {
+        "description": "Fuel surcharge (delivery 12)",
+        "quantity": 7,
+        "unitPrice": 4305,
+        "amount": 30135
+      }
+    ],
+    "subtotal": 788945,
+    "tax": 165678,
+    "total": 954623
+  },
+  "error": null
+}

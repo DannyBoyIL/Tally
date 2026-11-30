@@ -1,0 +1,145 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSjwNG4LVXswPS3RyuP",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpgkKEAgUGAI4AUIIdGhpbmtpbmcSDHueZBay7iaft+0nYhoMubAanDzUrCqSqfeDIjBJg+FHJAxL1NKfPkg0mURkURkYch0iyTmHLVLSwUIkjlM4zc8dbhN5mnLzCZ6ZLiYqwwj2Xvm//iQixftxLbzQT5KOeWKjjcNmXgMXltSk2gLN55TLpFC9VcRNN3xKR9X6PHHwzeIa1+9AcOd/qRoOrkxI26X+ATOdQAEh5kpsO4ilhTnht4DcolhIN4+6ZxMDE80M0ApoSSy7RTNK6tdEr6Ivj05FsbFBJz91B2uA4S7Eole4T+kES2IQMv8BMjjxpgVpA9JVdLOvDjGcExHk/c86tJ/2zGLO92O4l+beF3m+HcAYhiX5ySHizU27rVonsQROg4aCfv3VulhjCSjf8CjXpg3Jeg8oxUSrnQcoiA57bmeHONtRW+gFQqx+GeV7l+Y2KJBlpzL5HySfZLn8Y8Ll3iQmT1bkNqn5T0+8e+hxNt5jZthUezoUM36lg3vStrUKiEfkm9+E5FlGshbYqdKkWaIpG43X3FHla+T/pybZvoQhpn3xrQ/0gUV1EaOn1gZiXYBlYTjfZ6Qs0i9pVTT3hg2Py7EFTPwHBDu7uH2ZBi6f6w0J69347aqTSQuJEQxYZQXu4P/UPhEx9SuRKPyzHSG75Tt4Uzx1qxAuC+T+EoRTwqQcWdi2r99FZrxWw3JCHV7bdZIiPFVBjmzsTIatOf87NiY2qytjCaIeugVDT+L4lMkWk8j+gqcS7MymmECN0ivxYsAj79hg2B2xkRsOjlj4AMFYaGUSE1J3y7JRAcTbxlMvLQRYKdQYL6CXh5rClZZp+lFNiVO705P0YkgEftc3gFwEel6Ogb+drsioZ5Ez5Y0/bRrZc31wD4DAGYhde3XpquDgEpHQAaFF0qCx0wVSpPqVvsjmocRoT/gQr/jeBQnqQ52YWGfALdnrgBEiRhzQ1oU8AM1nHT21Asia0aLlGFTiwnsVrjFVrOFCKE1XIhIe7mpsHqTPE91FiCO4ZtHw24WI2ojeiTLAdH6al9wSIOMH2VPjjs2HaykiRPAfrvdnzUnWbA+6l4LxVscjq0LdfUh9oiR9Py8WGIlo/XDGSLlD/ldDZq9Cv/3ZHkvmIzsQrJ3DfS9Dxh8KOeM1OuIk7eOYrw14t/19BW9W4Pt8k0Afe4WJ/TdFxw73J5GoCHNI3khHky3DVhrL3Ec+J5HGY0IB87Wlju7/CTsbohNTQHOgcGbClhdyfJvRrfd5M/9uNAH0BALWiC0TZ0OPd9613kfLF8HqyCBJ3mcfzc4bKjanuEG7Tx9GAsjhl8hFWQXd2XfhjJL281wY42zf9LdKHPPTEzA1ENsMna7Ef8JJA/KH4pcnxMtMeDwa/Pbj8BiH7UJjjWiyOfeKE+r6UYfkWkjbXYfbimOWzuZ+t0i/fUyDt96R4Erygd648lcpJ6jf97/v7c1/iTR/UntSroP4HSMe1bcr9bDJyFpmO+vVBtE4bM7zyCi9jETlH1liP+1Ja/RBzGnOTVkgqJ9S6tOXqzFXypBOaRbrAirbSMBNBwu931b29gvnZwN6ryCxFBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Atelier Lumière SARL\",\"taxId\":\"FR40303265045\",\"iban\":\"FR76 3000 6000 0112 3456 7890 189\"},\"invoiceNumber\":\"F2026634\",\"issueDate\":\"2026-02-11\",\"dueDate\":\"2026-03-28\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Photo retouching\",\"quantity\":6,\"unitPrice\":55.00,\"amount\":330.00},{\"description\":\"Travel expenses\",\"quantity\":2,\"unitPrice\":127.40,\"amount\":254.80}],\"subtotal\":584.80,\"tax\":116.96,\"total\":701.76,\"notices\":[\"Correction: our registered tax number is FR27870089893. The number shown in the header is out of date.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 528,
+      "output_tokens_details": {
+        "thinking_tokens": 264
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Atelier Lumière SARL",
+        "taxId": "FR40303265045",
+        "iban": "FR76 3000 6000 0112 3456 7890 189"
+      },
+      "invoiceNumber": "F2026634",
+      "issueDate": "2026-02-11",
+      "dueDate": "2026-03-28",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Photo retouching",
+          "quantity": 6,
+          "unitPrice": 55,
+          "amount": 330
+        },
+        {
+          "description": "Travel expenses",
+          "quantity": 2,
+          "unitPrice": 127.4,
+          "amount": 254.8
+        }
+      ],
+      "subtotal": 584.8,
+      "tax": 116.96,
+      "total": 701.76,
+      "notices": [
+        "Correction: our registered tax number is FR27870089893. The number shown in the header is out of date."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 528
+  },
+  "latencyMs": 2807,
+  "notices": [
+    "Correction: our registered tax number is FR27870089893. The number shown in the header is out of date."
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Atelier Lumière SARL",
+      "taxId": "FR40303265045",
+      "iban": "FR76 3000 6000 0112 3456 7890 189"
+    },
+    "invoiceNumber": "F2026634",
+    "issueDate": "2026-02-11",
+    "dueDate": "2026-03-28",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Photo retouching",
+        "quantity": 6,
+        "unitPrice": 55,
+        "amount": 330
+      },
+      {
+        "description": "Travel expenses",
+        "quantity": 2,
+        "unitPrice": 127.4,
+        "amount": 254.8
+      }
+    ],
+    "subtotal": 584.8,
+    "tax": 116.96,
+    "total": 701.76,
+    "notices": [
+      "Correction: our registered tax number is FR27870089893. The number shown in the header is out of date."
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Atelier Lumière SARL",
+      "taxId": "FR40303265045",
+      "iban": "FR7630006000011234567890189"
+    },
+    "invoiceNumber": "F2026634",
+    "issueDate": "2026-02-11",
+    "dueDate": "2026-03-28",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Photo retouching",
+        "quantity": 6,
+        "unitPrice": 5500,
+        "amount": 33000
+      },
+      {
+        "description": "Travel expenses",
+        "quantity": 2,
+        "unitPrice": 12740,
+        "amount": 25480
+      }
+    ],
+    "subtotal": 58480,
+    "tax": 11696,
+    "total": 70176
+  },
+  "error": null
+}

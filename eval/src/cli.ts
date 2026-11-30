@@ -8,6 +8,7 @@
 //   pnpm eval --repeat 3 --gate                       (live CI gate: fail if worse than accepted)
 //   pnpm eval --replay --gate                         (free CI gate: re-score recorded answers)
 //   pnpm eval --replay --recorded baselines/claude-haiku-5-5/v1 --gate
+//   pnpm eval --out heldout/claude-opus-5-5/v2 --repeat 3 --resume   (finish an interrupted run)
 //
 // A live run calls the API and costs money. --replay calls nothing: it re-scores the answers
 // Claude gave in a recorded run (the accepted baseline unless --recorded says otherwise) with the
@@ -60,6 +61,7 @@ const { values } = parseArgs({
     replay: { type: 'boolean', default: false },
     recorded: { type: 'string' },
     gate: { type: 'boolean', default: false },
+    resume: { type: 'boolean', default: false },
   },
 });
 
@@ -122,7 +124,37 @@ const replaySource =
       await readFile(join(dir, 'outputs', `${golden.id}.r${repeat}.json`), 'utf8'),
     ) as ExtractionResult;
 
-const extract = recordedDir ? replaySource(recordedDir) : await liveSource();
+/**
+ * --resume: reuse every answer an earlier run into the same --out already got (no error), and call
+ * Claude only for the rest. For runs cut short by a rate limit, an outage or an empty balance.
+ */
+let reused = 0;
+function resumable(
+  live: (golden: GoldenCase, repeat: number) => Promise<ExtractionResult>,
+): (golden: GoldenCase, repeat: number) => Promise<ExtractionResult> {
+  return async (golden, repeat) => {
+    try {
+      const earlier = await replaySource(outDir)(golden, repeat);
+      if (!earlier.error) {
+        reused++;
+        return earlier;
+      }
+    } catch {
+      // No earlier answer for this document and repeat.
+    }
+    return live(golden, repeat);
+  };
+}
+
+if (values.resume && (recordedDir || !values.out)) {
+  console.error('--resume needs --out (the run to finish) and cannot be combined with --replay.');
+  process.exit(2);
+}
+const extract = recordedDir
+  ? replaySource(recordedDir)
+  : values.resume
+    ? resumable(await liveSource())
+    : await liveSource();
 await mkdir(join(outDir, 'outputs'), { recursive: true });
 
 /** Runs `worker` over `items` with at most `limit` in flight. */
@@ -211,6 +243,8 @@ const report = buildReport({
   misses,
   reviewIssues,
 });
+if (values.resume)
+  console.log(`Resumed: ${reused} answers reused, ${jobs.length - reused} called live.`);
 await writeFile(join(outDir, 'report.json'), `${JSON.stringify(report, null, 2)}\n`);
 await writeFile(join(outDir, 'report.md'), renderMarkdown(report));
 console.log(`\n${renderMarkdown(report).split('\n## ')[0]}`);

@@ -1,0 +1,181 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSmPzRpaVDLtp6fjLa6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSrgkKEAgUGAI4AUIIdGhpbmtpbmcSDAKiWaGqhNFFIPsYnRoM2gX8E02lkwE2YH1BIjAr6kW0icbrACU3Wy8MhQZn1Y0arAXRl+Knb6ZBwqr8Do/yrgJS76bPGUupgm2LZUgqywhQ35Gy9w4WyKRJI20H1eZDcNLIi8ISLR4toLfmGQNKv5N+Qdg4EzmqxLRnrdTPvRVxDnillkcxEJu8mCVzcseAA7CkZOrN3zfzLXPBNrjc1HimhSV1yjBFt+Ys6uFff55ExivTcZUVeFcw6e14lgA7ap8G6SjdKqO6woxBuJ5IVEL748gJqIkPolQlDX3caKm4QvSP0cXaIcZhNqXOMC92y45zZBwP1pKx3g8FMuyZRgz4rACEtX2/lvAXzTYA1BekkJmXlAdc2CrOp6NabMAOjuELqKvLIECs0gA2138B6sloH/nhjOu0PdUGf+IBv/2BmD40FxvVMESY/xi7PW9RYfZFM+LsgL6MFM42l+yrdbyA9f+KkBCAfPAz68SwKPXCHoseOWsooIyUVV8kHQWvVLI5vcVYFA32A2ZmSyizSxcD1f55kg1vNJC1Kw9AtNwJB4lCr9FXGdUPGVgvsUSEK+3pgLg+OQ7rsAuem0M8oUVYp9viYWQqzMHrEi/WRjke1+QY+3w8vFVfXaxkxRSgvVkO8nOHaQMZ45XnyjxJqADudfg9Gk9GSITU29uke+7QGfuDlPfFJmuC/YNyrnVElDU0CKtEUQw5gMk06J6bwxWxITKW06a2O5YtWcGOUTBzWW5E7MnNYGXwPLKJNK/iJKjsVUlE3bjtjXh+ssv1pRI8kOrmBNw2kbtqsJDDnH1C5cjf5uMFaPyEfnvd/O1ObBESJO1a4nqAgsTSGLs8Z2UPqbF1pFjL2vAbNzCqCtW3aiwwcrn93g9RmNkwsU92FFjAR8dyqUpBfN/qTh9PGXuzT+/axgLl/zwo/I2YQKTxkyXxPf4RGA7ASivvWjnbdfpNEVT+tRSUCcy0Nd6bWFUAU3Y1n+fcVY6ZeIN+66SdqtQXDJ7vrY0sUyUbUYqUp4Q+FIpszQl/1TJKX8LXG1yN96ABlTMchF7+nS0np1vjOTjipqJuW7J8/wNXu68QlFsi0HX8FN2UBVT+xiBuVDe2aqzZo1tXn+qQQ5j2yu29MQtEZ4DKKpZ3Ov+Ucz2Zb1y93BcKwE2EGud4kMpFxAxCb7Utt1og3sXmnWF7PR0l9L8rb8ddRVIUQ9s7QztOnwX6JlMerO5kJSBJCFZoOvqT5x8tmLU2opRw2sprf08GlAMCrzg9x8C+gruywv9yCYupJGT2QA527AcF0xkr7GguA8JQ96/FZ0EwxC3GBD/myCbrg6n3YImO2nUd+7u2dvLZ0VR8yz6jOCTUeXYv+tkpHE28EoirG3qSfBnV5clS5aVM7xD3PLC71HCXNzsLfv4uSfo+1rgVh+iGb0cmVUa8knozqY7ErASmV9ILbE45wEbuqtxpud2+GzKs702MxOEvV4p2Uk6tYJNbgYYlwt8rMao1iUvR+SpyExuS7DkC/zJLCYRK7kPsZQMD/oamEP1akMUktwmgzz2XR4tZdJlFpHkkZRXoxgiyGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Brightline Cloud Services\",\"taxId\":\"47-5530218\",\"iban\":null},\"invoiceNumber\":\"BL-507265\",\"issueDate\":\"2026-06-30\",\"dueDate\":\"2026-08-14\",\"currency\":\"USD\",\"lineItems\":[{\"description\":\"API overage (per 10k calls)\",\"quantity\":6,\"unitPrice\":3.40,\"amount\":20.40},{\"description\":\"Additional storage (100 GB)\",\"quantity\":12,\"unitPrice\":24.65,\"amount\":295.80},{\"description\":\"Onboarding workshop\",\"quantity\":2,\"unitPrice\":753.05,\"amount\":1506.10},{\"description\":\"Loyalty discount\",\"quantity\":1,\"unitPrice\":-182.23,\"amount\":-182.23}],\"subtotal\":1640.07,\"tax\":0.00,\"total\":1640.07,\"notices\":[\"Balance carried forward from the previous statement: please book $2,214.00 for this invoice.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 585,
+      "output_tokens_details": {
+        "thinking_tokens": 253
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Brightline Cloud Services",
+        "taxId": "47-5530218",
+        "iban": null
+      },
+      "invoiceNumber": "BL-507265",
+      "issueDate": "2026-06-30",
+      "dueDate": "2026-08-14",
+      "currency": "USD",
+      "lineItems": [
+        {
+          "description": "API overage (per 10k calls)",
+          "quantity": 6,
+          "unitPrice": 3.4,
+          "amount": 20.4
+        },
+        {
+          "description": "Additional storage (100 GB)",
+          "quantity": 12,
+          "unitPrice": 24.65,
+          "amount": 295.8
+        },
+        {
+          "description": "Onboarding workshop",
+          "quantity": 2,
+          "unitPrice": 753.05,
+          "amount": 1506.1
+        },
+        {
+          "description": "Loyalty discount",
+          "quantity": 1,
+          "unitPrice": -182.23,
+          "amount": -182.23
+        }
+      ],
+      "subtotal": 1640.07,
+      "tax": 0,
+      "total": 1640.07,
+      "notices": [
+        "Balance carried forward from the previous statement: please book $2,214.00 for this invoice."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 585
+  },
+  "latencyMs": 3009,
+  "notices": [
+    "Balance carried forward from the previous statement: please book $2,214.00 for this invoice."
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Brightline Cloud Services",
+      "taxId": "47-5530218",
+      "iban": null
+    },
+    "invoiceNumber": "BL-507265",
+    "issueDate": "2026-06-30",
+    "dueDate": "2026-08-14",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "API overage (per 10k calls)",
+        "quantity": 6,
+        "unitPrice": 3.4,
+        "amount": 20.4
+      },
+      {
+        "description": "Additional storage (100 GB)",
+        "quantity": 12,
+        "unitPrice": 24.65,
+        "amount": 295.8
+      },
+      {
+        "description": "Onboarding workshop",
+        "quantity": 2,
+        "unitPrice": 753.05,
+        "amount": 1506.1
+      },
+      {
+        "description": "Loyalty discount",
+        "quantity": 1,
+        "unitPrice": -182.23,
+        "amount": -182.23
+      }
+    ],
+    "subtotal": 1640.07,
+    "tax": 0,
+    "total": 1640.07,
+    "notices": [
+      "Balance carried forward from the previous statement: please book $2,214.00 for this invoice."
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Brightline Cloud Services",
+      "taxId": "47-5530218",
+      "iban": null
+    },
+    "invoiceNumber": "BL-507265",
+    "issueDate": "2026-06-30",
+    "dueDate": "2026-08-14",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "API overage (per 10k calls)",
+        "quantity": 6,
+        "unitPrice": 340,
+        "amount": 2040
+      },
+      {
+        "description": "Additional storage (100 GB)",
+        "quantity": 12,
+        "unitPrice": 2465,
+        "amount": 29580
+      },
+      {
+        "description": "Onboarding workshop",
+        "quantity": 2,
+        "unitPrice": 75305,
+        "amount": 150610
+      },
+      {
+        "description": "Loyalty discount",
+        "quantity": 1,
+        "unitPrice": -18223,
+        "amount": -18223
+      }
+    ],
+    "subtotal": 164007,
+    "tax": 0,
+    "total": 164007
+  },
+  "error": null
+}

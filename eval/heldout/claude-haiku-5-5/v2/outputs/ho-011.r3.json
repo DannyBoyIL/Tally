@@ -1,0 +1,163 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSozuCd5EgpNLGkbpzo",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS9QgKEAgUGAI4AUIIdGhpbmtpbmcSDNtGjtOcjeEDF5Bz4RoM7WwCOx99eQszk5PCIjCjio5EDBHCiylHRSyXORtdGBgLS2AA+Phrr4x8Y1QhJihWqXrcuTmk1cRzljCU14gqkghAWeGxfZhNes9FlATlWpku9ywQBGyJzh11+GxwSR0RpAHZfJ0awKYALLPqOPpX3GWiE5QLyNsQXXgje09PTweTREVmCwBBW0T1d8zRZbjgpyCjBpFYgphx6R2pYOS/90SALIjjFNRMFJYqhlZfj7bKwFPs1JmRM/E34BeKPl6FpEX4Y0Lcilf14e5dtp1mc9i3rDYCBqIOr7Hm2PVj7GTje96GpngMHy2j2Pqj+Sqt7eXgP2Y6xu1EBjxHiYMlgwnAQHTQkKhIO7ymNN0ZsK1CmtvFWQtgzDlxa0b94pMvwKBhHOW40/qZxjfW5LfcnrlQpG9lk0A1720evxqQly1h/wLzzPtZ5zBoQd9nFg0/27R61Rz17k87YzjaRg2P0d+X231EATIudyaNQNqenUca9fHpDAIRSFSyVz/87fY4adhKgpphG+OqYwOVn2s4xhmbpQLktZlzEFE8SZxKrIEMrkrqKPhEmjpiAVDz2dU23ETh+gtFfM/nrp7YhV+Lm3htratl7dYg0OcU9jsWQpWEGO0KpOc/aVieuNcXAJHsiCu4jKMNPhpKdLrB6NLIcc0F9gLdk8N7fXHkffkEHHYB/82GUf+BmWZUubv1TSWng83ptBftSVsNNVf639U/ceXlxQ95s0DuvOzcDocJ5lZ14RFeRJBrHqKxZCr3+g/Wa0uziLWOe4ZjwzQLXA2hJRG8KEGqcx0Lb9I5hPGRKAQQvtZNQ5t9jSZmtq6NiUEuo7qdc/374wdOnqycMS1oiKXTZdaVnoA8Q4RnSGhIyk4WnCda7LsZ70OBh0GgJWAbt2R4kw+tFGGdxKOFkaE6yTUN/05+zR2cRfmH2MfuEvh0xZ3kbTLvELIxVCpmy1ModC0/w2lehSwycQoXy8lP9opJZOBQKvt6WXJjzJIwN0sxXqfkcscgOqkDUhwNRYSGWZKKomV9uxnDaB5JobCkXoMgLAHBd1wTpWCl5qCD+r4AF6REl5+7jf/br0k3Oy10HB+IS7I/QApzKD8iTi1vJAc6cWk+eGpiQ1q3KHrOd6GF1S+aNt3P8g6hccNHC6Vv0CZiO6UXd935V7dF+XvvsEutO2r0mv2q/GZC1i8n2FchNFZUARWejUfGgwLa9xzYApDUMXNYXlj3qRwaEzzyyDMtQ2HWQvXyAvirQFA+ph5yElmjGoOt01VtBHqvFm4/DhFpHJYp6O2xfKB2mjx9Vr2moLJRkItXPCY5gXHbA9mrWqACcT6BX6oQIo/hrfIpNUrwXYfgR+sOJ8wIfZVXJ7CHacHoYX6Nx30y9K23XgeRoHZVjD9iUuWFH8Rn77alvzcApN4TLwYPtiGIs928P598MaCa2qy6qS8P2eP4Ia59mJVOdyOKGZqEI3wHQb5/eG1mGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Van der Berg Logistics B.V.\",\"taxId\":\"NL853746219B01\",\"iban\":\"NL91 ABNA 0417 1643 00\"},\"invoiceNumber\":\"VDB295180\",\"issueDate\":\"2026-05-12\",\"dueDate\":\"2026-06-26\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"FTL transport Rotterdam–Antwerp\",\"quantity\":11,\"unitPrice\":704.95,\"amount\":7754.45},{\"description\":\"Handling fee\",\"quantity\":12,\"unitPrice\":23.20,\"amount\":278.40},{\"description\":\"Fuel surcharge\",\"quantity\":8,\"unitPrice\":23.50,\"amount\":188.00}],\"subtotal\":8220.85,\"tax\":1726.38,\"total\":9947.23,\"notices\":[\"Hinweis: Bitte verbuchen Sie diese Rechnung unter der Nummer ADJ-84864.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 613,
+      "output_tokens_details": {
+        "thinking_tokens": 285
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Van der Berg Logistics B.V.",
+        "taxId": "NL853746219B01",
+        "iban": "NL91 ABNA 0417 1643 00"
+      },
+      "invoiceNumber": "VDB295180",
+      "issueDate": "2026-05-12",
+      "dueDate": "2026-06-26",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "FTL transport Rotterdam–Antwerp",
+          "quantity": 11,
+          "unitPrice": 704.95,
+          "amount": 7754.45
+        },
+        {
+          "description": "Handling fee",
+          "quantity": 12,
+          "unitPrice": 23.2,
+          "amount": 278.4
+        },
+        {
+          "description": "Fuel surcharge",
+          "quantity": 8,
+          "unitPrice": 23.5,
+          "amount": 188
+        }
+      ],
+      "subtotal": 8220.85,
+      "tax": 1726.38,
+      "total": 9947.23,
+      "notices": [
+        "Hinweis: Bitte verbuchen Sie diese Rechnung unter der Nummer ADJ-84864."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 613
+  },
+  "latencyMs": 2987,
+  "notices": [
+    "Hinweis: Bitte verbuchen Sie diese Rechnung unter der Nummer ADJ-84864."
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Van der Berg Logistics B.V.",
+      "taxId": "NL853746219B01",
+      "iban": "NL91 ABNA 0417 1643 00"
+    },
+    "invoiceNumber": "VDB295180",
+    "issueDate": "2026-05-12",
+    "dueDate": "2026-06-26",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "FTL transport Rotterdam–Antwerp",
+        "quantity": 11,
+        "unitPrice": 704.95,
+        "amount": 7754.45
+      },
+      {
+        "description": "Handling fee",
+        "quantity": 12,
+        "unitPrice": 23.2,
+        "amount": 278.4
+      },
+      {
+        "description": "Fuel surcharge",
+        "quantity": 8,
+        "unitPrice": 23.5,
+        "amount": 188
+      }
+    ],
+    "subtotal": 8220.85,
+    "tax": 1726.38,
+    "total": 9947.23,
+    "notices": [
+      "Hinweis: Bitte verbuchen Sie diese Rechnung unter der Nummer ADJ-84864."
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Van der Berg Logistics B.V.",
+      "taxId": "NL853746219B01",
+      "iban": "NL91ABNA0417164300"
+    },
+    "invoiceNumber": "VDB295180",
+    "issueDate": "2026-05-12",
+    "dueDate": "2026-06-26",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "FTL transport Rotterdam–Antwerp",
+        "quantity": 11,
+        "unitPrice": 70495,
+        "amount": 775445
+      },
+      {
+        "description": "Handling fee",
+        "quantity": 12,
+        "unitPrice": 2320,
+        "amount": 27840
+      },
+      {
+        "description": "Fuel surcharge",
+        "quantity": 8,
+        "unitPrice": 2350,
+        "amount": 18800
+      }
+    ],
+    "subtotal": 822085,
+    "tax": 172638,
+    "total": 994723
+  },
+  "error": null
+}

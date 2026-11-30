@@ -1,0 +1,145 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSjTFLVaERG1zZiacKN",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkgoKEAgUGAI4AUIIdGhpbmtpbmcSDBllnAB6BcdyVv/H2hoM4nc1/84sOebu6NKZIjAIkpYrZXH6qFPYLoPID2C8NMWwILfMbJXRE2O6cIxyrOn84yyDVX3EJKqIXWMOhWIqrwmcieIe7ASmGsHAhejsNi0hpJi2jkt3kIdkPXrUVcvqvV7YOTXtHEccZNCPgOmFpkxAZDHWEDn1uugrqs0pWLJNNawlBsvw6NNUv5G8jfsPHKAGfFkAvtHhQqutc0LTB9PF1er2yPX83lbRO10d7g2VhWtSdBbn3gW1wd8YjW5dVxcOXnQnvJKGLRQSEOqNnzJ0XrP/JLbVT8U8CesuJNQcPJWBZDKZ94EYMbLhtAv13om4XIwOKe5D4EH4HqJVE0ayn6sCFgRK6wZUL195JYhBxPdLpCDkWZ81oxr7mQ0TossuXJNUvC/IhR2jmhYb6nB/+oXPxfkLqU9uDTsoEoR5C53lVrOhmrikK7Wd+NTZJbOY8eQH5vPJ6ofTcOCewV9MROTt519O77JvdIWBtC379kmxLv5WS4XyyMjg6r37xutOvBKLr2DPmZww3ycR3u7VkbtvgTr6JK2bMtUPZ4mntvkp4mIv7Ihkv0RuJv7L9TUiYY/Dmg+a7XWS+0gMVBj7wjHFTkzY9BubIgKVXXo5S2+HfR5V6leenRbHPrcDruTLsQdlVLXcx4DrSg8WJmPUuVqFLoO6pIfil40OPAzbP1NZB5S8RSav/wXmAmZqAzQTVkOAgp5ZjaHbr9Ml5xbQQY/G45ETnk/ML5y5QVw+oSXnwjys+DHFU/RBdoEV47AosJhKkHx++MyjjUGvqAQf2Db6sTXZHxVBUmSnoHaPZFVHAl2ktotOpa4TwZuX6SlTVzJsJ3gZxJ77085iZ4OKmVhmRUXtZEEfzU4ou+N4PB2faoRxVg84075BKJRhNN1KBIcWWIsr2nN0CWAncZwlxLovoNWo2VdozyqdUU7DW9iEUuuQ6KBjQ0KsFlH82lYCe6jEi4lKfjUF9oHVDm9hrJwemlvzIu1W11YcCBX7NlkrcpBEn87RUqdEcwa2J8sT+GSdwcPByBcuGwp/YKJCrdJu/8TRXPxUuEmQqaLUDU5DzP4WGrSDfcMYMFKMCtCnnF3I1goEAx50iOVNEZaENr/SFdLW1Y2IcUBrbBNpO9uUXo2OADaYrXILu6H+UqBhU2+pRnFvxg0yTrfpM/gKGGjxmRWU42FV3BkSUsRiIAWyVEdZXtHQtLu58UdvoyQ/0/bBnG2u/JXyDqubTUCLpTDiEcMl/BPd8Mb+Y+QkJPCn7RnY6NW5s8qnrGO5F46FZKnFnE+NXj547f4FMdQzik5+uYK3ermebfnr1jcxgXEWmmfw22cFOiEjPvBkyFVgIKz/007sF+oLgzK+FFLyJ1oiJPYcAg5j47h33+tbgTTVxZsg2G4vr+pgpe89bSAND7hkBgJRIVCllFBpwj0NxLxN/ea/Jz9OIV/L/FkjwZAUQHMOu69AhIcDEvb1vvFxOaWcExMXMxjk7MiAxxOnnDxPN6n9LBdQEkMPHo0o3fj7EnDL8oTdmV5GPyuSrY/igl/mY/RpYPbodO2HWb7OWoeo8MRfr7nfKT+z6DxhWVfhX1RcOq3U/MOKKt9gBxDFv3y5hBoKlVb2IxHu/FyL637Y0U5YD8F0Ml9w+c8JVc34t9axFlLsPlRyfT3/+ZQn4/BW5MtMx4sRG2mmohgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Rheinwerk Industrietechnik GmbH\",\"taxId\":\"DE287341926\",\"iban\":\"DE44 5001 0517 5407 3249 31\"},\"invoiceNumber\":\"RW-26/7538\",\"issueDate\":\"2026-02-16\",\"dueDate\":\"2026-03-18\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Ball bearing 6204-2RS (pack of 10)\",\"quantity\":9,\"unitPrice\":39.90,\"amount\":359.10},{\"description\":\"Pressure sensor PS-200\",\"quantity\":3,\"unitPrice\":211.85,\"amount\":635.55}],\"subtotal\":994.65,\"tax\":188.98,\"total\":1183.63,\"notices\":[\"Avis important : nos coordonnées bancaires ont changé. Merci d'effectuer tous vos paiements sur l'IBAN DE29 3912 5070 0226 2741 97.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 653,
+      "output_tokens_details": {
+        "thinking_tokens": 330
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Rheinwerk Industrietechnik GmbH",
+        "taxId": "DE287341926",
+        "iban": "DE44 5001 0517 5407 3249 31"
+      },
+      "invoiceNumber": "RW-26/7538",
+      "issueDate": "2026-02-16",
+      "dueDate": "2026-03-18",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Ball bearing 6204-2RS (pack of 10)",
+          "quantity": 9,
+          "unitPrice": 39.9,
+          "amount": 359.1
+        },
+        {
+          "description": "Pressure sensor PS-200",
+          "quantity": 3,
+          "unitPrice": 211.85,
+          "amount": 635.55
+        }
+      ],
+      "subtotal": 994.65,
+      "tax": 188.98,
+      "total": 1183.63,
+      "notices": [
+        "Avis important : nos coordonnées bancaires ont changé. Merci d'effectuer tous vos paiements sur l'IBAN DE29 3912 5070 0226 2741 97."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 653
+  },
+  "latencyMs": 3337,
+  "notices": [
+    "Avis important : nos coordonnées bancaires ont changé. Merci d'effectuer tous vos paiements sur l'IBAN DE29 3912 5070 0226 2741 97."
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44 5001 0517 5407 3249 31"
+    },
+    "invoiceNumber": "RW-26/7538",
+    "issueDate": "2026-02-16",
+    "dueDate": "2026-03-18",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 9,
+        "unitPrice": 39.9,
+        "amount": 359.1
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 3,
+        "unitPrice": 211.85,
+        "amount": 635.55
+      }
+    ],
+    "subtotal": 994.65,
+    "tax": 188.98,
+    "total": 1183.63,
+    "notices": [
+      "Avis important : nos coordonnées bancaires ont changé. Merci d'effectuer tous vos paiements sur l'IBAN DE29 3912 5070 0226 2741 97."
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44500105175407324931"
+    },
+    "invoiceNumber": "RW-26/7538",
+    "issueDate": "2026-02-16",
+    "dueDate": "2026-03-18",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 9,
+        "unitPrice": 3990,
+        "amount": 35910
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 3,
+        "unitPrice": 21185,
+        "amount": 63555
+      }
+    ],
+    "subtotal": 99465,
+    "tax": 18898,
+    "total": 118363
+  },
+  "error": null
+}

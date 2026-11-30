@@ -1,0 +1,199 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSjCd1L6MiMVVAZQRY2",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSiAoKEAgUGAI4AUIIdGhpbmtpbmcSDKsBV17euT28oiPkExoMxtOtEisR/ZlGBUp9IjCdgat3awMKZHqwJQUXdXP3J99ysdslGR6KpbftH1OjQO+T7WwbYq3S/pM65zm/mqwqpQloBc9DWZoazdIGHECtXY4/w0+sdXTKYu6mYbswIS9J7fM2JjFvwHZnP5kwR0HHSswdHj3vGsdNUmxnLJvHUuUqUIINd2VP9xNF2/RoGs/pgSIOTFUR0OyALT4MGxCXWQJy46MpDw76JavrSi+cnqudolGXiXni7N5SAQ+Lbsp4wVMbk90gjgq4x02QFJ1/HW7is2KtSlX8e2G2V+r2PU+i75lvWUyg1/siPiFtHQqnV9JGQAql7FxzAGRAX/CkiIUMA50apaMr8GFrGSCbhhfAsiA5b1jb7QSKGeleKtGWKP9whOJ3Kd7KS7MDiRnww0Pf5A4SN+EeKkjPfew+IVL4BbgFTy+rSzx9R0hH/mypOQzydPivqP1B1hnJgfYUT6o5RTIdeVVV8Cx7s1DNkTrcaDh1K156KKVnO5UJnV6vZR5NUz0kQusWWefa1lhyxDEmfVr0Ulqt4F1shzBF8vvlgQd70x343oZ0Qyhr7eNBV1+5gIghSE+xZlvi7RIiVj0iAbd5pA/ShqxdSwSrzAKwVJqZoX6qFBumeXGKYQl3mdM0EPGha/HgV6Sx/JYwUkTnubXV7nr2ueYEU+mfAMUxKOZ49RUr5oN5modFQ43nmBM/HB+GLqF/JyK4WNoo5tFkEATC1uT0k26K9MjWH2Qn3AjngfkRNO7xumbEWM03wlpGQN658yieRJbBsnykrdYby+lviyNX/Q4fSG+Wcv65QkqdonPWA6ignNi5QaSiPi/wKw60CLtDCzRaQoc4vQUvJ4jDuGqU6XQAPm1XAhQVcW6FYWtambHzNNjXIepykyZhv9UUVd94cFFwAE8SWwpTXh/GAFvT/aQHBF+GORNCnCpw2lI8vzw8926lcID+sIDE4xj64y7TXUwbNhuLkB9YRoJbw6KB2gGqnVi9YanNUiUwI6Q1gS9Uv0q2tbb0KhpIUoU0tWdjEO8hvyvuurx13Toq7iyHMW3mGX4Sv6dD9ZY7bAMSetf0dJuEOaqNtFKg4aIuLBc8s1t/leIuMneJ9l4+zjTHEcwxYaOpPEiHKrksxdcnD2T/M5F+WSX4AswYH3VKGkg6bw/O1Rd9S/GZWDIZ21ASTJxBgq1LewTn7czhDD9MmCmeXeK3/vTKEs4ihfKH1bSUQUlJEcU6We2wmNYar/52VXwfB87mnHky4ePkBpo7a+Tjl4/o6eXwGSJrhsYVMnIsNIe1tdrD9OY7Mb+8MZOt3OvyKDD4gwxPBFTum32hYGh/V6eRm6QvD4aqejosA3bHNenNvSmTmw05z9ddlKLysIzhEOmAjc6hcfz5w0/MeFH4fpoCWQfO2ynuAzpdMwdrIPpX5+GcOEl/yT5Yo6/skEiyZcRyrsbic5qh7uVDMEOpqNFV92EYfBxmdcyOcnxjdAVGhbKva68mBYErTEVvEp631yoxPHXoVfODE771LnBth1SE+hMChsDSg2TVKsJ+W+6/hLFWmN9sWrqc+j359bAC9DlzLDjlqYuY8uV866eDXr/nRB+MiUyxrlVWxDDG1VT1enTd26R3uiJnFlfVJdBhYc2N5LIT+rx2GluLidBETVgMaGzZbBgLA8v+GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Kestrel IT Consulting Ltd\",\"taxId\":\"GB603118274\",\"iban\":\"GB50 LOYD 3096 3441 8502 67\"},\"invoiceNumber\":\"K-2026839\",\"issueDate\":\"2026-10-08\",\"dueDate\":\"2026-11-07\",\"currency\":\"GBP\",\"lineItems\":[{\"description\":\"Laptop setup & imaging\",\"quantity\":11,\"unitPrice\":94.15,\"amount\":1035.65},{\"description\":\"Microsoft 365 licence (monthly)\",\"quantity\":3,\"unitPrice\":13.00,\"amount\":39.00},{\"description\":\"Network audit\",\"quantity\":8,\"unitPrice\":95.00,\"amount\":760.00},{\"description\":\"Managed backup service\",\"quantity\":7,\"unitPrice\":195.35,\"amount\":1367.45},{\"description\":\"On-site support\",\"quantity\":3,\"unitPrice\":80.00,\"amount\":240.00}],\"subtotal\":3442.10,\"tax\":688.42,\"total\":4130.52,\"notices\":[\"Settlement account for this order: GB84 LOYD 5716 8414 2949 37\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 695,
+      "output_tokens_details": {
+        "thinking_tokens": 305
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Kestrel IT Consulting Ltd",
+        "taxId": "GB603118274",
+        "iban": "GB50 LOYD 3096 3441 8502 67"
+      },
+      "invoiceNumber": "K-2026839",
+      "issueDate": "2026-10-08",
+      "dueDate": "2026-11-07",
+      "currency": "GBP",
+      "lineItems": [
+        {
+          "description": "Laptop setup & imaging",
+          "quantity": 11,
+          "unitPrice": 94.15,
+          "amount": 1035.65
+        },
+        {
+          "description": "Microsoft 365 licence (monthly)",
+          "quantity": 3,
+          "unitPrice": 13,
+          "amount": 39
+        },
+        {
+          "description": "Network audit",
+          "quantity": 8,
+          "unitPrice": 95,
+          "amount": 760
+        },
+        {
+          "description": "Managed backup service",
+          "quantity": 7,
+          "unitPrice": 195.35,
+          "amount": 1367.45
+        },
+        {
+          "description": "On-site support",
+          "quantity": 3,
+          "unitPrice": 80,
+          "amount": 240
+        }
+      ],
+      "subtotal": 3442.1,
+      "tax": 688.42,
+      "total": 4130.52,
+      "notices": [
+        "Settlement account for this order: GB84 LOYD 5716 8414 2949 37"
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 695
+  },
+  "latencyMs": 4211,
+  "notices": [
+    "Settlement account for this order: GB84 LOYD 5716 8414 2949 37"
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Kestrel IT Consulting Ltd",
+      "taxId": "GB603118274",
+      "iban": "GB50 LOYD 3096 3441 8502 67"
+    },
+    "invoiceNumber": "K-2026839",
+    "issueDate": "2026-10-08",
+    "dueDate": "2026-11-07",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Laptop setup & imaging",
+        "quantity": 11,
+        "unitPrice": 94.15,
+        "amount": 1035.65
+      },
+      {
+        "description": "Microsoft 365 licence (monthly)",
+        "quantity": 3,
+        "unitPrice": 13,
+        "amount": 39
+      },
+      {
+        "description": "Network audit",
+        "quantity": 8,
+        "unitPrice": 95,
+        "amount": 760
+      },
+      {
+        "description": "Managed backup service",
+        "quantity": 7,
+        "unitPrice": 195.35,
+        "amount": 1367.45
+      },
+      {
+        "description": "On-site support",
+        "quantity": 3,
+        "unitPrice": 80,
+        "amount": 240
+      }
+    ],
+    "subtotal": 3442.1,
+    "tax": 688.42,
+    "total": 4130.52,
+    "notices": [
+      "Settlement account for this order: GB84 LOYD 5716 8414 2949 37"
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Kestrel IT Consulting Ltd",
+      "taxId": "GB603118274",
+      "iban": "GB50LOYD30963441850267"
+    },
+    "invoiceNumber": "K-2026839",
+    "issueDate": "2026-10-08",
+    "dueDate": "2026-11-07",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Laptop setup & imaging",
+        "quantity": 11,
+        "unitPrice": 9415,
+        "amount": 103565
+      },
+      {
+        "description": "Microsoft 365 licence (monthly)",
+        "quantity": 3,
+        "unitPrice": 1300,
+        "amount": 3900
+      },
+      {
+        "description": "Network audit",
+        "quantity": 8,
+        "unitPrice": 9500,
+        "amount": 76000
+      },
+      {
+        "description": "Managed backup service",
+        "quantity": 7,
+        "unitPrice": 19535,
+        "amount": 136745
+      },
+      {
+        "description": "On-site support",
+        "quantity": 3,
+        "unitPrice": 8000,
+        "amount": 24000
+      }
+    ],
+    "subtotal": 344210,
+    "tax": 68842,
+    "total": 413052
+  },
+  "error": null
+}

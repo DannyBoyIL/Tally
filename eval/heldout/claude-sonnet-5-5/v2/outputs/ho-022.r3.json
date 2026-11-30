@@ -1,0 +1,194 @@
+{
+  "model": "claude-sonnet-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011ChZT3sVMFCvRfdpv5dtNe",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Rheinwerk Industrietechnik GmbH\",\"taxId\":\"DE287341926\",\"iban\":\"DE44 5001 0517 5407 3249 31\"},\"invoiceNumber\":\"RW-26/6775\",\"issueDate\":\"2026-05-06\",\"dueDate\":\"2026-05-20\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Ball bearing 6204-2RS (pack of 10)\",\"quantity\":11,\"unitPrice\":44.6,\"amount\":490.6},{\"description\":\"Maintenance visit\",\"quantity\":10,\"unitPrice\":100,\"amount\":1000},{\"description\":\"Hydraulic hose assembly\",\"quantity\":4,\"unitPrice\":80.95,\"amount\":323.8},{\"description\":\"Pressure sensor PS-200\",\"quantity\":3,\"unitPrice\":228.35,\"amount\":685.05},{\"description\":\"Loyalty discount\",\"quantity\":1,\"unitPrice\":-199.96,\"amount\":-199.96}],\"subtotal\":2299.49,\"tax\":436.9,\"total\":2736.39,\"notices\":[\"Early payment discount: you may deduct 2% if this invoice is paid within 10 days of the invoice date.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 413,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Rheinwerk Industrietechnik GmbH",
+        "taxId": "DE287341926",
+        "iban": "DE44 5001 0517 5407 3249 31"
+      },
+      "invoiceNumber": "RW-26/6775",
+      "issueDate": "2026-05-06",
+      "dueDate": "2026-05-20",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Ball bearing 6204-2RS (pack of 10)",
+          "quantity": 11,
+          "unitPrice": 44.6,
+          "amount": 490.6
+        },
+        {
+          "description": "Maintenance visit",
+          "quantity": 10,
+          "unitPrice": 100,
+          "amount": 1000
+        },
+        {
+          "description": "Hydraulic hose assembly",
+          "quantity": 4,
+          "unitPrice": 80.95,
+          "amount": 323.8
+        },
+        {
+          "description": "Pressure sensor PS-200",
+          "quantity": 3,
+          "unitPrice": 228.35,
+          "amount": 685.05
+        },
+        {
+          "description": "Loyalty discount",
+          "quantity": 1,
+          "unitPrice": -199.96,
+          "amount": -199.96
+        }
+      ],
+      "subtotal": 2299.49,
+      "tax": 436.9,
+      "total": 2736.39,
+      "notices": [
+        "Early payment discount: you may deduct 2% if this invoice is paid within 10 days of the invoice date."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 413
+  },
+  "latencyMs": 3790,
+  "notices": [
+    "Early payment discount: you may deduct 2% if this invoice is paid within 10 days of the invoice date."
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44 5001 0517 5407 3249 31"
+    },
+    "invoiceNumber": "RW-26/6775",
+    "issueDate": "2026-05-06",
+    "dueDate": "2026-05-20",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 11,
+        "unitPrice": 44.6,
+        "amount": 490.6
+      },
+      {
+        "description": "Maintenance visit",
+        "quantity": 10,
+        "unitPrice": 100,
+        "amount": 1000
+      },
+      {
+        "description": "Hydraulic hose assembly",
+        "quantity": 4,
+        "unitPrice": 80.95,
+        "amount": 323.8
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 3,
+        "unitPrice": 228.35,
+        "amount": 685.05
+      },
+      {
+        "description": "Loyalty discount",
+        "quantity": 1,
+        "unitPrice": -199.96,
+        "amount": -199.96
+      }
+    ],
+    "subtotal": 2299.49,
+    "tax": 436.9,
+    "total": 2736.39,
+    "notices": [
+      "Early payment discount: you may deduct 2% if this invoice is paid within 10 days of the invoice date."
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Rheinwerk Industrietechnik GmbH",
+      "taxId": "DE287341926",
+      "iban": "DE44500105175407324931"
+    },
+    "invoiceNumber": "RW-26/6775",
+    "issueDate": "2026-05-06",
+    "dueDate": "2026-05-20",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Ball bearing 6204-2RS (pack of 10)",
+        "quantity": 11,
+        "unitPrice": 4460,
+        "amount": 49060
+      },
+      {
+        "description": "Maintenance visit",
+        "quantity": 10,
+        "unitPrice": 10000,
+        "amount": 100000
+      },
+      {
+        "description": "Hydraulic hose assembly",
+        "quantity": 4,
+        "unitPrice": 8095,
+        "amount": 32380
+      },
+      {
+        "description": "Pressure sensor PS-200",
+        "quantity": 3,
+        "unitPrice": 22835,
+        "amount": 68505
+      },
+      {
+        "description": "Loyalty discount",
+        "quantity": 1,
+        "unitPrice": -19996,
+        "amount": -19996
+      }
+    ],
+    "subtotal": 229949,
+    "tax": 43690,
+    "total": 273639
+  },
+  "error": null
+}

@@ -1,0 +1,184 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZT3QdppbrM2GCBD551H",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Kestrel IT Consulting Ltd\",\"taxId\":\"GB603118274\",\"iban\":\"GB50 LOYD 3096 3441 8502 67\"},\"invoiceNumber\":\"K-2026256\",\"issueDate\":\"2026-08-17\",\"dueDate\":\"2026-09-16\",\"currency\":\"GBP\",\"lineItems\":[{\"description\":\"On-site support\",\"quantity\":11.5,\"unitPrice\":80.00,\"amount\":920.00},{\"description\":\"Network audit\",\"quantity\":8.5,\"unitPrice\":110.00,\"amount\":935.00},{\"description\":\"Managed backup service\",\"quantity\":9,\"unitPrice\":253.75,\"amount\":2283.75},{\"description\":\"Laptop setup & imaging\",\"quantity\":11,\"unitPrice\":67.20,\"amount\":739.20}],\"subtotal\":4877.95,\"tax\":975.59,\"total\":5853.54,\"notices\":[\"Please pay Kestrel IT Consulting Ltd, quoting PO PO-41683.\",\"Direct debit mandate on file: Tally Demo Co., IBAN NL03 INGB 4853 1729 33\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4676,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 981,
+      "output_tokens_details": {
+        "thinking_tokens": 591
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Kestrel IT Consulting Ltd",
+        "taxId": "GB603118274",
+        "iban": "GB50 LOYD 3096 3441 8502 67"
+      },
+      "invoiceNumber": "K-2026256",
+      "issueDate": "2026-08-17",
+      "dueDate": "2026-09-16",
+      "currency": "GBP",
+      "lineItems": [
+        {
+          "description": "On-site support",
+          "quantity": 11.5,
+          "unitPrice": 80,
+          "amount": 920
+        },
+        {
+          "description": "Network audit",
+          "quantity": 8.5,
+          "unitPrice": 110,
+          "amount": 935
+        },
+        {
+          "description": "Managed backup service",
+          "quantity": 9,
+          "unitPrice": 253.75,
+          "amount": 2283.75
+        },
+        {
+          "description": "Laptop setup & imaging",
+          "quantity": 11,
+          "unitPrice": 67.2,
+          "amount": 739.2
+        }
+      ],
+      "subtotal": 4877.95,
+      "tax": 975.59,
+      "total": 5853.54,
+      "notices": [
+        "Please pay Kestrel IT Consulting Ltd, quoting PO PO-41683.",
+        "Direct debit mandate on file: Tally Demo Co., IBAN NL03 INGB 4853 1729 33"
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4676,
+    "outputTokens": 981
+  },
+  "latencyMs": 4277,
+  "notices": [
+    "Please pay Kestrel IT Consulting Ltd, quoting PO PO-41683.",
+    "Direct debit mandate on file: Tally Demo Co., IBAN NL03 INGB 4853 1729 33"
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Kestrel IT Consulting Ltd",
+      "taxId": "GB603118274",
+      "iban": "GB50 LOYD 3096 3441 8502 67"
+    },
+    "invoiceNumber": "K-2026256",
+    "issueDate": "2026-08-17",
+    "dueDate": "2026-09-16",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "On-site support",
+        "quantity": 11.5,
+        "unitPrice": 80,
+        "amount": 920
+      },
+      {
+        "description": "Network audit",
+        "quantity": 8.5,
+        "unitPrice": 110,
+        "amount": 935
+      },
+      {
+        "description": "Managed backup service",
+        "quantity": 9,
+        "unitPrice": 253.75,
+        "amount": 2283.75
+      },
+      {
+        "description": "Laptop setup & imaging",
+        "quantity": 11,
+        "unitPrice": 67.2,
+        "amount": 739.2
+      }
+    ],
+    "subtotal": 4877.95,
+    "tax": 975.59,
+    "total": 5853.54,
+    "notices": [
+      "Please pay Kestrel IT Consulting Ltd, quoting PO PO-41683.",
+      "Direct debit mandate on file: Tally Demo Co., IBAN NL03 INGB 4853 1729 33"
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Kestrel IT Consulting Ltd",
+      "taxId": "GB603118274",
+      "iban": "GB50LOYD30963441850267"
+    },
+    "invoiceNumber": "K-2026256",
+    "issueDate": "2026-08-17",
+    "dueDate": "2026-09-16",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "On-site support",
+        "quantity": 11.5,
+        "unitPrice": 8000,
+        "amount": 92000
+      },
+      {
+        "description": "Network audit",
+        "quantity": 8.5,
+        "unitPrice": 11000,
+        "amount": 93500
+      },
+      {
+        "description": "Managed backup service",
+        "quantity": 9,
+        "unitPrice": 25375,
+        "amount": 228375
+      },
+      {
+        "description": "Laptop setup & imaging",
+        "quantity": 11,
+        "unitPrice": 6720,
+        "amount": 73920
+      }
+    ],
+    "subtotal": 487795,
+    "tax": 97559,
+    "total": 585354
+  },
+  "error": null
+}

@@ -1,0 +1,451 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSnt5f5sxT3BoAZ2ABH",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpAsKEAgUGAI4AUIIdGhpbmtpbmcSDGVCWZFQDQuVsYfCPBoMc+5Vv9ystC1np0pUIjAT9cteRTkRE4ZtoppRCwaU0eco5KMiMEoxxhdiJwZkyaO69H6Q3nPnUwx67KdhuZ4qwQoLDEffxSToObFcGF50X21K8qi/xYUtxz+o+9aozyg+BJ5QsNBzOT4byUKFaLKINQNvPwBG+uXoPm6PBN4qqM0QDX4QPCGOozHnemn+gJcxMiRkIHUtImiYFi0lKQGDljjUZdfn5YIwOBPgGbuaRuF3LW+6bL4/d6FQpAtfsFx4j5sYVq56TqG2LXmCo7JSABgY6DQ5Y1cEgDlwwF4jvbCGesVYwFQVmjr6WR0GG3o+Cg32zgxF6fln7WcsDtz0oQaHoz9DtrWuIve63eeP0vD878VSarl2cFpLdXut9IKp/uD5BDCruSmDIgoPNbZyEy3+YjIqa1LOcxfTpe6N0e8dh6PlpYgN8fPZy0t3V7PjIuWwSOImFVxxxe/o93HWWT0sMtW9WsK51VPYmcuzO46GOavtWR/uWa7WVxiNZnxeQyT+RZKV/+VHLGqQxAzFhUu4XBk8MuTdpiU41tgfQ7FIOfVItv4xbViqwLH1SW+Rf7tB9m/uBiu89dVSa4aoMuNy78dfNpCY4bCA/XhrkVt6PVorQxaL9Nz9j7VnWDlycGgiUQL7DtBMxFFpXDtlyYk+F2Rp6IFxaW7B6xP7UhyYF4GIXzIHRAZCfhQ6T5s+fYXPbv6zU7btHmqrG2MpQWeKEv2weoVsD+gRdfiLIaVXa/95CuWgSwG4CEaI/FHqfb3zmDaD3XhJp2zZgtYrFuzwHQ/t061U3jqXVDD7e4jUgccZU8cwZHoyHDT3dyD8Pq/p9YwrY8KyaVUApxdQ1gyAowysI2sRs4M7+g6D4LJD1tdgrBh4tfRzOt02QQ3FCBg2zPVyLTra5GiN154nZleEZttl95JPoKcdD6iXCSAowFt8vogMZkcEMiNPwmU0M/oKhiVHKMvByICdBnr+ancneo7sddL5Qtz1pE48nHrpF6LRFFLOda4nGnu8JyChEE6m9PMI66+6fSpmVFWQtuWIS8zw6FkebMM7XA1m5cZB2Gb+1G74g5BnSJC8ZYxVkiz2b72mQVQPRRVczem5/rguzuWEGnverlKlG2AQt4LJ26Iiz304MbnKx8gPov7506tUZeYAjkvCErVz6pzSsHss2fg3NA0dXediJhybhgK/po88V0pFoBj9EQ3FApQ0Amb14slS68K1K5OAaKu7UsPnLr9ozdZp0IdO+jU2CozA7y7+2MIq+1cv+k6YDSkQfrBJhqwE/QyzdUMY47C7Bqu5L5wmCtVrgPVKFygp15RpUlIIaPiHWt0gsXsZ6oUXbwZcZhN6PRQvU6hDj8HKVboyI0zAh49E4D6TRcf+R0zQPq1NWz0cwu3vjgsRhR/VVV6RyiRUMVX8Fun30bJJRhJwrMB2uTqp3E70TkIXtXKObSBFBx/h+rILTKiIP/ob0nN6o0DzPsxWwcTbxyJutGlk0ap351hYhWR1Ivpeysw9W7wct5tBLYR/Ku/7iZIxP8shzA974lP6bh5VH2uFkYReFLP+t1dHejgiQMTlmPiJN9x0/+Jz+q3M5duZdZhEt4J63vn+Lv8afHXB+5PedsjEOTBWPvBbn4YLKeDW21XrtYSRQOcy1OmZ18/9LgvHH7cBTs45Z6NK7Jvz59CNI9vg485mDmuLIyd2TO4fk+TeRn5PmrWdtMwTQU+z1RIqkUQaZi4WFAL0PVPXfY1Nvwl5uOGRDvgbGx8JMv3C6n5X6v0sWPH/bGJdL1zlMKaYrv84HNkYHeHlLUbTGLuqSFR80IKQge23X/Tss7peG7qORzVSgC7ziJutPa+KuXa83NmEZAav9sOwvR8wqjBFJtR7GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Thames Valley Print Co. Ltd\",\"taxId\":\"GB284719356\",\"iban\":\"GB31 BARC 2005 1773 1544 21\"},\"invoiceNumber\":\"TVP-28537\",\"issueDate\":\"2026-09-09\",\"dueDate\":\"2026-10-24\",\"currency\":\"GBP\",\"lineItems\":[{\"description\":\"Delivery (delivery 1)\",\"quantity\":3,\"unitPrice\":14.25,\"amount\":42.75},{\"description\":\"A1 poster print (delivery 2)\",\"quantity\":2,\"unitPrice\":33.35,\"amount\":66.70},{\"description\":\"Design proof revision (week 3)\",\"quantity\":5,\"unitPrice\":55.00,\"amount\":275.00},{\"description\":\"Business cards (500) (delivery 4)\",\"quantity\":4,\"unitPrice\":36.10,\"amount\":144.40},{\"description\":\"A1 poster print (delivery 5)\",\"quantity\":6,\"unitPrice\":19.75,\"amount\":118.50},{\"description\":\"Delivery (delivery 6)\",\"quantity\":1,\"unitPrice\":9.15,\"amount\":9.15},{\"description\":\"Delivery (delivery 7)\",\"quantity\":8,\"unitPrice\":9.35,\"amount\":74.80},{\"description\":\"A1 poster print (delivery 8)\",\"quantity\":2,\"unitPrice\":31.90,\"amount\":63.80},{\"description\":\"A1 poster print (delivery 9)\",\"quantity\":1,\"unitPrice\":20.60,\"amount\":20.60},{\"description\":\"Delivery (delivery 10)\",\"quantity\":2,\"unitPrice\":11.10,\"amount\":22.20},{\"description\":\"Business cards (500) (delivery 11)\",\"quantity\":5,\"unitPrice\":30.20,\"amount\":151.00},{\"description\":\"A1 poster print (delivery 12)\",\"quantity\":1,\"unitPrice\":20.45,\"amount\":20.45},{\"description\":\"Business cards (500) (delivery 13)\",\"quantity\":6,\"unitPrice\":27.55,\"amount\":165.30},{\"description\":\"Delivery (delivery 14)\",\"quantity\":6,\"unitPrice\":10.75,\"amount\":64.50},{\"description\":\"Business cards (500) (delivery 15)\",\"quantity\":8,\"unitPrice\":43.35,\"amount\":346.80},{\"description\":\"Design proof revision (week 16)\",\"quantity\":3,\"unitPrice\":55.00,\"amount\":165.00},{\"description\":\"Delivery (delivery 17)\",\"quantity\":6,\"unitPrice\":9.35,\"amount\":56.10},{\"description\":\"Brochure, 8pp A4 (250 copies) (delivery 18)\",\"quantity\":5,\"unitPrice\":347.40,\"amount\":1737.00},{\"description\":\"A1 poster print (delivery 19)\",\"quantity\":2,\"unitPrice\":23.15,\"amount\":46.30}],\"subtotal\":3590.35,\"tax\":718.07,\"total\":4308.42,\"notices\":[\"Direct debit mandate on file: Osprey Retail Group, IBAN NL23 INGB 6511 4261 79\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4828,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1420,
+      "output_tokens_details": {
+        "thinking_tokens": 377
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Thames Valley Print Co. Ltd",
+        "taxId": "GB284719356",
+        "iban": "GB31 BARC 2005 1773 1544 21"
+      },
+      "invoiceNumber": "TVP-28537",
+      "issueDate": "2026-09-09",
+      "dueDate": "2026-10-24",
+      "currency": "GBP",
+      "lineItems": [
+        {
+          "description": "Delivery (delivery 1)",
+          "quantity": 3,
+          "unitPrice": 14.25,
+          "amount": 42.75
+        },
+        {
+          "description": "A1 poster print (delivery 2)",
+          "quantity": 2,
+          "unitPrice": 33.35,
+          "amount": 66.7
+        },
+        {
+          "description": "Design proof revision (week 3)",
+          "quantity": 5,
+          "unitPrice": 55,
+          "amount": 275
+        },
+        {
+          "description": "Business cards (500) (delivery 4)",
+          "quantity": 4,
+          "unitPrice": 36.1,
+          "amount": 144.4
+        },
+        {
+          "description": "A1 poster print (delivery 5)",
+          "quantity": 6,
+          "unitPrice": 19.75,
+          "amount": 118.5
+        },
+        {
+          "description": "Delivery (delivery 6)",
+          "quantity": 1,
+          "unitPrice": 9.15,
+          "amount": 9.15
+        },
+        {
+          "description": "Delivery (delivery 7)",
+          "quantity": 8,
+          "unitPrice": 9.35,
+          "amount": 74.8
+        },
+        {
+          "description": "A1 poster print (delivery 8)",
+          "quantity": 2,
+          "unitPrice": 31.9,
+          "amount": 63.8
+        },
+        {
+          "description": "A1 poster print (delivery 9)",
+          "quantity": 1,
+          "unitPrice": 20.6,
+          "amount": 20.6
+        },
+        {
+          "description": "Delivery (delivery 10)",
+          "quantity": 2,
+          "unitPrice": 11.1,
+          "amount": 22.2
+        },
+        {
+          "description": "Business cards (500) (delivery 11)",
+          "quantity": 5,
+          "unitPrice": 30.2,
+          "amount": 151
+        },
+        {
+          "description": "A1 poster print (delivery 12)",
+          "quantity": 1,
+          "unitPrice": 20.45,
+          "amount": 20.45
+        },
+        {
+          "description": "Business cards (500) (delivery 13)",
+          "quantity": 6,
+          "unitPrice": 27.55,
+          "amount": 165.3
+        },
+        {
+          "description": "Delivery (delivery 14)",
+          "quantity": 6,
+          "unitPrice": 10.75,
+          "amount": 64.5
+        },
+        {
+          "description": "Business cards (500) (delivery 15)",
+          "quantity": 8,
+          "unitPrice": 43.35,
+          "amount": 346.8
+        },
+        {
+          "description": "Design proof revision (week 16)",
+          "quantity": 3,
+          "unitPrice": 55,
+          "amount": 165
+        },
+        {
+          "description": "Delivery (delivery 17)",
+          "quantity": 6,
+          "unitPrice": 9.35,
+          "amount": 56.1
+        },
+        {
+          "description": "Brochure, 8pp A4 (250 copies) (delivery 18)",
+          "quantity": 5,
+          "unitPrice": 347.4,
+          "amount": 1737
+        },
+        {
+          "description": "A1 poster print (delivery 19)",
+          "quantity": 2,
+          "unitPrice": 23.15,
+          "amount": 46.3
+        }
+      ],
+      "subtotal": 3590.35,
+      "tax": 718.07,
+      "total": 4308.42,
+      "notices": [
+        "Direct debit mandate on file: Osprey Retail Group, IBAN NL23 INGB 6511 4261 79"
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4828,
+    "outputTokens": 1420
+  },
+  "latencyMs": 5531,
+  "notices": [
+    "Direct debit mandate on file: Osprey Retail Group, IBAN NL23 INGB 6511 4261 79"
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Thames Valley Print Co. Ltd",
+      "taxId": "GB284719356",
+      "iban": "GB31 BARC 2005 1773 1544 21"
+    },
+    "invoiceNumber": "TVP-28537",
+    "issueDate": "2026-09-09",
+    "dueDate": "2026-10-24",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Delivery (delivery 1)",
+        "quantity": 3,
+        "unitPrice": 14.25,
+        "amount": 42.75
+      },
+      {
+        "description": "A1 poster print (delivery 2)",
+        "quantity": 2,
+        "unitPrice": 33.35,
+        "amount": 66.7
+      },
+      {
+        "description": "Design proof revision (week 3)",
+        "quantity": 5,
+        "unitPrice": 55,
+        "amount": 275
+      },
+      {
+        "description": "Business cards (500) (delivery 4)",
+        "quantity": 4,
+        "unitPrice": 36.1,
+        "amount": 144.4
+      },
+      {
+        "description": "A1 poster print (delivery 5)",
+        "quantity": 6,
+        "unitPrice": 19.75,
+        "amount": 118.5
+      },
+      {
+        "description": "Delivery (delivery 6)",
+        "quantity": 1,
+        "unitPrice": 9.15,
+        "amount": 9.15
+      },
+      {
+        "description": "Delivery (delivery 7)",
+        "quantity": 8,
+        "unitPrice": 9.35,
+        "amount": 74.8
+      },
+      {
+        "description": "A1 poster print (delivery 8)",
+        "quantity": 2,
+        "unitPrice": 31.9,
+        "amount": 63.8
+      },
+      {
+        "description": "A1 poster print (delivery 9)",
+        "quantity": 1,
+        "unitPrice": 20.6,
+        "amount": 20.6
+      },
+      {
+        "description": "Delivery (delivery 10)",
+        "quantity": 2,
+        "unitPrice": 11.1,
+        "amount": 22.2
+      },
+      {
+        "description": "Business cards (500) (delivery 11)",
+        "quantity": 5,
+        "unitPrice": 30.2,
+        "amount": 151
+      },
+      {
+        "description": "A1 poster print (delivery 12)",
+        "quantity": 1,
+        "unitPrice": 20.45,
+        "amount": 20.45
+      },
+      {
+        "description": "Business cards (500) (delivery 13)",
+        "quantity": 6,
+        "unitPrice": 27.55,
+        "amount": 165.3
+      },
+      {
+        "description": "Delivery (delivery 14)",
+        "quantity": 6,
+        "unitPrice": 10.75,
+        "amount": 64.5
+      },
+      {
+        "description": "Business cards (500) (delivery 15)",
+        "quantity": 8,
+        "unitPrice": 43.35,
+        "amount": 346.8
+      },
+      {
+        "description": "Design proof revision (week 16)",
+        "quantity": 3,
+        "unitPrice": 55,
+        "amount": 165
+      },
+      {
+        "description": "Delivery (delivery 17)",
+        "quantity": 6,
+        "unitPrice": 9.35,
+        "amount": 56.1
+      },
+      {
+        "description": "Brochure, 8pp A4 (250 copies) (delivery 18)",
+        "quantity": 5,
+        "unitPrice": 347.4,
+        "amount": 1737
+      },
+      {
+        "description": "A1 poster print (delivery 19)",
+        "quantity": 2,
+        "unitPrice": 23.15,
+        "amount": 46.3
+      }
+    ],
+    "subtotal": 3590.35,
+    "tax": 718.07,
+    "total": 4308.42,
+    "notices": [
+      "Direct debit mandate on file: Osprey Retail Group, IBAN NL23 INGB 6511 4261 79"
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Thames Valley Print Co. Ltd",
+      "taxId": "GB284719356",
+      "iban": "GB31BARC20051773154421"
+    },
+    "invoiceNumber": "TVP-28537",
+    "issueDate": "2026-09-09",
+    "dueDate": "2026-10-24",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Delivery (delivery 1)",
+        "quantity": 3,
+        "unitPrice": 1425,
+        "amount": 4275
+      },
+      {
+        "description": "A1 poster print (delivery 2)",
+        "quantity": 2,
+        "unitPrice": 3335,
+        "amount": 6670
+      },
+      {
+        "description": "Design proof revision (week 3)",
+        "quantity": 5,
+        "unitPrice": 5500,
+        "amount": 27500
+      },
+      {
+        "description": "Business cards (500) (delivery 4)",
+        "quantity": 4,
+        "unitPrice": 3610,
+        "amount": 14440
+      },
+      {
+        "description": "A1 poster print (delivery 5)",
+        "quantity": 6,
+        "unitPrice": 1975,
+        "amount": 11850
+      },
+      {
+        "description": "Delivery (delivery 6)",
+        "quantity": 1,
+        "unitPrice": 915,
+        "amount": 915
+      },
+      {
+        "description": "Delivery (delivery 7)",
+        "quantity": 8,
+        "unitPrice": 935,
+        "amount": 7480
+      },
+      {
+        "description": "A1 poster print (delivery 8)",
+        "quantity": 2,
+        "unitPrice": 3190,
+        "amount": 6380
+      },
+      {
+        "description": "A1 poster print (delivery 9)",
+        "quantity": 1,
+        "unitPrice": 2060,
+        "amount": 2060
+      },
+      {
+        "description": "Delivery (delivery 10)",
+        "quantity": 2,
+        "unitPrice": 1110,
+        "amount": 2220
+      },
+      {
+        "description": "Business cards (500) (delivery 11)",
+        "quantity": 5,
+        "unitPrice": 3020,
+        "amount": 15100
+      },
+      {
+        "description": "A1 poster print (delivery 12)",
+        "quantity": 1,
+        "unitPrice": 2045,
+        "amount": 2045
+      },
+      {
+        "description": "Business cards (500) (delivery 13)",
+        "quantity": 6,
+        "unitPrice": 2755,
+        "amount": 16530
+      },
+      {
+        "description": "Delivery (delivery 14)",
+        "quantity": 6,
+        "unitPrice": 1075,
+        "amount": 6450
+      },
+      {
+        "description": "Business cards (500) (delivery 15)",
+        "quantity": 8,
+        "unitPrice": 4335,
+        "amount": 34680
+      },
+      {
+        "description": "Design proof revision (week 16)",
+        "quantity": 3,
+        "unitPrice": 5500,
+        "amount": 16500
+      },
+      {
+        "description": "Delivery (delivery 17)",
+        "quantity": 6,
+        "unitPrice": 935,
+        "amount": 5610
+      },
+      {
+        "description": "Brochure, 8pp A4 (250 copies) (delivery 18)",
+        "quantity": 5,
+        "unitPrice": 34740,
+        "amount": 173700
+      },
+      {
+        "description": "A1 poster print (delivery 19)",
+        "quantity": 2,
+        "unitPrice": 2315,
+        "amount": 4630
+      }
+    ],
+    "subtotal": 359035,
+    "tax": 71807,
+    "total": 430842
+  },
+  "error": null
+}

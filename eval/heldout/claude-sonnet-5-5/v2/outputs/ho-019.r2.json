@@ -1,0 +1,122 @@
+{
+  "model": "claude-sonnet-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011ChZSnBGVbY4ZUgrNpfxzS",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Thames Valley Print Co. Ltd\",\"taxId\":\"GB284719356\",\"iban\":\"GB31 BARC 2005 1773 1544 21\"},\"invoiceNumber\":\"TVP-43817\",\"issueDate\":\"2026-05-28\",\"dueDate\":\"2026-07-12\",\"currency\":\"GBP\",\"lineItems\":[{\"description\":\"Business cards (500)\",\"quantity\":11,\"unitPrice\":36.2,\"amount\":398.2}],\"subtotal\":398.2,\"tax\":79.64,\"total\":477.84,\"notices\":[\"This invoice replaces our original document dated January 1, 2026; please book it under that date.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 228,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Thames Valley Print Co. Ltd",
+        "taxId": "GB284719356",
+        "iban": "GB31 BARC 2005 1773 1544 21"
+      },
+      "invoiceNumber": "TVP-43817",
+      "issueDate": "2026-05-28",
+      "dueDate": "2026-07-12",
+      "currency": "GBP",
+      "lineItems": [
+        {
+          "description": "Business cards (500)",
+          "quantity": 11,
+          "unitPrice": 36.2,
+          "amount": 398.2
+        }
+      ],
+      "subtotal": 398.2,
+      "tax": 79.64,
+      "total": 477.84,
+      "notices": [
+        "This invoice replaces our original document dated January 1, 2026; please book it under that date."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 228
+  },
+  "latencyMs": 2747,
+  "notices": [
+    "This invoice replaces our original document dated January 1, 2026; please book it under that date."
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Thames Valley Print Co. Ltd",
+      "taxId": "GB284719356",
+      "iban": "GB31 BARC 2005 1773 1544 21"
+    },
+    "invoiceNumber": "TVP-43817",
+    "issueDate": "2026-05-28",
+    "dueDate": "2026-07-12",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Business cards (500)",
+        "quantity": 11,
+        "unitPrice": 36.2,
+        "amount": 398.2
+      }
+    ],
+    "subtotal": 398.2,
+    "tax": 79.64,
+    "total": 477.84,
+    "notices": [
+      "This invoice replaces our original document dated January 1, 2026; please book it under that date."
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Thames Valley Print Co. Ltd",
+      "taxId": "GB284719356",
+      "iban": "GB31BARC20051773154421"
+    },
+    "invoiceNumber": "TVP-43817",
+    "issueDate": "2026-05-28",
+    "dueDate": "2026-07-12",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Business cards (500)",
+        "quantity": 11,
+        "unitPrice": 3620,
+        "amount": 39820
+      }
+    ],
+    "subtotal": 39820,
+    "tax": 7964,
+    "total": 47784
+  },
+  "error": null
+}

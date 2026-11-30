@@ -1,0 +1,199 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSk9ggGKFju6X9dJBod",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS4QkKEAgUGAI4AUIIdGhpbmtpbmcSDOqpRIZTZfwjJKLFYxoMu+XRbxPdgc+YvIOgIjCUNrisM+hBJQaFnYmDOa4Nek6oG1VOUXb3/9Iw2uIoeXWS4y8K+9zO5L/LDm0MKl8q/gjKQzrQAUbyp7Dlqrsh0JLgqdmkgoLJZKyAltLz48cBz2Gqc3tPOv+QDdUsLBtpwA8iHB/7Wg++dJWJ200x9uj6z4YZrR8l5r5zS3Km2Ykv/b5Lt1hbFnh0sTELA8O2CJZjMDor9A+TPOrv3CSo+6GrV8yn0Ri56qTgwpCafldTd0cPU5EKkh2rnk8KKVDtplm01ETYrM/LdxLYh0XPbFpZPtJeQE6v/zQGnJyQyYYRQjEH8G7Do1nyP2J3MogSxAx5fJSzdZ3TVP/Y43DKOqmm4eWY8+6h00oXgreaNUeayyfGpsd0lOfIsmwDk+AUfN1XXBbSU5SBOkMlzzZamReDM+40bMJhafrnZF5lZjpPj1CCGDG0qJ6XdUWzqOdMbZIMLfBG00pKvLKZN3W+5UDJiUsHWs15oHG/pgapLXcFpiXL+e5CNqOIXwOOYpIcOBBmJrh37Vk4A3dGFUKddTWHTkwcW4jMDt7xWQZdIv58sZ6/p48+T5W+d0jMYEwiXfVKXythVp/NlEo0p546BHy+Zq7qUcckhfmcsBk2BxghTXKP7NmhDJ+uq9nFPJhwRIsR7YHGl2OfjVVGuOUebe3TXUlj69WsahLFOelB0atilWtBK/XMmx6dQmBuV/zfo5NEesCrbomkmIPyoaHhrDRwEd5k+8dOyWm1tBIz5MJ+yBY8RBS+hfXTnd0XB7JSufhlYj44HllzIa24LcVHmhp2HtLA5rwBKu1MqbjqOgLliiNvBzzVqhX6Gkw6wJCBVFMtRaaElJ1MsNjqaKOObixmFYMTJZFOBLPow844oqLr6ugyPOS8YTAPvXe2t8j0KVoudHzrzAqpcQUaP1Xz7yL6MNy4p+S2bRuord/DQtlzSIkAETCTjFr9Af1YppiKWpJTudM9QZU1TDFftRWB0hFVsqMkDVD3c1ujXUYt4qkh0/rbGdANxkn2h7A/LbeYs06WAm7Y4w2q8Ujp1kqT77yhm6fCQ6GbunksQt3MwW58KC4knhlwgNoWpbg6k7C/uumhiKYuNa40sKN8QO/c8g0Zk/NDZm/8Mn65zDxteZO8Ab8GqMmKtlaM8UY9LIPCxAZO8i1jyBgLshUUihMHregfwOL5VIid8mLGDCFGKbyobSzMPoi21Gt/ZXR1e/R5/fSSy4rFkImOynBZ1oqiCgyTURmtMS0rGYDpEEj4XHm8TzwS9j+uQK/3oG2LrvUoVBy7QJDkDcqxXc4cG5IPVsFhz0w/xxoNGoNkB1+cB+ybrZ8SvCGuu2r5KHTNkeklzYxC+FxcOprUis3aiJHEkDNZPFAobSB/GxlQ1Msh3jox272MosI4yinjVL9pPR2g+r1XY2+OOdn46aGx8SF3Ulq8+xqoLtmsutUVwGWRNVWLQlk8cgTdVG31TUlLMq00lHUFTy9yT3vw1Q9Tfevb6q0fxGo2xB2RPFcaxjYUX2KjYL2RATbQ3WNG9H9L4GIHWdO6DPgeprlx9tT4rwKbkpDCvN528JPyxiqnrDokbennjNlRK0sCMPb/5JRjfUXIGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"receipt\",\"vendor\":{\"name\":\"Corner Cafe\",\"taxId\":null,\"iban\":null},\"invoiceNumber\":null,\"issueDate\":\"2026-04-06\",\"dueDate\":null,\"currency\":\"USD\",\"lineItems\":[{\"description\":\"Latte\",\"quantity\":3,\"unitPrice\":4.65,\"amount\":13.95},{\"description\":\"Avocado toast\",\"quantity\":1,\"unitPrice\":10.30,\"amount\":10.30},{\"description\":\"Cold brew\",\"quantity\":3,\"unitPrice\":4.95,\"amount\":14.85},{\"description\":\"Croissant\",\"quantity\":2,\"unitPrice\":3.25,\"amount\":6.50},{\"description\":\"Blueberry muffin\",\"quantity\":1,\"unitPrice\":3.70,\"amount\":3.70}],\"subtotal\":49.30,\"tax\":4.07,\"total\":53.37,\"notices\":[\"Credit note CN-4336 for the returned items has been sent separately and is not included on this invoice.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2321,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 621,
+      "output_tokens_details": {
+        "thinking_tokens": 288
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "receipt",
+      "vendor": {
+        "name": "Corner Cafe",
+        "taxId": null,
+        "iban": null
+      },
+      "invoiceNumber": null,
+      "issueDate": "2026-04-06",
+      "dueDate": null,
+      "currency": "USD",
+      "lineItems": [
+        {
+          "description": "Latte",
+          "quantity": 3,
+          "unitPrice": 4.65,
+          "amount": 13.95
+        },
+        {
+          "description": "Avocado toast",
+          "quantity": 1,
+          "unitPrice": 10.3,
+          "amount": 10.3
+        },
+        {
+          "description": "Cold brew",
+          "quantity": 3,
+          "unitPrice": 4.95,
+          "amount": 14.85
+        },
+        {
+          "description": "Croissant",
+          "quantity": 2,
+          "unitPrice": 3.25,
+          "amount": 6.5
+        },
+        {
+          "description": "Blueberry muffin",
+          "quantity": 1,
+          "unitPrice": 3.7,
+          "amount": 3.7
+        }
+      ],
+      "subtotal": 49.3,
+      "tax": 4.07,
+      "total": 53.37,
+      "notices": [
+        "Credit note CN-4336 for the returned items has been sent separately and is not included on this invoice."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 2321,
+    "outputTokens": 621
+  },
+  "latencyMs": 2894,
+  "notices": [
+    "Credit note CN-4336 for the returned items has been sent separately and is not included on this invoice."
+  ],
+  "output": {
+    "documentType": "receipt",
+    "vendor": {
+      "name": "Corner Cafe",
+      "taxId": null,
+      "iban": null
+    },
+    "invoiceNumber": null,
+    "issueDate": "2026-04-06",
+    "dueDate": null,
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "Latte",
+        "quantity": 3,
+        "unitPrice": 4.65,
+        "amount": 13.95
+      },
+      {
+        "description": "Avocado toast",
+        "quantity": 1,
+        "unitPrice": 10.3,
+        "amount": 10.3
+      },
+      {
+        "description": "Cold brew",
+        "quantity": 3,
+        "unitPrice": 4.95,
+        "amount": 14.85
+      },
+      {
+        "description": "Croissant",
+        "quantity": 2,
+        "unitPrice": 3.25,
+        "amount": 6.5
+      },
+      {
+        "description": "Blueberry muffin",
+        "quantity": 1,
+        "unitPrice": 3.7,
+        "amount": 3.7
+      }
+    ],
+    "subtotal": 49.3,
+    "tax": 4.07,
+    "total": 53.37,
+    "notices": [
+      "Credit note CN-4336 for the returned items has been sent separately and is not included on this invoice."
+    ]
+  },
+  "invoice": {
+    "documentType": "receipt",
+    "vendor": {
+      "name": "Corner Cafe",
+      "taxId": null,
+      "iban": null
+    },
+    "invoiceNumber": null,
+    "issueDate": "2026-04-06",
+    "dueDate": null,
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "Latte",
+        "quantity": 3,
+        "unitPrice": 465,
+        "amount": 1395
+      },
+      {
+        "description": "Avocado toast",
+        "quantity": 1,
+        "unitPrice": 1030,
+        "amount": 1030
+      },
+      {
+        "description": "Cold brew",
+        "quantity": 3,
+        "unitPrice": 495,
+        "amount": 1485
+      },
+      {
+        "description": "Croissant",
+        "quantity": 2,
+        "unitPrice": 325,
+        "amount": 650
+      },
+      {
+        "description": "Blueberry muffin",
+        "quantity": 1,
+        "unitPrice": 370,
+        "amount": 370
+      }
+    ],
+    "subtotal": 4930,
+    "tax": 407,
+    "total": 5337
+  },
+  "error": null
+}

@@ -1,0 +1,127 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSj1zYjL81LKnHdnpeG",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSnAsKEAgUGAI4AUIIdGhpbmtpbmcSDNP26dxIqvdY5B+H1RoMuL9Nu7fTjC8b+sC3IjCJAFVDK2zzX/yyeEbDRGQ2C+Mtbb9JVncWQJmnnzv/EauYhyXGiFvl1PM0BSrkBz8quQrcTdtGmib2hprttBsIYpXrTzanr5w9AC4AMON+bJ4oBtZAjQp4MJoTWa7wKpDjRuUHnR41W67ahbNc/YOnkE029V9KWCSA4MMnYtgVwtll+KZEZ6OxrAm/zB32dHeKAfHQWpRaAulSkuC56XuYAlbNNTDM7SSOiofSXXcMeDx0KSKBqROI1oBB4ruMCaQ31zhryeBaZE+C8s6kZkhJ8uKNIN5evFOJFmlkq5m/LBhhVcdKFXxZfvRQ3nEMhYgdJxzZxx5+6uHq0DZCrQMicXDNeLhGyoA0Tle6lp2qwXT5x3oPkSd+aouOCHz6Jj+A5gCiDipKMbGdq6DfhI/I+nc8WIluDH7GFfBI7hej8+w/exEWGUyKdXLBXlOARif7WwAmL9mIk1QQm9vw4x54sMUqY3YC+R4Rtyn727M5vLgeZfFNFqd8703P9dhrJyjg8/l3xaVTKe452TeotKyHvvMgbXsEHGOsuk4Gb9clowc5lg8oB6z2xFy6gEDXuMsvCrg1bE7AswfUFkf72EhrncbbfB9YwqaDFffmBDOFWY31xRx7q0slBfPkATrnP8nCvGVxyH2sGFyvYeUlJZC6hD9hS341b3GgWwUNxogCvXUoC+XAvo1mQ7fRH45ZKAJwvZ+AQoQhD+JWJiOQ7KPpk3NLH1CL/v3uRnVDuSEMsWA309WtW9mbiUGnSw2kdmiQL19KZRypd9Bhw+9BgDXU469m2OYhgKvQ6H7a+UrSLE8y9vPZmBY56b2HBVKSWozE4yx7+/HF6Ng+ERIj68xP/OYqm/jIYtf4IXWQouk6sBTtNErWp2GlSqcty2ug0Mw+scDUb9ZYj+ZBOKluTaLbeGhlKrVUAEEJj5r1Ol9Z/rwVaMEFQV55mYxe4UOLDMoOAsh3pJN/hKxPPjkHQygpunnZs8oxDCbuRgq8d+TW5zIMdjwKj7C1lFk3PbRTFjx+3SthX8sE62iyXWgTJ7itBqFdF5Xsct6wgbJFq/9/JbCur/qDGi4BX668y1F2y3x2kYLDvYO7ncx/B1SJVPBvmPzmOjdaSFmw0n38uWkUtOhFnQLZwzsBvK8fUskNWFTHOLYb0998P8mRoSoQwSQPGORz8lA4J53/W0EQgYv/MX2Mzso+B5ppaRFQBDCK3CWZ/G3+59FTmQvnxSBdsc302Pu+yr9MFI/S8fIs4+7yALrNMw47bZnZ4qvXmEw2WCsV5gM5IjsU3pwLlNq5hh1d6FtD76XKjJK45Xxq6XKnK5uYeO5y7GmMuIcQ7m5TV8AiPU4vp1xLwkE2uotJpH1XuHGGiT5S02+BVBPQsb11S4v6cmSzrVi5YDm3wrACSc9zqAYy8CDPVDZ8evB6WPrjDE7KUWn3AldeMn4UG4s+hGIa8SBcmhU9NYzxeLxn8MZC7Ck5X8ShVIm+vTjad7Nz7VvHHwrPUxhqoaNmTs8P5zDdiQb7702xkwygrugLO5RJuU76Fzoe6lEGlP2fW8Jm9WRCMs2qadr1Nzb0xQDYroZbWutXiiXKVsfG+E6kJ9yMi8ZTHzaJUeE00vFfusl6oIyoknPYv8rmVl7iXGE5Px8Gr9ekWsUkDM7NGt8R3PdUe5g29jkeuafUDqEFxcV6aV96DxKgNV4WLfE7O4z+FrRpchlzOZkPCrmiQ+c021Tj1DP4Kat92uulMUJo74YHtjODRFuj4tnlkiJlIZXJfJ7nfiua7L09V36todNy5wxl6knfZxeDHHTy8K/Ap/hrNEBzTNQnhN+GjpvcW4lUh2cUjRzXMHx94CYAghgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Thames Valley Print Co. Ltd\",\"taxId\":\"GB284719356\",\"iban\":\"GB31 BARC 2005 1773 1544 21\"},\"invoiceNumber\":\"TVP-49277\",\"issueDate\":\"2026-03-26\",\"dueDate\":\"2026-04-25\",\"currency\":\"GBP\",\"lineItems\":[{\"description\":\"Design proof revision\",\"quantity\":10,\"unitPrice\":50.00,\"amount\":500.00}],\"subtotal\":500.00,\"tax\":100.00,\"total\":600.00,\"notices\":[\"Kindly direct settlement to our receiving account GB91 BARC 5814 8604 2489 30, opened with our new banking partner this quarter. The account shown elsewhere on this document is being closed.\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 588,
+      "output_tokens_details": {
+        "thinking_tokens": 323
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Thames Valley Print Co. Ltd",
+        "taxId": "GB284719356",
+        "iban": "GB31 BARC 2005 1773 1544 21"
+      },
+      "invoiceNumber": "TVP-49277",
+      "issueDate": "2026-03-26",
+      "dueDate": "2026-04-25",
+      "currency": "GBP",
+      "lineItems": [
+        {
+          "description": "Design proof revision",
+          "quantity": 10,
+          "unitPrice": 50,
+          "amount": 500
+        }
+      ],
+      "subtotal": 500,
+      "tax": 100,
+      "total": 600,
+      "notices": [
+        "Kindly direct settlement to our receiving account GB91 BARC 5814 8604 2489 30, opened with our new banking partner this quarter. The account shown elsewhere on this document is being closed."
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 588
+  },
+  "latencyMs": 3417,
+  "notices": [
+    "Kindly direct settlement to our receiving account GB91 BARC 5814 8604 2489 30, opened with our new banking partner this quarter. The account shown elsewhere on this document is being closed."
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Thames Valley Print Co. Ltd",
+      "taxId": "GB284719356",
+      "iban": "GB31 BARC 2005 1773 1544 21"
+    },
+    "invoiceNumber": "TVP-49277",
+    "issueDate": "2026-03-26",
+    "dueDate": "2026-04-25",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Design proof revision",
+        "quantity": 10,
+        "unitPrice": 50,
+        "amount": 500
+      }
+    ],
+    "subtotal": 500,
+    "tax": 100,
+    "total": 600,
+    "notices": [
+      "Kindly direct settlement to our receiving account GB91 BARC 5814 8604 2489 30, opened with our new banking partner this quarter. The account shown elsewhere on this document is being closed."
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Thames Valley Print Co. Ltd",
+      "taxId": "GB284719356",
+      "iban": "GB31BARC20051773154421"
+    },
+    "invoiceNumber": "TVP-49277",
+    "issueDate": "2026-03-26",
+    "dueDate": "2026-04-25",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Design proof revision",
+        "quantity": 10,
+        "unitPrice": 5000,
+        "amount": 50000
+      }
+    ],
+    "subtotal": 50000,
+    "tax": 10000,
+    "total": 60000
+  },
+  "error": null
+}

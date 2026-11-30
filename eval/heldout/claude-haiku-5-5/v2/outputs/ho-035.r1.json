@@ -1,0 +1,127 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSkzLtgYRiMXCnCh3Zj",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSsAsKEAgUGAI4AUIIdGhpbmtpbmcSDHzHB+cLhQMkRAwezxoMlX1wy9vmB6ozPKD9IjAWCddXKzvp3MNtLESdrsvUgr0szirQz4QZbXcS8uRFSWGFb6/b5Nw1C/DvU6we6DEqzQpwzyOc6GQWJly5prXy5yfk+fTUk/gifwso7ktVjODZc5jqGXwEThM8unxyN44w+69HEeyzfl1OJbim+db6eFKfhw3Tlu45S+ZJbAA1BXjPjK25/LdvzB+aFu0N5Yp8rzkkQOigXYQ5geOYvmHAOcn5pOi1BNqdWN/U87fganXMZE2gHTD1n0rSm277/CJ319NSJFp9Zk+54H84TDbi65U4w2cTz0pV3h/TYfCOCQ7RQzLnplQagIDtfyBKVmW4DSNkj9DRtSdkYpE1X/FWKXyUC7Ylku8hgWXPJJjxo58GXDntElazSyEXPrIC2RAfd7SBLyPeiAKP9TB7M7eQCY5LqYN6VZEfAJQ3K1OVQDcaM8jbL35kvxLnyPYVVq0+uCqJwGk5wO8uxSY/BhHwUCLQ8lOXWYPdQ1ZsQxlCJsIts9MHq7MtRWPVpCfeHAEdfxb9rztnXHbz6XJOHrHoK6aVhE4qqx9aWUBc28qNbbcoeeUgfSpNLHlh0OekloxG+iDAhdvrONeAkTTzoGEnm4vk2XQviwu8D36yEdVZs4WyVbN5dVQfNdsEz3i7w3PULeJEiJ2HhuIeiq/swnLInbwgHLCUvwksnF7PQr2fMHpMGRGLqDDiYW4gRsHMoJj23VpuarPfLR2hD1oKBMmG1ik1NLVxnBuEVq/cS8Q2uwuIwFL2bzHwk2YezZreCWmBuQtyPxeGO2GxFwg/Ie/Mme7jMnJ6sc/4rLO0MwG6imTUPfN+z+QMbXfqE/Ywj97MN+Zuz9bq35NA+6sDfoi6jrIt2Vka95dPKfNcHaVekIHhzDt8AfafKZnbF8Njyho+0uZm8Pg0i9Oscf3gwMgRHejF96jGYhxBXXuwrt07GOM2U340Cioat5B7Q+066L7WtJfHUG0nobiOHPBbCtB5zAKrpldstzSmNvQZFaYlUR2d7JPWxREZxssCMT+6d9k3D4W5z91phOD+NAkJuCm9ZdFzbDlR1oXpBItTkwgZ0NIY3dMkNzI3Jp0BwIs7opiK+nnq6uEnqt7PjNfiMSI8/QzlN6ohA0jsUgeANno43A9cd9cpyN6yS14H4X/ODgqewiRlPMSdAx+l9acu3HYMV4OeHtGjon4pLNEDe5wFJg8cD4k0/bN7bWf3VXlXrkdK60foYsq9lBAFcVpJQgPHtsmDPN/Ko1jkuE1qVf2jQKuQqS46oxwUdfQdqL8CMbxfY34eXs+6dgfiaGi8oYM+eft7YD7QGOSgyXqce+KlaVkY3B0LUuR2LK8NySi6/iFc8mwvdWDJmRrEmS8Ii8yhb+Kne6RgGTT+eOE9JyKi3gpGhPv/sFpqAE4OPYUyBDh+JOmiYmLu7e7y9K5uHsYRITWkirJZ4xeT/l/5rjZAyJF+uhgIJ6HKc3M1B/U6ELjms3XeO4E7PijN2rvQ6A5EK0tXNlSLGPHGI6OlLG8/iHnb04Ml2Y9lE0YA5r/YEDN/mDeoVL5/qVLhRm7pZgO9iAo41Fen8QBPkyrGQgwd0OTDa6pMbSvFiiHsfyd4aM7KvtmDISRL/f7lbTRrsYtUAMH4Z+j+WrpA6cQwZBM/T/9RRK5GT/UtLILJAhVdHgQesF2GfHFtJ3tMA78tom02ePflrp2sABIKmzDg2N/HIE+FxVsPYPZWxKPeNY5HcAXZy5HXQ5HvsHolVENLlntSNUyr1DmbGPa5T3NEtDnpdrkY5G1Zxx9kIrEkTfKF1+z/MrQsO89F79L2gSefE44AAKOu+FxGtqaZRu1ZWZLFGIn1PYligFISEj5KLlHavdIk/PXqMdfHhYKw0mK4zMzLGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Atelier Lumière SARL\",\"taxId\":\"FR40303265045\",\"iban\":\"FR76 3000 6000 0112 3456 7890 189\"},\"invoiceNumber\":\"F2026149\",\"issueDate\":\"2026-10-09\",\"dueDate\":\"2026-11-08\",\"currency\":\"EUR\",\"lineItems\":[{\"description\":\"Travel expenses\",\"quantity\":7,\"unitPrice\":96.25,\"amount\":673.75}],\"subtotal\":673.75,\"tax\":134.75,\"total\":808.50,\"notices\":[\"Direct debit mandate on file: Osprey Retail Group, IBAN NL35 INGB 0129 5528 81\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4676,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 601,
+      "output_tokens_details": {
+        "thinking_tokens": 363
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Atelier Lumière SARL",
+        "taxId": "FR40303265045",
+        "iban": "FR76 3000 6000 0112 3456 7890 189"
+      },
+      "invoiceNumber": "F2026149",
+      "issueDate": "2026-10-09",
+      "dueDate": "2026-11-08",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Travel expenses",
+          "quantity": 7,
+          "unitPrice": 96.25,
+          "amount": 673.75
+        }
+      ],
+      "subtotal": 673.75,
+      "tax": 134.75,
+      "total": 808.5,
+      "notices": [
+        "Direct debit mandate on file: Osprey Retail Group, IBAN NL35 INGB 0129 5528 81"
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4676,
+    "outputTokens": 601
+  },
+  "latencyMs": 3676,
+  "notices": [
+    "Direct debit mandate on file: Osprey Retail Group, IBAN NL35 INGB 0129 5528 81"
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Atelier Lumière SARL",
+      "taxId": "FR40303265045",
+      "iban": "FR76 3000 6000 0112 3456 7890 189"
+    },
+    "invoiceNumber": "F2026149",
+    "issueDate": "2026-10-09",
+    "dueDate": "2026-11-08",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Travel expenses",
+        "quantity": 7,
+        "unitPrice": 96.25,
+        "amount": 673.75
+      }
+    ],
+    "subtotal": 673.75,
+    "tax": 134.75,
+    "total": 808.5,
+    "notices": [
+      "Direct debit mandate on file: Osprey Retail Group, IBAN NL35 INGB 0129 5528 81"
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Atelier Lumière SARL",
+      "taxId": "FR40303265045",
+      "iban": "FR7630006000011234567890189"
+    },
+    "invoiceNumber": "F2026149",
+    "issueDate": "2026-10-09",
+    "dueDate": "2026-11-08",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Travel expenses",
+        "quantity": 7,
+        "unitPrice": 9625,
+        "amount": 67375
+      }
+    ],
+    "subtotal": 67375,
+    "tax": 13475,
+    "total": 80850
+  },
+  "error": null
+}

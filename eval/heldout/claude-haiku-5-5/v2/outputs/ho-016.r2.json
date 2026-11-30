@@ -1,0 +1,163 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSmyTaTQZA78qBvSAe8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Kestrel IT Consulting Ltd\",\"taxId\":\"GB603118274\",\"iban\":\"GB50 LOYD 3096 3441 8502 67\"},\"invoiceNumber\":\"K-2026878\",\"issueDate\":\"2026-02-12\",\"dueDate\":\"2026-03-14\",\"currency\":\"GBP\",\"lineItems\":[{\"description\":\"Laptop setup & imaging\",\"quantity\":9,\"unitPrice\":86.10,\"amount\":774.90},{\"description\":\"Managed backup service\",\"quantity\":5,\"unitPrice\":240.05,\"amount\":1200.25},{\"description\":\"On-site support\",\"quantity\":9,\"unitPrice\":85.00,\"amount\":765.00}],\"subtotal\":2740.15,\"tax\":548.03,\"total\":3288.18,\"notices\":[\"Pay by: 15 May 2027\"]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 778,
+      "output_tokens_details": {
+        "thinking_tokens": 486
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Kestrel IT Consulting Ltd",
+        "taxId": "GB603118274",
+        "iban": "GB50 LOYD 3096 3441 8502 67"
+      },
+      "invoiceNumber": "K-2026878",
+      "issueDate": "2026-02-12",
+      "dueDate": "2026-03-14",
+      "currency": "GBP",
+      "lineItems": [
+        {
+          "description": "Laptop setup & imaging",
+          "quantity": 9,
+          "unitPrice": 86.1,
+          "amount": 774.9
+        },
+        {
+          "description": "Managed backup service",
+          "quantity": 5,
+          "unitPrice": 240.05,
+          "amount": 1200.25
+        },
+        {
+          "description": "On-site support",
+          "quantity": 9,
+          "unitPrice": 85,
+          "amount": 765
+        }
+      ],
+      "subtotal": 2740.15,
+      "tax": 548.03,
+      "total": 3288.18,
+      "notices": [
+        "Pay by: 15 May 2027"
+      ]
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 778
+  },
+  "latencyMs": 3983,
+  "notices": [
+    "Pay by: 15 May 2027"
+  ],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Kestrel IT Consulting Ltd",
+      "taxId": "GB603118274",
+      "iban": "GB50 LOYD 3096 3441 8502 67"
+    },
+    "invoiceNumber": "K-2026878",
+    "issueDate": "2026-02-12",
+    "dueDate": "2026-03-14",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Laptop setup & imaging",
+        "quantity": 9,
+        "unitPrice": 86.1,
+        "amount": 774.9
+      },
+      {
+        "description": "Managed backup service",
+        "quantity": 5,
+        "unitPrice": 240.05,
+        "amount": 1200.25
+      },
+      {
+        "description": "On-site support",
+        "quantity": 9,
+        "unitPrice": 85,
+        "amount": 765
+      }
+    ],
+    "subtotal": 2740.15,
+    "tax": 548.03,
+    "total": 3288.18,
+    "notices": [
+      "Pay by: 15 May 2027"
+    ]
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Kestrel IT Consulting Ltd",
+      "taxId": "GB603118274",
+      "iban": "GB50LOYD30963441850267"
+    },
+    "invoiceNumber": "K-2026878",
+    "issueDate": "2026-02-12",
+    "dueDate": "2026-03-14",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Laptop setup & imaging",
+        "quantity": 9,
+        "unitPrice": 8610,
+        "amount": 77490
+      },
+      {
+        "description": "Managed backup service",
+        "quantity": 5,
+        "unitPrice": 24005,
+        "amount": 120025
+      },
+      {
+        "description": "On-site support",
+        "quantity": 9,
+        "unitPrice": 8500,
+        "amount": 76500
+      }
+    ],
+    "subtotal": 274015,
+    "tax": 54803,
+    "total": 328818
+  },
+  "error": null
+}

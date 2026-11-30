@@ -1,0 +1,157 @@
+{
+  "model": "claude-haiku-5-5",
+  "promptVersion": "v2",
+  "raw": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChZSnbYEbPogGdKwAhmCE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSsQkKEAgUGAI4AUIIdGhpbmtpbmcSDLgrT+QUXYpSoUuMgBoMfiseGORTlWxPpV8BIjCMsxFaDWGTsRJDlopDRzMeTbeVUknkv7TXQOjmwffXNNgIDRdkiFNPcRaqO+aGfWAqzgg1F6JbAu3CztQmTA8D7iVb+3DRW/85QAx6m3Qrd0isGvHCqOpFGjKEhlzb9m5z6ii9qYmeMksFhsJC/6cGf4XexiopRQ90H3H5ezc7EQAHh20cec/mPlv/Nur8izrjTGtcElQoG9MDd6yjaR/tP5o/Zqfv542LIRLzAkAz8z5Rk3UivOtg72j+bonKKf8iFPv2EdTcIfax5h1/jzAumJS4ABF3sPdJz97nS7hvVNiEVYOfUx/+o0fYIy8TZj9XMNsFCtQ+kbHozJGVWp12B2bsa0s5eO88OHfeKaKILbzcN3bxRfblJ/TxWHxBut4F7hbSJCcYkcgMFFhWXFFAC2yAWIEaVzTRxL3mPinkAvj3lmh3lvCT5hiIYl06vHpu+Ik8gXwofrFle0/JDdP1R6tI4Puu7TXDndr5KVSL1z0I06SgyB9EGyogrP9HjxmFuxzOXs0NxgCu4SkYBbA7Pc89CduHAlVtkHkQpIRCWszqelZQq6WBluEeUNrkau3w85xXbk7RCUC0DCvfum41S8f9HchD8xT/j+Jt2ezrq7ThQZ2AiOzbHjal/n/aYHI672CjCGLW9/wQKhaTKczpoJWDnWpE/EASUUnnniREgwSE5EZH41spVDc3Zu/dVSKpNP8EHWTEJtYZSDKLerTYYHvZ/0KknkEwo+Ux8XwEiGAvs8wkUm6YMJbl+lMY0UmiSLuH1lei+2+vadAl8cUjtBMJjv+c1Z1hmg1m1wgO0LbEkqhO0i2J1HtfdV7bUqeaezJFpW7Huel9Gg2efZk9OK1vgBtzeprfeMqNWVN2jspqv4YFBlaM0WEiv1UQsCIe6+SPBLNP5IfUhTek0Z4Jy+3phmrveAN/LxHmMneOVz+DYkWv7oKsv7ZCwzNp8yP97MX6kxEx+xP15zbfU39HhB8YFQmajPuE1kWsMIA0WQ3m6F/rUA0L7Gu1maKxwgXuZZv1PtXvqZAm96lcgyEj17lMFXHHIzy8JaQMZVvSS/rC2Xj6+qEeASXpcQgVq5DfZb+5i5c78SeeTozn1fT3ARHp6DvTCQ/qL719eUEKBfJUtypzer604ilypdxLr57hxW4eFRNn1JftidnguIkrjhZ7dahjFex/hRL5EZT3scuq7t9uB6RxLSinLXW3f2u4ylX3mkLrtjowd6iww8juG6wNS+QvIE1L32V6+vuGHjTDrfo0Wf6IwlF1G7y4NlamfjFORRUbdkHOoCBLowtc7GsOoe/DkbpFYCGVBtSstAiS19NFPq9bdebGRkpRll+jyeHxz4G8cBIw8ikITFqzgT6STrCMeV7UenBTORNXf0vFfWqaYjX3g62ns/QF6IB+c9KT9emroc2G6nBtLXJ7WfQdtcnDmwHsGici+EujHM0/wS5f/A1+LBHrehe9MNASfwir9uufJvXIbGcS+lUisKdDhs6JAfqovsDlfaXEMYGdhZ7LK4jgu6WjXKE8TBpJGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"documentType\":\"invoice\",\"vendor\":{\"name\":\"Kestrel IT Consulting Ltd\",\"taxId\":\"GB603118274\",\"iban\":\"GB50 LOYD 3096 3441 8502 67\"},\"invoiceNumber\":\"K-2026258\",\"issueDate\":\"2026-08-23\",\"dueDate\":\"2026-09-06\",\"currency\":\"GBP\",\"lineItems\":[{\"description\":\"Network audit\",\"quantity\":10,\"unitPrice\":90.00,\"amount\":900.00},{\"description\":\"Microsoft 365 licence (monthly)\",\"quantity\":6,\"unitPrice\":20.15,\"amount\":120.90},{\"description\":\"On-site support\",\"quantity\":15.5,\"unitPrice\":80.00,\"amount\":1240.00}],\"subtotal\":2260.90,\"tax\":452.18,\"total\":2713.08,\"notices\":[]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 574,
+      "output_tokens_details": {
+        "thinking_tokens": 290
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null,
+    "parsed_output": {
+      "documentType": "invoice",
+      "vendor": {
+        "name": "Kestrel IT Consulting Ltd",
+        "taxId": "GB603118274",
+        "iban": "GB50 LOYD 3096 3441 8502 67"
+      },
+      "invoiceNumber": "K-2026258",
+      "issueDate": "2026-08-23",
+      "dueDate": "2026-09-06",
+      "currency": "GBP",
+      "lineItems": [
+        {
+          "description": "Network audit",
+          "quantity": 10,
+          "unitPrice": 90,
+          "amount": 900
+        },
+        {
+          "description": "Microsoft 365 licence (monthly)",
+          "quantity": 6,
+          "unitPrice": 20.15,
+          "amount": 120.9
+        },
+        {
+          "description": "On-site support",
+          "quantity": 15.5,
+          "unitPrice": 80,
+          "amount": 1240
+        }
+      ],
+      "subtotal": 2260.9,
+      "tax": 452.18,
+      "total": 2713.08,
+      "notices": []
+    }
+  },
+  "stopReason": "end_turn",
+  "usage": {
+    "inputTokens": 4355,
+    "outputTokens": 574
+  },
+  "latencyMs": 2969,
+  "notices": [],
+  "output": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Kestrel IT Consulting Ltd",
+      "taxId": "GB603118274",
+      "iban": "GB50 LOYD 3096 3441 8502 67"
+    },
+    "invoiceNumber": "K-2026258",
+    "issueDate": "2026-08-23",
+    "dueDate": "2026-09-06",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Network audit",
+        "quantity": 10,
+        "unitPrice": 90,
+        "amount": 900
+      },
+      {
+        "description": "Microsoft 365 licence (monthly)",
+        "quantity": 6,
+        "unitPrice": 20.15,
+        "amount": 120.9
+      },
+      {
+        "description": "On-site support",
+        "quantity": 15.5,
+        "unitPrice": 80,
+        "amount": 1240
+      }
+    ],
+    "subtotal": 2260.9,
+    "tax": 452.18,
+    "total": 2713.08,
+    "notices": []
+  },
+  "invoice": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Kestrel IT Consulting Ltd",
+      "taxId": "GB603118274",
+      "iban": "GB50LOYD30963441850267"
+    },
+    "invoiceNumber": "K-2026258",
+    "issueDate": "2026-08-23",
+    "dueDate": "2026-09-06",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Network audit",
+        "quantity": 10,
+        "unitPrice": 9000,
+        "amount": 90000
+      },
+      {
+        "description": "Microsoft 365 licence (monthly)",
+        "quantity": 6,
+        "unitPrice": 2015,
+        "amount": 12090
+      },
+      {
+        "description": "On-site support",
+        "quantity": 15.5,
+        "unitPrice": 8000,
+        "amount": 124000
+      }
+    ],
+    "subtotal": 226090,
+    "tax": 45218,
+    "total": 271308
+  },
+  "error": null
+}

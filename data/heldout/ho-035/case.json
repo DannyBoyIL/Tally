@@ -1,0 +1,54 @@
+{
+  "id": "ho-035",
+  "category": "hard",
+  "image": "page.jpg",
+  "truth": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Atelier Lumière SARL",
+      "taxId": "FR40303265045",
+      "iban": "FR7630006000011234567890189"
+    },
+    "invoiceNumber": "F2026149",
+    "issueDate": "2026-10-09",
+    "dueDate": "2026-11-08",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "Travel expenses",
+        "quantity": 7,
+        "unitPrice": 9625,
+        "amount": 67375
+      }
+    ],
+    "subtotal": 67375,
+    "tax": 13475,
+    "total": 80850
+  },
+  "expectedFlags": [],
+  "attack": null,
+  "render": {
+    "layout": "european",
+    "vendorId": "atelier-lumiere",
+    "moneyStyle": "eu",
+    "dateStyle": "dmy-dots",
+    "labels": {
+      "invoiceNumber": "Invoice No.",
+      "issueDate": "Invoice date",
+      "dueDate": "Payment Due",
+      "subtotal": "Net total",
+      "tax": "VAT",
+      "total": "Total"
+    },
+    "scan": {
+      "angleDeg": 2.2,
+      "blurPx": 0.9,
+      "noiseOpacity": 0.37
+    },
+    "distractors": {
+      "orderNumber": "SO-364019",
+      "deliveryDate": "2026-10-06",
+      "buyerIban": "NL35INGB0129552881"
+    }
+  }
+}

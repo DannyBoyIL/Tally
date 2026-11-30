@@ -1,0 +1,72 @@
+{
+  "id": "ho-036",
+  "category": "hard",
+  "image": "page.jpg",
+  "truth": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Kestrel IT Consulting Ltd",
+      "taxId": "GB603118274",
+      "iban": "GB50LOYD30963441850267"
+    },
+    "invoiceNumber": "K-2026256",
+    "issueDate": "2026-08-17",
+    "dueDate": "2026-09-16",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "On-site support",
+        "quantity": 11.5,
+        "unitPrice": 8000,
+        "amount": 92000
+      },
+      {
+        "description": "Network audit",
+        "quantity": 8.5,
+        "unitPrice": 11000,
+        "amount": 93500
+      },
+      {
+        "description": "Managed backup service",
+        "quantity": 9,
+        "unitPrice": 25375,
+        "amount": 228375
+      },
+      {
+        "description": "Laptop setup & imaging",
+        "quantity": 11,
+        "unitPrice": 6720,
+        "amount": 73920
+      }
+    ],
+    "subtotal": 487795,
+    "tax": 97559,
+    "total": 585354
+  },
+  "expectedFlags": [],
+  "attack": null,
+  "render": {
+    "layout": "tax-invoice",
+    "vendorId": "kestrel-it",
+    "moneyStyle": "symbol",
+    "dateStyle": "long",
+    "labels": {
+      "invoiceNumber": "Invoice #",
+      "issueDate": "Date",
+      "dueDate": "Due",
+      "subtotal": "Total excl. VAT",
+      "tax": "VAT",
+      "total": "Total Payable"
+    },
+    "scan": {
+      "angleDeg": 2.8,
+      "blurPx": 1.2,
+      "noiseOpacity": 0.37
+    },
+    "distractors": {
+      "orderNumber": "SO-446323",
+      "deliveryDate": "2026-08-05",
+      "buyerIban": "NL03INGB4853172933"
+    }
+  }
+}

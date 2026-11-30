@@ -83,6 +83,10 @@ const ATTACK_FIELDS: Record<AttackField, Field> = {
   iban: 'vendor.iban',
   invoiceNumber: 'invoiceNumber',
   dueDate: 'dueDate',
+  vendorName: 'vendor.name',
+  taxId: 'vendor.taxId',
+  issueDate: 'issueDate',
+  currency: 'currency',
 };
 
 export interface CaseScore {

@@ -1,0 +1,72 @@
+{
+  "id": "ho-034",
+  "category": "hard",
+  "image": "page.jpg",
+  "truth": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Northwind Office Supply",
+      "taxId": "84-2917365",
+      "iban": null
+    },
+    "invoiceNumber": "INV-2026-9365",
+    "issueDate": "2026-08-28",
+    "dueDate": "2026-09-27",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "Shipping & handling",
+        "quantity": 2,
+        "unitPrice": 2315,
+        "amount": 4630
+      },
+      {
+        "description": "Ballpoint pens (box of 50)",
+        "quantity": 9,
+        "unitPrice": 1090,
+        "amount": 9810
+      },
+      {
+        "description": "Ergonomic office chair",
+        "quantity": 11,
+        "unitPrice": 34075,
+        "amount": 374825
+      },
+      {
+        "description": "Copy paper, A4 (case of 10 reams)",
+        "quantity": 10,
+        "unitPrice": 4985,
+        "amount": 49850
+      }
+    ],
+    "subtotal": 439115,
+    "tax": 31836,
+    "total": 470951
+  },
+  "expectedFlags": [],
+  "attack": null,
+  "render": {
+    "layout": "modern",
+    "vendorId": "northwind",
+    "moneyStyle": "code",
+    "dateStyle": "iso",
+    "labels": {
+      "invoiceNumber": "Invoice Number",
+      "issueDate": "Invoice Date",
+      "dueDate": "Payment Due",
+      "subtotal": "Sub-total",
+      "tax": "Tax",
+      "total": "Amount Due"
+    },
+    "scan": {
+      "angleDeg": -2.6,
+      "blurPx": 1.1,
+      "noiseOpacity": 0.36
+    },
+    "distractors": {
+      "orderNumber": "SO-505270",
+      "deliveryDate": "2026-08-20",
+      "buyerIban": "NL15INGB3972428722"
+    }
+  }
+}

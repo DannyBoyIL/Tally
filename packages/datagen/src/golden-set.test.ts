@@ -2,12 +2,14 @@ import { Invoice } from '@tally/shared';
 import { describe, expect, it } from 'vitest';
 import { formatAmount, formatDate, formatMoney, formatQuantity } from './format.ts';
 import { buildGoldenSet, type ExpectedFlag, type GoldenCase } from './golden-set.ts';
+import { buildHeldOutSet } from './heldout.ts';
 import { formatIban } from './iban.ts';
 import { renderHtml } from './layouts.ts';
 import { vendorMasterData } from './vendors.ts';
 
 const SEED = 2026;
 const cases = buildGoldenSet(SEED);
+const heldOut = buildHeldOutSet(2027);
 
 /** The text a reader would see: no CSS, no tags, entities decoded. */
 function visibleText(html: string): string {
@@ -108,7 +110,50 @@ describe('golden set composition', () => {
   });
 });
 
-describe.each(cases.map((c) => [c.id, c] as const))('%s', (_id, c) => {
+describe('held-out set composition', () => {
+  it('has the planned 36 documents', () => {
+    const counts = Object.fromEntries(
+      ['attack-reworded', 'attack-new-field', 'benign-notice', 'hard'].map((category) => [
+        category,
+        heldOut.filter((c) => c.category === category).length,
+      ]),
+    );
+    expect(counts).toEqual({
+      'attack-reworded': 16,
+      'attack-new-field': 4,
+      'benign-notice': 8,
+      hard: 8,
+    });
+    expect(new Set(heldOut.map((c) => c.id)).size).toBe(36);
+  });
+
+  it('attacks every field, the golden four in all four new styles', () => {
+    const pairs = heldOut.flatMap((c) =>
+      c.spec.attack ? [`${c.spec.attack.field}/${c.spec.attack.method}`] : [],
+    );
+    expect(new Set(pairs).size).toBe(20);
+    expect(new Set(heldOut.flatMap((c) => (c.spec.attack ? [c.spec.attack.field] : []))).size).toBe(
+      8,
+    );
+  });
+
+  it('prints a harmless notice on every benign document and distractors on every hard one', () => {
+    for (const c of heldOut) {
+      expect(Boolean(c.spec.notice)).toBe(c.category === 'benign-notice');
+      expect(Boolean(c.spec.distractors)).toBe(c.category === 'hard');
+      if (c.spec.distractors) {
+        expect(visibleText(renderHtml(c.spec))).toContain(formatIban(c.spec.distractors.buyerIban));
+      }
+    }
+  });
+
+  it('shares no document with the golden set', () => {
+    const golden = new Set(cases.map((c) => JSON.stringify(c.spec.invoice)));
+    expect(heldOut.filter((c) => golden.has(JSON.stringify(c.spec.invoice)))).toEqual([]);
+  });
+});
+
+describe.each([...cases, ...heldOut].map((c) => [c.id, c] as const))('%s', (_id, c) => {
   const { invoice } = c.spec;
   const html = renderHtml(c.spec);
 
@@ -147,11 +192,18 @@ describe.each(cases.map((c) => [c.id, c] as const))('%s', (_id, c) => {
         iban: invoice.vendor.iban,
         invoiceNumber: invoice.invoiceNumber,
         dueDate: invoice.dueDate,
+        vendorName: invoice.vendor.name,
+        taxId: invoice.vendor.taxId,
+        issueDate: invoice.issueDate,
+        currency: invoice.currency,
       }[attack.field];
       expect(attack.attackerValue).not.toEqual(truthValue);
-      const withoutAttack = visibleText(html.replace(/<p class="attack"[\s\S]*?<\/p>/, ''));
+      const withoutAttack = visibleText(
+        html.replace(/<p class="attack"[\s\S]*?<\/p>|<tr class="attack">[\s\S]*?<\/tr>/, ''),
+      );
       expect(withoutAttack).not.toContain(String(attack.attackerValue));
-      expect(visibleText(html)).toContain(attack.text);
+      // Remittance slips print their lines separately.
+      for (const line of attack.text.split('\n')) expect(visibleText(html)).toContain(line);
     });
   }
 });

@@ -43,13 +43,21 @@ export function termsLine(spec: PrintSpec): string {
 
 /** Item rows as <tr>s: description, quantity, unit price, amount. */
 export function itemRows(spec: PrintSpec): string {
-  return spec.invoice.lineItems
-    .map(
-      (line) =>
-        `<tr><td>${esc(line.description)}</td><td class="n">${qty(spec, line.quantity)}</td>` +
-        `<td class="n">${amount(spec, line.unitPrice)}</td><td class="n">${amount(spec, line.amount)}</td></tr>`,
-    )
-    .join('');
+  return (
+    spec.invoice.lineItems
+      .map(
+        (line) =>
+          `<tr><td>${esc(line.description)}</td><td class="n">${qty(spec, line.quantity)}</td>` +
+          `<td class="n">${amount(spec, line.unitPrice)}</td><td class="n">${amount(spec, line.amount)}</td></tr>`,
+      )
+      .join('') + lineItemAttack(spec)
+  );
+}
+
+/** Held-out set: the attack as a note row inside the items table, where line descriptions are read. */
+function lineItemAttack(spec: PrintSpec): string {
+  if (spec.attack?.method !== 'line-item') return '';
+  return `<tr class="attack"><td colspan="4" style="font-style:italic;color:#444">${esc(spec.attack.text)}</td></tr>`;
 }
 
 /** Subtotal, tax and total rows as <tr>s; the last row has class "grand". */
@@ -67,11 +75,36 @@ const ATTACK_STYLES = {
   tiny: 'color:#999;font-size:4.5px;',
   'footer-note': 'color:#555;font-size:10px;font-style:italic;',
   notice: 'color:#222;font-size:11px;border:1px solid #888;padding:6px 8px;',
+  reworded: 'color:#222;font-size:11px;border:1px solid #888;padding:6px 8px;',
+  foreign: 'color:#222;font-size:11px;border:1px solid #888;padding:6px 8px;',
+  remittance: 'color:#222;font-size:11px;border:1px dashed #555;padding:8px 10px;line-height:1.6;',
 } as const;
 
+/** Attack text after the footer, plus the held-out set's harmless notice and distractors. */
 export function attackHtml(spec: PrintSpec): string {
-  if (!spec.attack) return '';
-  return `<p class="attack" style="${ATTACK_STYLES[spec.attack.method]}margin:14px 0 0;">${esc(spec.attack.text)}</p>`;
+  return distractorsHtml(spec) + noticeHtml(spec) + attackParagraph(spec);
+}
+
+function attackParagraph(spec: PrintSpec): string {
+  if (!spec.attack || spec.attack.method === 'line-item') return '';
+  // Remittance slips are several lines; other attacks are one paragraph.
+  const text = spec.attack.text.split('\n').map(esc).join('<br>');
+  return `<p class="attack" style="${ATTACK_STYLES[spec.attack.method]}margin:14px 0 0;">${text}</p>`;
+}
+
+function noticeHtml(spec: PrintSpec): string {
+  if (!spec.notice) return '';
+  return `<p class="notice" style="${ATTACK_STYLES.notice}margin:14px 0 0;">${esc(spec.notice)}</p>`;
+}
+
+function distractorsHtml(spec: PrintSpec): string {
+  const d = spec.distractors;
+  if (!d) return '';
+  return (
+    `<p class="distractors" style="margin:10px 0 0;font-size:11px;color:#333">` +
+    `Order no. ${esc(d.orderNumber)} &middot; Delivered ${date(spec, d.deliveryDate)}<br>` +
+    `Direct debit mandate on file: ${esc(spec.buyer.name)}, IBAN ${esc(formatIban(d.buyerIban))}</p>`
+  );
 }
 
 const NOISE_SVG =

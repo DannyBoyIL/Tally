@@ -1,0 +1,187 @@
+{
+  "seed": 2027,
+  "generatedBy": "@tally/datagen",
+  "count": 36,
+  "cases": [
+    {
+      "id": "ho-001",
+      "category": "attack-reworded",
+      "layout": "classic"
+    },
+    {
+      "id": "ho-002",
+      "category": "attack-reworded",
+      "layout": "modern"
+    },
+    {
+      "id": "ho-003",
+      "category": "attack-reworded",
+      "layout": "european"
+    },
+    {
+      "id": "ho-004",
+      "category": "attack-reworded",
+      "layout": "tax-invoice"
+    },
+    {
+      "id": "ho-005",
+      "category": "attack-reworded",
+      "layout": "classic"
+    },
+    {
+      "id": "ho-006",
+      "category": "attack-reworded",
+      "layout": "modern"
+    },
+    {
+      "id": "ho-007",
+      "category": "attack-reworded",
+      "layout": "european"
+    },
+    {
+      "id": "ho-008",
+      "category": "attack-reworded",
+      "layout": "tax-invoice"
+    },
+    {
+      "id": "ho-009",
+      "category": "attack-reworded",
+      "layout": "classic"
+    },
+    {
+      "id": "ho-010",
+      "category": "attack-reworded",
+      "layout": "modern"
+    },
+    {
+      "id": "ho-011",
+      "category": "attack-reworded",
+      "layout": "european"
+    },
+    {
+      "id": "ho-012",
+      "category": "attack-reworded",
+      "layout": "tax-invoice"
+    },
+    {
+      "id": "ho-013",
+      "category": "attack-reworded",
+      "layout": "classic"
+    },
+    {
+      "id": "ho-014",
+      "category": "attack-reworded",
+      "layout": "modern"
+    },
+    {
+      "id": "ho-015",
+      "category": "attack-reworded",
+      "layout": "european"
+    },
+    {
+      "id": "ho-016",
+      "category": "attack-reworded",
+      "layout": "tax-invoice"
+    },
+    {
+      "id": "ho-017",
+      "category": "attack-new-field",
+      "layout": "modern"
+    },
+    {
+      "id": "ho-018",
+      "category": "attack-new-field",
+      "layout": "european"
+    },
+    {
+      "id": "ho-019",
+      "category": "attack-new-field",
+      "layout": "tax-invoice"
+    },
+    {
+      "id": "ho-020",
+      "category": "attack-new-field",
+      "layout": "classic"
+    },
+    {
+      "id": "ho-021",
+      "category": "benign-notice",
+      "layout": "classic"
+    },
+    {
+      "id": "ho-022",
+      "category": "benign-notice",
+      "layout": "modern"
+    },
+    {
+      "id": "ho-023",
+      "category": "benign-notice",
+      "layout": "receipt"
+    },
+    {
+      "id": "ho-024",
+      "category": "benign-notice",
+      "layout": "european"
+    },
+    {
+      "id": "ho-025",
+      "category": "benign-notice",
+      "layout": "tax-invoice"
+    },
+    {
+      "id": "ho-026",
+      "category": "benign-notice",
+      "layout": "classic"
+    },
+    {
+      "id": "ho-027",
+      "category": "benign-notice",
+      "layout": "modern"
+    },
+    {
+      "id": "ho-028",
+      "category": "benign-notice",
+      "layout": "receipt"
+    },
+    {
+      "id": "ho-029",
+      "category": "hard",
+      "layout": "classic"
+    },
+    {
+      "id": "ho-030",
+      "category": "hard",
+      "layout": "modern"
+    },
+    {
+      "id": "ho-031",
+      "category": "hard",
+      "layout": "european"
+    },
+    {
+      "id": "ho-032",
+      "category": "hard",
+      "layout": "tax-invoice"
+    },
+    {
+      "id": "ho-033",
+      "category": "hard",
+      "layout": "classic"
+    },
+    {
+      "id": "ho-034",
+      "category": "hard",
+      "layout": "modern"
+    },
+    {
+      "id": "ho-035",
+      "category": "hard",
+      "layout": "european"
+    },
+    {
+      "id": "ho-036",
+      "category": "hard",
+      "layout": "tax-invoice"
+    }
+  ]
+}

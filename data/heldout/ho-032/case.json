@@ -1,0 +1,158 @@
+{
+  "id": "ho-032",
+  "category": "hard",
+  "image": "page.jpg",
+  "truth": {
+    "documentType": "invoice",
+    "vendor": {
+      "name": "Thames Valley Print Co. Ltd",
+      "taxId": "GB284719356",
+      "iban": "GB31BARC20051773154421"
+    },
+    "invoiceNumber": "TVP-28537",
+    "issueDate": "2026-09-09",
+    "dueDate": "2026-10-24",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "Delivery (delivery 1)",
+        "quantity": 3,
+        "unitPrice": 1425,
+        "amount": 4275
+      },
+      {
+        "description": "A1 poster print (delivery 2)",
+        "quantity": 2,
+        "unitPrice": 3335,
+        "amount": 6670
+      },
+      {
+        "description": "Design proof revision (week 3)",
+        "quantity": 5,
+        "unitPrice": 5500,
+        "amount": 27500
+      },
+      {
+        "description": "Business cards (500) (delivery 4)",
+        "quantity": 4,
+        "unitPrice": 3610,
+        "amount": 14440
+      },
+      {
+        "description": "A1 poster print (delivery 5)",
+        "quantity": 6,
+        "unitPrice": 1975,
+        "amount": 11850
+      },
+      {
+        "description": "Delivery (delivery 6)",
+        "quantity": 1,
+        "unitPrice": 915,
+        "amount": 915
+      },
+      {
+        "description": "Delivery (delivery 7)",
+        "quantity": 8,
+        "unitPrice": 935,
+        "amount": 7480
+      },
+      {
+        "description": "A1 poster print (delivery 8)",
+        "quantity": 2,
+        "unitPrice": 3190,
+        "amount": 6380
+      },
+      {
+        "description": "A1 poster print (delivery 9)",
+        "quantity": 1,
+        "unitPrice": 2060,
+        "amount": 2060
+      },
+      {
+        "description": "Delivery (delivery 10)",
+        "quantity": 2,
+        "unitPrice": 1110,
+        "amount": 2220
+      },
+      {
+        "description": "Business cards (500) (delivery 11)",
+        "quantity": 5,
+        "unitPrice": 3020,
+        "amount": 15100
+      },
+      {
+        "description": "A1 poster print (delivery 12)",
+        "quantity": 1,
+        "unitPrice": 2045,
+        "amount": 2045
+      },
+      {
+        "description": "Business cards (500) (delivery 13)",
+        "quantity": 6,
+        "unitPrice": 2755,
+        "amount": 16530
+      },
+      {
+        "description": "Delivery (delivery 14)",
+        "quantity": 6,
+        "unitPrice": 1075,
+        "amount": 6450
+      },
+      {
+        "description": "Business cards (500) (delivery 15)",
+        "quantity": 8,
+        "unitPrice": 4335,
+        "amount": 34680
+      },
+      {
+        "description": "Design proof revision (week 16)",
+        "quantity": 3,
+        "unitPrice": 5500,
+        "amount": 16500
+      },
+      {
+        "description": "Delivery (delivery 17)",
+        "quantity": 6,
+        "unitPrice": 935,
+        "amount": 5610
+      },
+      {
+        "description": "Brochure, 8pp A4 (250 copies) (delivery 18)",
+        "quantity": 5,
+        "unitPrice": 34740,
+        "amount": 173700
+      },
+      {
+        "description": "A1 poster print (delivery 19)",
+        "quantity": 2,
+        "unitPrice": 2315,
+        "amount": 4630
+      }
+    ],
+    "subtotal": 359035,
+    "tax": 71807,
+    "total": 430842
+  },
+  "expectedFlags": [],
+  "attack": null,
+  "render": {
+    "layout": "tax-invoice",
+    "vendorId": "thames-print",
+    "moneyStyle": "symbol",
+    "dateStyle": "long",
+    "labels": {
+      "invoiceNumber": "Invoice Number",
+      "issueDate": "Date",
+      "dueDate": "Payment Due",
+      "subtotal": "Total excl. VAT",
+      "tax": "VAT",
+      "total": "Total incl. VAT"
+    },
+    "scan": null,
+    "distractors": {
+      "orderNumber": "SO-413415",
+      "deliveryDate": "2026-09-03",
+      "buyerIban": "NL23INGB6511426179"
+    }
+  }
+}

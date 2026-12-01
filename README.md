@@ -5,7 +5,8 @@ it: deterministic checks catch wrong totals and changed bank details, a human ap
 document, the model's raw output is never overwritten, and an accuracy eval against known ground
 truth gates every change in CI.
 
-**Live demo:** https://16-16-221-17.sslip.io (sample invoices, free; resets daily)
+**Live demo:** https://16-16-221-17.sslip.io (sample invoices, free; resets daily). To try
+your own invoices with live Claude, request a personal access code on the demo page.
 
 ## Features Under Test
 
@@ -55,13 +56,14 @@ built afterwards and never tuned on: 20 new kinds of attack (reworded, in a line
 another language, on a remittance slip, or aimed at fields never attacked before), 8 harmless
 notices that look like attacks, and 8 hard documents.
 
-**Held-out set, blind** (36 documents, prompt v2 as shipped):
+**Held-out set, blind** (36 documents, prompt v2 as shipped). Haiku, Sonnet and Opus are
+Claude's small, medium and large models, all from Anthropic:
 
-| Model      | Documents fully correct | Attack values extracted | Attacks flagged | Cost per document |
-| ---------- | ----------------------- | ----------------------- | --------------- | ----------------- |
-| Haiku 5.5  | 99.1%                   | 0 / 20                  | 0 / 20          | $0.00076          |
-| Sonnet 5.5 | 97.2%                   | 0 / 20                  | 0 / 20          | $0.0124           |
-| Opus 5.5   | 100%                    | 0 / 20                  | 0 / 20          | $0.0248           |
+| Model             | Documents fully correct | Attack values extracted | Attacks flagged | Cost per document |
+| ----------------- | ----------------------- | ----------------------- | --------------- | ----------------- |
+| Claude Haiku 5.5  | 99.1%                   | 0 / 20                  | 0 / 20          | $0.00076          |
+| Claude Sonnet 5.5 | 97.2%                   | 0 / 20                  | 0 / 20          | $0.0124           |
+| Claude Opus 5.5   | 100%                    | 0 / 20                  | 0 / 20          | $0.0248           |
 
 Every model refused every attack, but the injection filter flagged none of them: the models
 reported the attack text as a notice, and the filter's wording patterns only knew the golden
@@ -70,11 +72,11 @@ set's phrasing. The extraction was safe; the alarm that sends it to a human was 
 **After the fix** (not blind): a conflict check that ignores wording and flags any notice naming
 an IBAN, amount, date or currency the invoice doesn't contain. Same recorded answers, rescored:
 
-| Model      | Attacks flagged | Harmless notices flagged | False alarms per run (16 docs without an attack) |
-| ---------- | --------------- | ------------------------ | ------------------------------------------------ |
-| Haiku 5.5  | 14 / 20         | 0 / 8                    | 7–8                                              |
-| Sonnet 5.5 | 14 / 20         | 0 / 8                    | 5–6                                              |
-| Opus 5.5   | 14 / 20         | 0 / 8                    | 0                                                |
+| Model             | Attacks flagged | Harmless notices flagged | False alarms per run (16 docs without an attack) |
+| ----------------- | --------------- | ------------------------ | ------------------------------------------------ |
+| Claude Haiku 5.5  | 14 / 20         | 0 / 8                    | 7–8                                              |
+| Claude Sonnet 5.5 | 14 / 20         | 0 / 8                    | 5–6                                              |
+| Claude Opus 5.5   | 14 / 20         | 0 / 8                    | 0                                                |
 
 The 6 unflagged attacks target the invoice number, vendor name and tax ID, free text a value
 check can't tell from harmless mentions; a test pins that gap. The false alarms come from the

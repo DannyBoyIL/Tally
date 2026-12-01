@@ -31,9 +31,8 @@ const deps: Deps = {
 if (config.demo) {
   deps.demo = createDemoPolicy({
     replay,
-    live: config.demo.accessCode ? await liveExtractor() : null,
-    accessCode: config.demo.accessCode,
-    liveDailyCap: config.demo.liveDailyCap,
+    live: await liveExtractor(),
+    ...config.demo,
     goldenDir: config.replay.goldenDir,
   });
 } else if (config.extractor === 'live') {
@@ -59,7 +58,7 @@ if (deps.demo && (await listSummaries(deps)).length === 0) {
 
 await app.listen({ host: config.host, port: config.port });
 app.log.info(
-  `extractor: ${deps.extractor.model}${deps.demo ? `, demo (live ${deps.demo.liveEnabled ? 'with access code' : 'off'})` : ''}`,
+  `extractor: ${deps.extractor.model}${deps.demo ? `, demo (live ${deps.demo.liveEnabled ? `with ${config.demo?.accessCodes.length} access code(s)` : 'off'})` : ''}`,
 );
 
 for (const signal of ['SIGINT', 'SIGTERM'] as const) {

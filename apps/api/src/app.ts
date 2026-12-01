@@ -72,7 +72,12 @@ export async function buildApp(deps: Deps, options: AppOptions = {}): Promise<Fa
 
   app.get('/api/demo', () =>
     deps.demo
-      ? { demo: true, liveEnabled: deps.demo.liveEnabled, samples: SAMPLES }
+      ? {
+          demo: true,
+          liveEnabled: deps.demo.liveEnabled,
+          requestAccessUrl: deps.demo.requestAccessUrl,
+          samples: SAMPLES,
+        }
       : { demo: false },
   );
 
@@ -86,7 +91,7 @@ export async function buildApp(deps: Deps, options: AppOptions = {}): Promise<Fa
         mediaType: 'image/jpeg',
         data,
       },
-      deps.demo.extractorFor(data, undefined),
+      deps.demo.extractorFor(data, undefined).extractor,
     );
     return reply.status(201).send(view);
   });
@@ -100,9 +105,15 @@ export async function buildApp(deps: Deps, options: AppOptions = {}): Promise<Fa
     }
     const data = await file.toBuffer();
     const code = request.headers['x-access-code'];
-    const extractor = deps.demo
+    const { extractor, by } = deps.demo
       ? deps.demo.extractorFor(data, typeof code === 'string' ? code : undefined)
-      : deps.extractor;
+      : { extractor: deps.extractor, by: null };
+    // Who used live Claude, for the operator: `docker compose logs app | grep live-extraction`.
+    if (by)
+      request.log.info(
+        { event: 'live-extraction', by, filename: file.filename },
+        'live-extraction',
+      );
     const view = await uploadDocument(
       deps,
       {

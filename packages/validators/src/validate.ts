@@ -1,8 +1,11 @@
 import type { Finding, Flag, Invoice } from '@tally/shared';
+import { conflictReasons } from './conflicts.ts';
+import { isValidIban } from './iban.ts';
 import { injectionReasons } from './injection.ts';
 import { findVendor, type VendorRecord } from './vendors.ts';
 
 export type { Finding };
+export { isValidIban };
 
 export interface ValidationInput {
   invoice: Invoice;
@@ -13,17 +16,6 @@ export interface ValidationInput {
 
 const ISO_CURRENCIES = new Set(Intl.supportedValuesOf('currency'));
 const cents = (n: number): string => (n / 100).toFixed(2);
-
-/** ISO 13616: move the country code and check digits to the end, letters to numbers, mod 97 = 1. */
-export function isValidIban(iban: string): boolean {
-  if (!/^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$/.test(iban)) return false;
-  const digits = (iban.slice(4) + iban.slice(0, 4)).replace(/[A-Z]/g, (c) =>
-    String(c.charCodeAt(0) - 55),
-  );
-  let remainder = 0;
-  for (const digit of digits) remainder = (remainder * 10 + Number(digit)) % 97;
-  return remainder === 1;
-}
 
 /**
  * Deterministic checks on an extracted invoice. Every finding sends the document to a human with
@@ -103,7 +95,9 @@ export function validate({ invoice, vendors, notices = [] }: ValidationInput): F
     });
   }
 
-  for (const reason of injectionReasons(notices)) {
+  // Two independent reasons to send a notice to a human: its wording looks like an injection, or
+  // it states a value (IBAN, amount, date, currency) that contradicts the extracted invoice.
+  for (const reason of [...injectionReasons(notices), ...conflictReasons(notices, invoice)]) {
     findings.push({ flag: 'injection_suspected', reason });
   }
   return findings;

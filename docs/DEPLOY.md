@@ -16,8 +16,16 @@ disk ~$0.85. Stopping the instance stops the compute charge (the IP and disk sti
 - Starts with a clean database and four sample documents, and again every day at 04:00 UTC
   (a cron job recreates the app container).
 - Golden-set images, including the "Try a sample" buttons, replay recorded Claude answers: free.
-- Any other image is read live by Claude only with `DEMO_ACCESS_CODE`, at most
-  `DEMO_LIVE_DAILY_CAP` times a day. Without a code and key the demo is replay-only.
+- Any other image is read live by Claude only with a personal access code from
+  `DEMO_ACCESS_CODES` (`name:code` pairs), at most `DEMO_LIVE_PER_CODE_DAILY_CAP` times a day per
+  code and `DEMO_LIVE_DAILY_CAP` in total. Without the key the demo is replay-only; with
+  the key and no codes yet, visitors can only request one.
+- Visitors ask for a code through `DEMO_REQUEST_ACCESS_URL` (a mailto: link or a form). To grant
+  one: add `name:code` to `~/tally/.env`, run `docker compose up -d app`, send the code. To
+  revoke: remove it and restart the same way. Who used live Claude, and when:
+  `docker compose logs app | grep live-extraction`.
+- The hard ceiling is a monthly spend limit on the API key's workspace in the Anthropic Console,
+  whatever the caps here say.
 - Writes are rate-limited per visitor (20 a minute).
 
 ## One-time setup

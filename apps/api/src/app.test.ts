@@ -224,8 +224,10 @@ describe('demo mode', () => {
     const demo = createDemoPolicy({
       replay,
       live: fakeLive,
-      accessCode: 'letmein',
+      accessCodes: [{ name: 'dana', code: 'letmein' }],
+      livePerCodeDailyCap: 5,
       liveDailyCap: 5,
+      requestAccessUrl: 'mailto:owner@example.com',
       goldenDir: golden,
     });
     demoApp = await buildApp({ pool, extractor: replay, files, reviewer: 'visitor', demo });
@@ -250,7 +252,11 @@ describe('demo mode', () => {
       liveEnabled: boolean;
       samples: unknown[];
     }>();
-    expect(info).toMatchObject({ demo: true, liveEnabled: true });
+    expect(info).toMatchObject({
+      demo: true,
+      liveEnabled: true,
+      requestAccessUrl: 'mailto:owner@example.com',
+    });
     expect(info.samples).toHaveLength(4);
   });
 

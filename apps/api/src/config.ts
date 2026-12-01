@@ -1,4 +1,5 @@
 import { resolve } from 'node:path';
+import { type AccessCode, parseAccessCodes } from './demo.ts';
 
 const repoRoot = resolve(import.meta.dirname, '../../..');
 
@@ -17,9 +18,14 @@ export interface Config {
   replay: { goldenDir: string; outputsDir: string };
   /**
    * Public demo: samples preloaded, golden images replayed, any other image read live only with
-   * the access code and under a daily cap. Null when not a demo.
+   * a personal access code, under a daily cap per code and in total. Null when not a demo.
    */
-  demo: { accessCode: string | null; liveDailyCap: number } | null;
+  demo: {
+    accessCodes: AccessCode[];
+    livePerCodeDailyCap: number;
+    liveDailyCap: number;
+    requestAccessUrl: string | null;
+  } | null;
   /** The built web app to serve at /, or null when Vite serves it (development). */
   webDir: string | null;
   trustProxy: boolean;
@@ -50,8 +56,10 @@ export function loadConfig(env: Record<string, string | undefined>): Config {
     demo:
       env.DEMO === 'true'
         ? {
-            accessCode: env.DEMO_ACCESS_CODE || null,
+            accessCodes: parseAccessCodes(env.DEMO_ACCESS_CODES),
+            livePerCodeDailyCap: Number(env.DEMO_LIVE_PER_CODE_DAILY_CAP ?? 10),
             liveDailyCap: Number(env.DEMO_LIVE_DAILY_CAP ?? 20),
+            requestAccessUrl: env.DEMO_REQUEST_ACCESS_URL || null,
           }
         : null,
     webDir: env.WEB_DIR ? resolve(env.WEB_DIR) : null,

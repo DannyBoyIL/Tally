@@ -26,7 +26,9 @@ services:
     environment:
       DATABASE_URL: postgres://${POSTGRES_USER:-tally}:${POSTGRES_PASSWORD:-tally}@db:5432/tally_demo
       DEMO: 'true'
-      DEMO_ACCESS_CODE: ${DEMO_ACCESS_CODE:-}
+      DEMO_ACCESS_CODES: ${DEMO_ACCESS_CODES:-}
+      DEMO_LIVE_PER_CODE_DAILY_CAP: ${DEMO_LIVE_PER_CODE_DAILY_CAP:-10}
+      DEMO_REQUEST_ACCESS_URL: ${DEMO_REQUEST_ACCESS_URL:-}
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
     ports:
       - '8080:3000'

@@ -478,6 +478,11 @@ td.edited {
   font-size: 14px;
   color: var(--muted);
 }
+.access-request {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
 .access-code input {
   margin-left: 8px;
   padding: 4px 8px;

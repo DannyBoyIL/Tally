@@ -75,6 +75,15 @@ export function QueuePage() {
               />
             </label>
           )}
+          {demo.liveEnabled && demo.requestAccessUrl && (
+            <p className="access-request">
+              No code? Live extraction costs real API calls, so codes are personal.{' '}
+              <a href={demo.requestAccessUrl} target="_blank" rel="noreferrer">
+                Request one
+              </a>
+              .
+            </p>
+          )}
         </section>
       )}
       {error && (

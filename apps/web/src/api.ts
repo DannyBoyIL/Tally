@@ -10,7 +10,14 @@ export class ApiError extends Error {
 }
 
 export type DemoInfo =
-  { demo: false } | { demo: true; liveEnabled: boolean; samples: { id: string; label: string }[] };
+  | { demo: false }
+  | {
+      demo: true;
+      liveEnabled: boolean;
+      /** Where to ask for a personal access code (mailto: or a form), or null. */
+      requestAccessUrl: string | null;
+      samples: { id: string; label: string }[];
+    };
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch(path, init);

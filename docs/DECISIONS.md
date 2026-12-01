@@ -9,10 +9,20 @@ Extraction is one structured-output call followed by deterministic code. There i
 decide, so an agent would only add places to make things up. Ground truth is known, so the eval
 scores by exact match after normalization instead of asking a second model.
 
+## Not built on purpose (phase 0)
+
+| What | Why |
+|---|---|
+| Auto-approve | Every document goes to a human. Needs-review recall is measured so auto-approve could later be justified by data |
+| LLM-based injection classifier | Structural defenses are stronger: the model has no tools and only fills a schema, the IBAN is checked against master data in code, the prompt copies instruction-like text into `notices` instead of obeying it, code (not a model) reads those notices, and only a human approves |
+| Queues, microservices, multi-tenancy, roles, ERP integration, fine-tuning, own OCR | Not needed to make the point |
+| PDF input | Every page is an image sent to a vision model: one path for clean and scanned documents |
+
 ## Anthropic only; Haiku 5.5 for now (phase 2)
 
-Cheap iteration while building. **Open:** rerun the eval on Sonnet/Opus before the results README
-and report both.
+Cheap iteration while building. **Settled (closing):** on the held-out set Sonnet and Opus read no
+better at 16–33× the price; Opus's only gain is no false alarms. Haiku stays the default (README,
+Results).
 
 ## Append-only data, enforced by Postgres (phase 4)
 
@@ -33,9 +43,9 @@ it away. The current baseline never varied, and a zero tolerance would fail on o
 hence the one-document floor. A free replay gate runs on every PR; the live gate (~$0.12) only
 when extraction can change.
 
-**Open:** Haiku scores 100% on the golden set, so the gate can catch regressions but can't show
-improvement. A harder held-out set (especially attacks) and the Sonnet/Opus rerun address this
-before the results README.
+Haiku scores 100% on the golden set, so the gate can catch regressions but can't show
+improvement. The held-out set (closing) measures what the golden set can't; it is not a gate,
+because fixes have since been scored on it.
 
 ## Hosting: one EC2 instance, not managed services (phase 6)
 

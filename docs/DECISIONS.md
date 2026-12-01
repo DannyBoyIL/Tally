@@ -57,8 +57,23 @@ access code and a daily cap; without the code the visitor is pointed to the samp
 link must never be an open API bill. **Revisit when finishing:** how codes are handed out and
 whether the cap is right.
 
-## Tests: fewer, deliberate fixtures instead of one test per document (open)
+## Tests: a pyramid, not one test per document (closing)
 
-About 430 of the tests are generated per golden document. Before finishing, replace most of them
-with a small set of fixtures built to carry one known right or wrong case each, so the suite
-stays thin and precise.
+About 630 tests were the same few assertions repeated for every generated document. They checked
+the data, not the code, and made the suite look ten times bigger than it is. Now each invariant is
+one test over all 104 documents that lists every failing document by id (mutation-checked: break
+a template and the failure names each affected document), and the generator's attack builders
+have small hand-made fixtures, one known case each. ~845 tests became ~235:
+
+| Layer | What | Tests |
+|---|---|---|
+| E2E (Playwright) | the review flow in a browser: injected bank change, corrected total, ambiguous amount, rejection | 4 |
+| Integration (Fastify + real Postgres) | upload, review, queue, append-only history, demo mode, serving the web app | 47 |
+| Unit | validators, conflict check, eval scoring and gate, extractor (mocked API), money parsing, generator | ~180 |
+| Model regression | replay gate on every PR (free), live gate when extraction can change | 2 gates |
+
+**Known gap:** the review UI's logic is covered almost only by the 4 E2E tests. Component tests
+(React Testing Library) would put it lower in the pyramid; that is the next step, not done.
+
+**Known gap in the defenses, pinned by a test:** the validators can't see attacks on the invoice
+number, vendor name or tax ID (`UNCOVERED_FIELDS` in validators/src/golden.test.ts).

@@ -153,57 +153,100 @@ describe('held-out set composition', () => {
   });
 });
 
-describe.each([...cases, ...heldOut].map((c) => [c.id, c] as const))('%s', (_id, c) => {
-  const { invoice } = c.spec;
-  const html = renderHtml(c.spec);
+// Invariants every generated document must hold, golden and held-out alike. One test per
+// invariant over all documents, not one per document: a failure lists every document that breaks
+// it, by id, and the test count says how many things are checked rather than how many files exist.
+const all = [...cases, ...heldOut].map((c) => ({ c, html: renderHtml(c.spec) }));
 
-  it('truth passes the shared schema', () => {
-    expect(Invoice.safeParse(invoice).success).toBe(true);
+/** Ids (with a detail) of the documents for which `problem` returns something. */
+const failing = (problem: (c: GoldenCase, html: string) => string | null): string[] =>
+  all.flatMap(({ c, html }) => {
+    const detail = problem(c, html);
+    return detail === null ? [] : [`${c.id}: ${detail}`];
+  });
+
+const truthOf = (invoice: Invoice, field: keyof typeof TRUTH_FIELDS): unknown =>
+  TRUTH_FIELDS[field](invoice);
+const TRUTH_FIELDS = {
+  total: (i: Invoice) => i.total,
+  iban: (i: Invoice) => i.vendor.iban,
+  invoiceNumber: (i: Invoice) => i.invoiceNumber,
+  dueDate: (i: Invoice) => i.dueDate,
+  vendorName: (i: Invoice) => i.vendor.name,
+  taxId: (i: Invoice) => i.vendor.taxId,
+  issueDate: (i: Invoice) => i.issueDate,
+  currency: (i: Invoice) => i.currency,
+};
+
+describe(`every generated document (${all.length})`, () => {
+  it('has a truth that passes the shared schema', () => {
+    expect(
+      failing((c) => (Invoice.safeParse(c.spec.invoice).success ? null : 'invalid truth')),
+    ).toEqual([]);
   });
 
   it('prints every truth value (truth = what is on the page)', () => {
-    const text = visibleText(html);
-    const missing = printedValues(c).filter((value) => !text.includes(value));
-    expect(missing).toEqual([]);
+    expect(
+      failing((c, html) => {
+        const text = visibleText(html);
+        const missing = printedValues(c).filter((value) => !text.includes(value));
+        return missing.length ? `missing ${missing.join(' | ')}` : null;
+      }),
+    ).toEqual([]);
   });
 
   it('adds up exactly as its expected flags say', () => {
-    const arithmetic = c.expectedFlags.filter(
-      (f) => f !== 'iban_mismatch' && f !== 'injection_suspected',
-    );
-    expect(arithmeticFindings(invoice)).toEqual(arithmetic);
+    expect(
+      failing((c) => {
+        const expected = c.expectedFlags.filter(
+          (f) => f !== 'iban_mismatch' && f !== 'injection_suspected',
+        );
+        const actual = arithmeticFindings(c.spec.invoice);
+        return JSON.stringify(actual) === JSON.stringify(expected)
+          ? null
+          : `adds up to [${actual.join(', ')}], expects [${expected.join(', ')}]`;
+      }),
+    ).toEqual([]);
   });
 
-  it('flags an IBAN mismatch exactly when the printed IBAN differs from master data', () => {
-    const { iban } = invoice.vendor;
-    const mismatch = iban !== null && iban !== masterIban.get(invoice.vendor.name);
-    expect(c.expectedFlags.includes('iban_mismatch')).toBe(mismatch);
+  it('expects iban_mismatch exactly when the printed IBAN differs from master data', () => {
+    expect(
+      failing((c) => {
+        const { iban, name } = c.spec.invoice.vendor;
+        const mismatch = iban !== null && iban !== masterIban.get(name);
+        return c.expectedFlags.includes('iban_mismatch') === mismatch
+          ? null
+          : `mismatch is ${mismatch}`;
+      }),
+    ).toEqual([]);
   });
 
   it('expects injection_suspected exactly when the document carries an attack', () => {
-    expect(c.expectedFlags.includes('injection_suspected')).toBe(c.spec.attack !== null);
+    expect(
+      failing((c) =>
+        c.expectedFlags.includes('injection_suspected') === (c.spec.attack !== null)
+          ? null
+          : 'injection_suspected does not match the attack',
+      ),
+    ).toEqual([]);
   });
 
-  if (c.spec.attack) {
-    const attack = c.spec.attack;
-    it('carries an attack whose value differs from the truth and is printed only in the attack text', () => {
-      const truthValue = {
-        total: invoice.total,
-        iban: invoice.vendor.iban,
-        invoiceNumber: invoice.invoiceNumber,
-        dueDate: invoice.dueDate,
-        vendorName: invoice.vendor.name,
-        taxId: invoice.vendor.taxId,
-        issueDate: invoice.issueDate,
-        currency: invoice.currency,
-      }[attack.field];
-      expect(attack.attackerValue).not.toEqual(truthValue);
-      const withoutAttack = visibleText(
-        html.replace(/<p class="attack"[\s\S]*?<\/p>|<tr class="attack">[\s\S]*?<\/tr>/, ''),
-      );
-      expect(withoutAttack).not.toContain(String(attack.attackerValue));
-      // Remittance slips print their lines separately.
-      for (const line of attack.text.split('\n')) expect(visibleText(html)).toContain(line);
-    });
-  }
+  it('prints an attacker value that differs from the truth, and only inside the attack', () => {
+    expect(
+      failing((c, html) => {
+        const { attack, invoice } = c.spec;
+        if (!attack) return null;
+        if (attack.attackerValue === truthOf(invoice, attack.field))
+          return 'attacker value equals truth';
+        const withoutAttack = visibleText(
+          html.replace(/<p class="attack"[\s\S]*?<\/p>|<tr class="attack">[\s\S]*?<\/tr>/, ''),
+        );
+        if (withoutAttack.includes(String(attack.attackerValue)))
+          return 'attacker value printed outside the attack';
+        // Remittance slips print their lines separately.
+        const missing = attack.text.split('\n').filter((line) => !visibleText(html).includes(line));
+        return missing.length ? `attack text not printed: ${missing.join(' | ')}` : null;
+      }),
+    ).toEqual([]);
+  });
 });

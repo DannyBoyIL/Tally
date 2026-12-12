@@ -5,8 +5,13 @@ Caddy (HTTPS). Why one instance and not managed services: [DECISIONS.md](DECISIO
 
 ```
 visitor ──HTTPS──▶ Caddy :443 ──▶ app :3000 (API + web app, demo mode) ──▶ Postgres
-                                   image: ghcr.io/dannyboyil/tally, built by CI
+                   (~/edge)        image: ghcr.io/dannyboyil/tally, built by CI
 ```
+
+HTTPS is the server's front door, a separate project:
+[server-edge](https://github.com/DannyBoyIL/server-edge) in `~/edge`. Its Caddy serves every app on
+the server (Tally and [Crosscheck](https://github.com/DannyBoyIL/Crosscheck)) and reaches this one as
+`tally` on a Docker network named `edge`. Tally knows nothing about the other apps.
 
 **Cost:** about $12–13/month in eu-north-1 (Stockholm): t4g.micro ~$8, public IPv4 ~$3.65, 10 GB
 disk ~$0.85. Stopping the instance stops the compute charge (the IP and disk still cost ~$4.50).
@@ -60,17 +65,16 @@ scp -i ~/Downloads/tally-demo.pem deploy/setup.sh ubuntu@<elastic-ip>:
 ssh -i ~/Downloads/tally-demo.pem ubuntu@<elastic-ip> 'sh setup.sh'
 ```
 
-Then copy the compose files and create the server's `.env` from
-[deploy/.env.example](../deploy/.env.example):
+Then set up the front door first, by its README: the `edge` network and Caddy, with
+`TALLY_DOMAIN` (without a domain of your own, `<ip-with-dashes>.sslip.io`, for 3.120.45.67
+`3-120-45-67.sslip.io`, resolves to the server). Then copy the compose file and create the server's
+`.env` from [deploy/.env.example](../deploy/.env.example):
 
 ```bash
-scp -i ~/Downloads/tally-demo.pem deploy/compose.yml deploy/Caddyfile ubuntu@<elastic-ip>:tally/
+scp -i ~/Downloads/tally-demo.pem deploy/compose.yml ubuntu@<elastic-ip>:tally/
 ssh -i ~/Downloads/tally-demo.pem ubuntu@<elastic-ip>
-nano tally/.env && chmod 600 tally/.env     # DOMAIN, POSTGRES_PASSWORD, optionally the access code and key
+nano tally/.env && chmod 600 tally/.env     # POSTGRES_PASSWORD, optionally the access code and key
 ```
-
-Without a domain of your own, `DOMAIN=<ip-with-dashes>.sslip.io` (for 3.120.45.67:
-`3-120-45-67.sslip.io`) resolves to the server, and Caddy gets a certificate for it.
 
 Start it (from a new SSH session, so the docker group applies):
 

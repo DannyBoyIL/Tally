@@ -51,7 +51,7 @@ because fixes have since been scored on it.
 
 | | Chosen: single EC2 | Rejected: managed |
 |---|---|---|
-| What | one small ARM server: Docker Compose with the app, Postgres, Caddy (HTTPS) | ECS Fargate + load balancer + RDS + S3 |
+| What | one small ARM server: Docker Compose with the app, Postgres; Caddy (HTTPS) in front | ECS Fargate + load balancer + RDS + S3 |
 | Cost | ~$10–15/month, can be stopped | ~$35–45/month, mostly idle charges |
 
 The demo resets every day, so a managed database's backups and failover protect nothing, and the
@@ -87,3 +87,12 @@ have small hand-made fixtures, one known case each. ~845 tests became ~235:
 
 **Known gap in the defenses, pinned by a test:** the validators can't see attacks on the invoice
 number, vendor name or tax ID (`UNCOVERED_FIELDS` in validators/src/golden.test.ts).
+
+## Caddy moved to its own project (2026-12)
+
+A second app (Crosscheck) joined the server. Only one process can hold ports 80 and 443, and with
+Caddy inside Tally's compose file, the second app's hostname would have had to live in Tally's
+settings. Caddy is now the server's front door, its own project
+([server-edge](https://github.com/DannyBoyIL/server-edge)); Tally's app joins a shared `edge` network
+as `tally` and knows nothing about the other apps. The cost was a one-time move on the server, with
+about a minute of downtime.

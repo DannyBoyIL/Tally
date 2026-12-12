@@ -18,6 +18,9 @@ fi
 
 mkdir -p "$HOME/tally"
 
+# The network the server's front door (server-edge, ~/edge) reaches the apps on.
+sudo docker network inspect edge >/dev/null 2>&1 || sudo docker network create edge
+
 # Every day at 04:00 UTC: a fresh app container, which resets the demo database and samples.
 ( crontab -l 2>/dev/null | grep -v 'tally' || true
   echo "0 4 * * * cd $HOME/tally && docker compose up -d --force-recreate app >/dev/null 2>&1"

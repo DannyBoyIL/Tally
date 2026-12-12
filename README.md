@@ -34,7 +34,7 @@ your own invoices with live Claude, request a personal access code on the demo p
 - **Replay mode:** the API plays back real recorded Claude answers, so E2E, CI and the public
   demo cost nothing and are deterministic
 - **Test pyramid:** 4 E2E, 47 integration (real Postgres), ~180 unit, plus the model gates
-- **Deployed by CI** to one AWS EC2 instance (Docker Compose, Postgres, Caddy for HTTPS) on
+- **Deployed by CI** to one AWS EC2 instance (Docker Compose, Postgres; HTTPS by the server's shared Caddy) on
   every merge to `main`
 
 ## Results
@@ -202,7 +202,7 @@ e2e/                 Playwright: the review flow against the real API and databa
 eval/                Eval CLI: scoring, reports, baselines, held-out results, CI gate
 data/golden          The frozen golden set (68 documents with known truth)
 data/heldout         The held-out set (36 documents)
-deploy/              Production compose (app, Postgres, Caddy), server setup script
+deploy/              Production compose (app, Postgres), server setup script
 docs/                Design decisions, deployment
 ```
 

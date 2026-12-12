@@ -160,6 +160,6 @@ jobs:
           mkdir -p ~/.ssh
           echo "$SSH_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
           echo "$KNOWN_HOSTS" > ~/.ssh/known_hosts
-          scp -i ~/.ssh/deploy deploy/compose.yml deploy/Caddyfile "ubuntu@$HOST:tally/"
+          scp -i ~/.ssh/deploy deploy/compose.yml "ubuntu@$HOST:tally/"
           ssh -i ~/.ssh/deploy "ubuntu@$HOST" \
             "cd tally && docker compose pull app && docker compose up -d --remove-orphans"

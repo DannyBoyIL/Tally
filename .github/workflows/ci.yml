@@ -144,6 +144,7 @@ jobs:
 
   # Releases main to the demo server once everything passed. Skipped until the server exists
   # (the DEPLOY_HOST repository variable is set); setup in docs/DEPLOY.md.
+  # The server's disk is small, so the replaced image is removed; a rollback pulls it again.
   deploy:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.DEPLOY_HOST != ''
     needs: [check, e2e, eval-gate, image]
@@ -162,4 +163,4 @@ jobs:
           echo "$KNOWN_HOSTS" > ~/.ssh/known_hosts
           scp -i ~/.ssh/deploy deploy/compose.yml "ubuntu@$HOST:tally/"
           ssh -i ~/.ssh/deploy "ubuntu@$HOST" \
-            "cd tally && docker compose pull app && docker compose up -d --remove-orphans"
+            "cd tally && docker compose pull app && docker compose up -d --remove-orphans && docker image prune -f"
